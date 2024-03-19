@@ -4,5 +4,7 @@
 ## **Player Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Character: | Class_ |  |  | 
-| Weapons | Wea_ |  |  |
+| Player: | ClassP_ |  |  | 
+| Enemy: | ClassE_ |  |  |
+| Weapons: | Wea_ |  |  |
+| Props: | Pr_ |  |  |
