@@ -1,6 +1,6 @@
 # Workflows
 
-[Asset Workflow](https://github.com/DaanKikkert/PVB/wiki/Asset-Workflow)
-[Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/_edit)
+- [Asset Workflow](https://github.com/DaanKikkert/PVB/wiki/Asset-Workflow)
+- [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/_edit)
 ***
 
