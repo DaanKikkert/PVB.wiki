@@ -1,10 +1,9 @@
 # Medieval horde survival game
 
-Het concept van de game is een survival game waar er een horde van vijanden op jouw afkomen en proberen jouw kasteel kapot temaken. 
-Er is minimaal 1 speler maar kan met meerdere spelers gespeeld worden die samen moeten werken om de kasteel te berschemen van de oneindige vijanden. Ze komen in steeds grotere groepjes en worden constant sterker. De spelers gaan hun best doen om het zolang mogelijk vol te houden door de vijanden te doodden. Elke speler heeft een klasse die zich specialiseert in een bepaalde functie waardoor er goed moet na gedacht worden over de compositie van de klasses aangezien elke klasse plus punten heeft maar ook nadelen.
+The concept of the game is a survival game where a horde of enemies comes at you and tries to destroy your castle. There is at least one player but it can be played with multiple players who must work together to protect the castle from the endless enemies. They come in increasingly larger groups and constantly grow stronger. The players will do their best to hold out for as long as possible by killing the enemies. Each player has a class that specializes in a particular function, so careful consideration must be given to the composition of classes as each class has strengths and weaknesses.
 
-Er is geen manier om met elkaar te spreken via tekst maar er zijn wel emotes waardoor het moeilijker is om elkaar te begrijpen en je langer bij elkaar blijft terwijl je probeert te begrijpen wat de ander tegen jouw probeert te zeggen.
+There is no way to communicate with each other via text, but there are emotes that make it difficult to understand each other, encouraging players to stay together longer as they try to understand what the other is trying to convey.
 
-De speler kan kiezen tussen verschillende wapens met verschillende ammunitie types. Probeer verschillende combinaties wat jouw playstyle siert en maak alle vijanden dood. De vijanden kunnen zelf ook wapens gebruiken dus wees op je hoede en let op want jouw combinatie kan de zombie zelf ook hebben.
+Players can choose between different weapons with various ammunition types. Experiment with different combinations that suit your playstyle and eliminate all enemies. The enemies can also use weapons themselves, so be vigilant and watch out because the zombie might have your combination too.
 
-Bescherm de kasteel met alles wat je hebt want als de kasteel valt is het spel over.
+Protect the castle with everything you have because if the castle falls, the game is over.
