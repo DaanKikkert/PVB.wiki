@@ -5,4 +5,7 @@ Work will be pushed to GitHub when the feature is complete, at the end of the da
 When your work is ready to be merged into develop you must make a pull request. This request has to be peer reviewed by someone who was not involved in the creation of the feature and is not to be approved by yourself.
 
 # Branches
-Every userstory card in Trello gets it's own feature branch. All of these branches will derive from the 'develop' branch and not the 'main' 
+Every userstory card in Trello gets it's own feature branch. All of these branches will derive from the **develop** branch and not the **main** branch. 
+
+### Branch names
+New feature branches will be named ''' feature/name-of-feature ''' 
