@@ -1,6 +1,8 @@
 ---------------------------------------------------------------------------------------------
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
+### This naming convention is used if the FBX is inputted inside of the Unity project as an default
+---------------------------------------------------------------------------------------------
 ## **Model Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
@@ -9,13 +11,20 @@
 | Weapons: | Weapon_ |  |  |
 | Props: | Prop_ |  |  |
 ---------------------------------------------------------------------------------------------
-## **Material Name Convention:**
+## **Animation Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | Animation Clip: |  | _Anim |  | 
-| Animation Controller |  | _AC |  | 
-| Avatar Mask |  | _AM |  |
-| Morph Target |  | _MT |  |
+| Animation Controller: |  | _AC |  | 
+| Avatar Mask: |  | _AM |  |
+| Morph Target: |  | _MT |  |
+---------------------------------------------------------------------------------------------
+## **Material Name Convention:**
+| Asset Type: | Prefix: | Suffix: | Note: | 
+| ------------- | ------------- | ------------- | ------------- | 
+| Material: | M_ |  |  | 
+| Material Instance: | MI_ |  |  | 
+| Physics Material: | PM_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Texture Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
