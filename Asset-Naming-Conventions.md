@@ -2,7 +2,7 @@
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
 _This naming convention is used if the FBX is inputted inside of the Unity project as an default_
----------------------------------------------------------------------------------------------
+
 ## **Model Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
