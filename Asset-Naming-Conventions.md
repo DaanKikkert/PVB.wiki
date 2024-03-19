@@ -9,6 +9,14 @@
 | Weapons: | Weapon_ |  |  |
 | Props: | Prop_ |  |  |
 ---------------------------------------------------------------------------------------------
+## **Material Name Convention:**
+| Asset Type: | Prefix: | Suffix: | Note: | 
+| ------------- | ------------- | ------------- | ------------- | 
+| Animation Clip: |  | _Anim |  | 
+| Animation Controller |  | _AC |  | 
+| Avatar Mask |  | _AM |  |
+| Morph Target |  | _MT |  |
+---------------------------------------------------------------------------------------------
 ## **Texture Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
@@ -24,4 +32,5 @@
 | Textures (Specular): | Texture_ | _S |  |
 | Textures (Packed): | Texture_ |  |  |
 | Textures (Cube): | Texture_Cube_ |  |  |
-| Media |  |  |  |
+| Media: |  |  |  |
+---------------------------------------------------------------------------------------------
