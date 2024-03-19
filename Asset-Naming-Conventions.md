@@ -40,6 +40,6 @@
 | Textures (Mask): | Texture_ | _M |  |
 | Textures (Specular): | Texture_ | _S |  |
 | Textures (Packed): | Texture_ |  |  |
-| Textures (Cube): | Texture_Cube_ |  |  |
+| Textures (Cube): | Texture_ | _C |  |
 | Media: |  |  |  |
 ---------------------------------------------------------------------------------------------
