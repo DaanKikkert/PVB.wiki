@@ -1,15 +1,15 @@
 ---------------------------------------------------------------------------------------------
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
-### This naming convention is used if the FBX is inputted inside of the Unity project as an default
+This naming convention is used if the FBX is inputted inside of the Unity project as an default
 ---------------------------------------------------------------------------------------------
 ## **Model Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| `Player:` | Player_ |  |  | 
-| `Enemy:` | Enemy_ |  |  |
-| `Weapons:` | Weapon_ |  |  |
-| `Props:` | Prop_ |  |  |
+| `Player:` | Player_ | _v1 |  | 
+| `Enemy:` | Enemy_ | _v1 |  |
+| `Weapons:` | Weapon_ | _v1 |  |
+| `Props:` | Prop_ | _v1 |  |
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
