@@ -8,4 +8,6 @@ When your work is ready to be merged into develop you must make a pull request. 
 Every userstory card in Trello gets it's own feature branch. All of these branches will derive from the **develop** branch and not the **main** branch. 
 
 ### Branch names
-New feature branches will be named ''' feature/name-of-feature ''' 
+Branches should have descriptive names that make it immediately clear what the feature being worked on is.
+New feature branches will be named: ``` feature/name-of-feature ```
+New hotfix branches will be named: ``` hotfix/name-of-hotfix ```
