@@ -2,4 +2,3 @@
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
 | Name Conventions | Player | Enemy | Map | Waves |
-| |classv1|enemyClassv1|
