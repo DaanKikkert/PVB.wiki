@@ -11,6 +11,7 @@ _This naming convention is used if the FBX is inputted inside of the Unity proje
 | `Weapons:` | Weapon_ | _v1 |  |
 | `Props:` | Prop_ | _v1 |  |
 | `Building:` | Build_ | _v1 |  |
+| `Trees:` | Tree_ | _v1 |  |
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
