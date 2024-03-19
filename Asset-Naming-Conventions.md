@@ -12,8 +12,16 @@
 ## **Texture Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Textures: |  |  |  | 
-| Textures (Diffuse/Albedo/Base/Colour): |  |  |  |
-| Textures (Normal): |  |  |  |
-| Textures (Roughness): |  |  |  |
-| Texture (Alpha/Opacity) |  |  |  |
+| Textures: | Texture_ |  |  | 
+| Textures (Diffuse/Albedo/Base/Colour): | Texture_ | _D |  |
+| Textures (Normal): | Texture_ | _N |  |
+| Textures (Roughness): | Texture_ | _R |  |
+| Textures (Alpha/Opacity): | Texture_ | _A |  |
+| Textures (Ambient Occlusion): | Texture_ | _AO |  |
+| Textures (Height Map): | Texture_ | _HM |  |
+| Textures (Emissive): | Texture_ | _E |  |
+| Textures (Mask): | Texture_ | _M |  |
+| Textures (Specular): | Texture_ | _S |  |
+| Textures (Packed): | Texture_ |  |  |
+| Textures (Cube): | Texture_Cube_ |  |  |
+| Media |  |  |  |
