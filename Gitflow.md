@@ -9,5 +9,7 @@ Every userstory card in Trello gets it's own feature branch. All of these branch
 
 ### Branch names
 Branches should have descriptive names that make it immediately clear what the feature being worked on is.
+
 New feature branches will be named: ``` feature/name-of-feature ```
+
 New hotfix branches will be named: ``` hotfix/name-of-hotfix ```
