@@ -46,17 +46,17 @@ _This naming convention is used if the FBX is inputted inside of the Unity proje
 ## **Audio Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Audio: | Theme_ |  |  |
-| SFX: | SFX_ |  |  |
+| `Audio:` | Theme_ |  |  |
+| `SFX:` | SFX_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Video Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Video: |  | _Vid |  |
+| `Video:` |  | _Vid |  |
 ---------------------------------------------------------------------------------------------
 ## **Sprite Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Sprite: | Spr_ |  |  |
-| Logo: |  | _Logo |  |
+| `Sprite:` | Spr_ |  |  |
+| `Logo:` |  | _Logo |  |
 ---------------------------------------------------------------------------------------------
