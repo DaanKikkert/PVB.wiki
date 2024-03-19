@@ -16,3 +16,4 @@
 | Textures (Diffuse/Albedo/Base/Colour): |  |  |  |
 | Textures (Normal): |  |  |  |
 | Textures (Roughness): |  |  |  |
+| Texture (Alpha/Opacity) |  |  |  |
