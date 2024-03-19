@@ -1,10 +1,18 @@
 ---------------------------------------------------------------------------------------------
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
-## **Player Name Convention:**
+## **Model Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| Player: | ClassP_ |  |  | 
-| Enemy: | ClassE_ |  |  |
-| Weapons: | Wea_ |  |  |
-| Props: | Pr_ |  |  |
+| Player: | Player_ |  |  | 
+| Enemy: | Enemy_ |  |  |
+| Weapons: | Weapon_ |  |  |
+| Props: | Prop_ |  |  |
+---------------------------------------------------------------------------------------------
+## **Texture Name Convention:**
+| Asset Type: | Prefix: | Suffix: | Note: | 
+| ------------- | ------------- | ------------- | ------------- | 
+| Textures: |  |  |  | 
+| Textures (Diffuse/Albedo/Base/Colour): |  |  |  |
+| Textures (Normal): |  |  |  |
+| Textures (Roughness): |  |  |  |
