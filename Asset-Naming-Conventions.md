@@ -3,4 +3,4 @@
 ---------------------------------------------------------------------------------------------
 | Name Conventions: | Player: | Enemy: | Props: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| ------------- | player_Wizard_V1 | enemy_Skeleton_v1 | chest_v1 | 
+| | player_Wizard_V1 | enemy_Skeleton_v1 | chest_v1 | 
