@@ -1,7 +1,7 @@
 # Commits and Pushes
 Work will be pushed to GitHub when the feature is complete, at the end of the day or after a hotfix is done. Commits need to have professional and descriptive names that make it clear what has been added or fixed.
 
-# Pull requests
+# Pull
 When your work is ready to be merged into develop you must make a pull request. This request has to be peer reviewed by someone who was not involved in the creation of the feature and is not to be approved by yourself.
 
 # Branches
@@ -13,3 +13,6 @@ Branches should have descriptive names that make it immediately clear what the f
 - New feature branches will be named: ``` feature/name-of-feature ```
 
 - New hotfix branches will be named: ``` hotfix/name-of-hotfix ```
+
+# Releases
+After every sprint we will make a release via github. This release will be made in the development branch. This release will be made with the whole team as the final task of each sprint
