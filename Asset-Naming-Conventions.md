@@ -1,6 +1,7 @@
 ---------------------------------------------------------------------------------------------
 # **Asset Name Conventions:**
 ---------------------------------------------------------------------------------------------
-| Name Conventions: | Player: | Enemy: | Props: | 
+# **Player Name Convention:**
+| Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| | player_Wizard_V1 | enemy_Skeleton_v1 | chest_v1 | 
+| Character: | CH_ |  |  | 
