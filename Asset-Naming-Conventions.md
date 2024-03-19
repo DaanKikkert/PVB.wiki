@@ -10,6 +10,7 @@ _This naming convention is used if the FBX is inputted inside of the Unity proje
 | `Enemy:` | Enemy_ | _v1 |  |
 | `Weapons:` | Weapon_ | _v1 |  |
 | `Props:` | Prop_ | _v1 |  |
+| `Building:` | Build_ | _v1 |  |
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
