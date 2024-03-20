@@ -11,6 +11,7 @@ We write all *variable names* in camel case. For example:
 `maxHealthPoints`
 
 `endOfFile`
+---------------------------------------------------------------------------------------------------------------------------
 
 ### Pascal case
 
@@ -24,6 +25,7 @@ Pascal case is a variation of camel case, where the initial letter is capitalize
 
 
 ![Fields and variables table](https://github.com/DaanKikkert/MA-Project/assets/54845837/1a842ab2-3d8d-473d-bfcb-f82e6c4ac639)
+---------------------------------------------------------------------------------------------------------------------------
 
 ## Variables and Fields
 Consider these rules for your variables and fields:
@@ -41,7 +43,7 @@ Consider these rules for your variables and fields:
 **Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity.
 * Only use public if absolutely necessary.
 * Remember that you’ll need to use protected if you want this in a subclass later.
-
+---------------------------------------------------------------------------------------------------------------------------
 
 ## Classes and interfaces
 
