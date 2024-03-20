@@ -6,12 +6,12 @@ _This naming convention is used if the FBX is inputted inside of the Unity proje
 ## **Model Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| `Player:` | Player_ | _v1 |  | 
-| `Enemy:` | Enemy_ | _v1 |  |
-| `Weapons:` | Weapon_ | _v1 |  |
-| `Props:` | Prop_ | _v1 |  |
-| `Building:` | Build_ | _v1 |  |
-| `Trees:` | Tree_ | _v1 |  |
+| `Player:` | Player_ |  |  | 
+| `Enemy:` | Enemy_ |  |  |
+| `Weapons:` | Weapon_ |  |  |
+| `Props:` | Prop_ |  |  |
+| `Building:` | Build_ |  |  |
+| `Trees:` | Tree_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
 | Asset Type: | Prefix: | Suffix: | Note: | 
