@@ -206,6 +206,7 @@ public struct ExampleStruct
 Scriptable objects only hold data and settings, the name needs to clearly reflect what it is for. Always include the CreateAssetMenu.
 
 ```
+[CreateAssetMenu(fileName = "NewProjectileData", menuName = "Projectile Data")]
 Public sealed class Projectile : ScriptableObject
 {
      private int _currentSpeed;
