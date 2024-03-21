@@ -22,6 +22,9 @@ For modeling we use either Blender , 3DS Max or Maya.
 ## Texturing
 for texturing we use Photoshop and Substance designer. 
 
+## Rigging
+Rigging is done in Maya or Blender.
+
 ## Tools
 ###  **Graphics**: 
 Adobe Photoshop, Blender, Maya, 3DS max, Indesign, Substance painter
