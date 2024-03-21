@@ -77,6 +77,17 @@ protected int p_protectedExample;
 //internal variables should start with i_
 internal int i_internalExample;
 ``` 
+
+## Headers and Tooltips
+
+### Headers 
+
+Headers should be used if there are a large amount of editable values in the editor. do not use headers if it is not needed as this will bloat code and make it harder to read. A header name should clearly describe what the group of variables is for.
+
+### Tooltips
+
+Only use tooltips when a variable name is not enough to know what exactly the value does. Make sure a tooltip is very clear in its description.
+
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Classes
