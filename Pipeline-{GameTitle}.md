@@ -48,6 +48,9 @@ We have our stand ups when everyone is gatherd. If someone is sick he is dismiss
 [See Gitflow page](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 ## Conventies
 
+### Code convetions
+[See code conventions page](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions)
+
 ## Client requirements
 
 ## Styleboard
