@@ -45,7 +45,7 @@ We have stand ups/downs so we can tell eachother what are we going to do that da
 We have our stand ups when everyone is gatherd. If someone is sick he is dismissed. We tell eachother what we are going to do that day. At our stand down we tell eachother what we have done and give eachother a showcase of our work incase its presentable.
 
 ## Github flow
-
+[See Gitflow page](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 ## Conventies
 
 ## Client requirements
