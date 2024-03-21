@@ -43,12 +43,11 @@ Consider these rules for your variables and fields:
 * Remember that you’ll need to use protected if you want this in a subclass later.
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Classes and interfaces
+## Classes
 
 Follow these standard rules when naming your classes and interfaces:
 * **Use pascal case nouns for class names:** This will keep your classes organized.
 * **If you have a MonoBehaviour in a file, the source file name must match:** You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
-* **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
 ```
 // EXAMPLE: Class formatting
@@ -70,7 +69,36 @@ public class ExampleClass : MonoBehaviour
 .l
     }
 }
+```
+Class members should be grouped into sections:
 
+- Constant Fields
+- Static Fields
+-    Fields
+-    Constructors
+-    Properties
+-    Events / Delegates
+-    LifeCycle Functions (Awake, OnEnable, OnDisable, OnDestroy, IEnumerator)
+-    Public Functions
+-    Protected Functions
+-    Private Functions
+-    Nested types
+
+Within each of these groups order by access:
+
+-    public
+-    Serialized Fields
+-    internal
+-    protected
+-    private
+
+
+
+## Interfaces
+
+ **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
+
+```
 // EXAMPLE: Interfaces
 public interface IKillable
 {
