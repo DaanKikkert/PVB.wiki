@@ -78,6 +78,10 @@ protected int p_protectedExample;
 internal int i_internalExample;
 ``` 
 
+### SerializeField
+
+Only use **[SerializeField]** when the variable needs to be ajustable in the editor
+
 ### Headers 
 
 Headers should be used if there are a large amount of editable values in the editor. do not use headers if it is not needed as this will bloat code and make it harder to read. A header name should clearly describe what the group of variables is for.
