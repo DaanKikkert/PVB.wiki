@@ -6,6 +6,7 @@ _This naming convention is used if the FBX is inputted inside of the Unity proje
 _If you use an asset, always add an V and the version number behind it in the naming of the made model asset, to let people know which model is the latest and the perfect one to use in the game, like Tree\_Small\_v3_
 
 ## **Model Name Convention:**
+Example: Tree_Model_v3
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Player:` | Player_ |  |  | 
