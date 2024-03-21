@@ -15,7 +15,7 @@ _If you use an asset, always add an V and the version number behind it in the na
 | `Trees:` | Tree_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
-Example: tree_Anim_v2
+Example: Tree_Anim_v2
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Animation Clip:` |  | _Anim |  | 
