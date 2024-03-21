@@ -23,8 +23,6 @@ Pascal case is a variation of camel case, where the initial letter is capitalize
 
 `EndOfFile`
 
-
-![Fields and variables table](https://github.com/DaanKikkert/MA-Project/assets/54845837/1a842ab2-3d8d-473d-bfcb-f82e6c4ac639)
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Variables and Fields
@@ -38,9 +36,9 @@ Consider these rules for your variables and fields:
 **Use meaningful names. Don’t abbreviate (unless it’s math):** Your variable names will reveal their intent. Choose names that are easy to pronounce and search for.
 * While single-letter variables are fine for loops and math expressions, don’t abbreviate in other situations. Clarity is more important than any time saved from omitting a few vowels.
 
-**Avoid too many prefixes or special encoding**: The variable or function name should be clear enough and easily readable. You should always define access modifiers anyway, so its not necessary to add prefixes defining them.
+**Avoid too many prefixes or special encoding**: The variable or function name should be clear enough and easily readable. Only prefixes based on the access modifier should be used (see below).
 
-**Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity.
+**Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity. Variables should be private by default.
 * Only use public if absolutely necessary.
 * Remember that you’ll need to use protected if you want this in a subclass later.
 ---------------------------------------------------------------------------------------------------------------------------
@@ -109,12 +107,35 @@ public bool IsNewPosition(Vector3 currentPosition)
 
 ## Enums
 
-Enum names are written in Pascal Case, the constants are written in full capitals with snake casing. The default constant should always be at the top
+Enum names are written in **Pascal Case**, the constants are written in full capitals with **Snake Casing**. The default constant should always be at the top
 ```
 Enum Example
 {
     EXAMPLE_CONSTANT
     ANOTHER_EXAMPLE
 }
+```
+
+## Structs
+
+Struct names are written in **Pascal Case**. Everything inside follows the usual code conventions
 
 ```
+public struct ExampleStruct
+{
+    public example x;
+    public example y;
+}
+```
+
+## Scriptable Objects
+
+Scriptable objects only hold data and settings, the name needs to clearly reflect what it is for. Always include the CreateAssetMenu.
+
+```
+Public sealed class Projectile : ScriptableObject
+{
+     private int _currentSpeed;
+     public int baseMoveSpeed;
+
+     public void ResetSpeed() => _currentSpeed = baseMoveSpeed; 
