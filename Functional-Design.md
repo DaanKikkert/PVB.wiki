@@ -13,4 +13,4 @@ Enemies will spawn at predetermined spawn points on the map and move towards the
 The player will gain experience from achieving certain goals while playing. This experience is only for the currently played class. When classes level up the player will unlock new weapons and projectiles/spells to use.
 
 ### Shop
-The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 0 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
+The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 1 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
