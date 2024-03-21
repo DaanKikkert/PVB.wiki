@@ -51,7 +51,23 @@ We have our stand ups when everyone is gatherd. If someone is sick he is dismiss
 ### Code convetions
 [See code conventions page](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions)
 
+### Asset naming conventions
+[See asset naming conventions page](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions)
+
+
 ## Client requirements
+### Always live
+The game must always have a running server. the player should be able to join and immediatly play.
+### Co-Op
+The game must be able to play with one or more people. It should have as little delay as possible 
+### Communication
+In the game you should be able to interact with eachother with the use of emotes and no other way so no voice and no text.
+### Online progression
+After leaving the game the player should be able to rejoin and pick up where they left off.
+### Instant gaming
+The player should be able to join and play the game after booting it up with a max of 5 seconds delay.
+### Meaningfull connections
+The players should really work together and feel like if the other wasn't there they couldn't have done it.
 
 ## Styleboard
 
