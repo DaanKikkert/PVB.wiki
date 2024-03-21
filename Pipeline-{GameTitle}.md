@@ -25,6 +25,9 @@ for texturing we use Photoshop and Substance designer.
 ## Rigging
 Rigging is done in Maya or Blender.
 
+## Prefabs
+All prefabs should have an empty gameobject as a parent. This is done so that each part of a prefab can easily be scaled and positioned individually without affect and other parts of the prefab. the transform values of the parent object should all be the defaults when the prefab is made.
+
 ## Tools
 ###  **Graphics**: 
 Adobe Photoshop, Blender, Maya, 3DS max, Indesign, Substance painter
