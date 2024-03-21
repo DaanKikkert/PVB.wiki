@@ -4,7 +4,7 @@ All code should be in English. Always try to adhere to the Single Responsibility
 
 ##  Casing
 
-### Camel case
+### camelCase
 
 Also known as camel caps, camel case is the practice of writing phrases without spaces or punctuation, separating words with a single capitalized letter. The very first letter is in lowercase.
 
@@ -18,7 +18,7 @@ We write all *variable names* in camel case. For example:
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-### Pascal case
+### PascalCase
 
 Pascal case is a variation of camel case, where the initial letter is capitalized. Use this for *class and function names*.
 
@@ -29,6 +29,19 @@ Pascal case is a variation of camel case, where the initial letter is capitalize
 `EndOfFile`
 
 ---------------------------------------------------------------------------------------------------------------------------
+
+### snake_case
+
+Captitalized snake casing is used for constant names
+
+`NONE`
+
+`FIRST_CONSTANT`
+
+`SECOND_CONSTANT`
+
+---------------------------------------------------------------------------------------------------------------------------
+
 
 ## Namespaces
 
