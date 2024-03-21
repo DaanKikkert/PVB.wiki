@@ -48,10 +48,10 @@ We have our stand ups when everyone is gatherd. If someone is sick he is dismiss
 [See Gitflow page](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 ## Conventies
 
-### Code convetions
+Code convetions
 [See code conventions page](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions)
 
-### Asset naming conventions
+Asset naming conventions
 [See asset naming conventions page](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions)
 
 
