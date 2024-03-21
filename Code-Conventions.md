@@ -30,6 +30,20 @@ Pascal case is a variation of camel case, where the initial letter is capitalize
 
 ---------------------------------------------------------------------------------------------------------------------------
 
+## Namespaces
+
+Namespace names should be written in Pascal Case. Every **Class**, **ScriptableObject** and **Struct** should be inside of a namespace.
+
+```
+namespace ExampleNamespace
+{
+     public class ExampleClass : MonoBehaviour
+     {
+
+     }
+}
+```
+
 ## Variables and Fields
 Consider these rules for your variables and fields:
 
