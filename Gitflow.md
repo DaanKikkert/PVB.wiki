@@ -17,4 +17,4 @@ Branches should have descriptive names that make it immediately clear what the f
 - New hotfix branches will be named: ``` hotfix/name-of-hotfix ```
 
 # Releases
-After every sprint we will make a release via github. This release will be made in the development branch. This release will be made with the whole team as the final task of each sprint
+After every sprint we will make a release on the GitHub releases page. This release will be made in the development branch. This release will be made with the whole team as the final task of each sprint
