@@ -1,16 +1,16 @@
-# A Functional Design Document (FDD) focuses on the gameplay mechanics and features:
-
 ## Core Gameplay
 
-## Example:
---------------------------------------------------------------------------------------------------------------------------------------------------------
-### Core gameplay:
-You walk around the kitchen to collect ingredients. Combine the correct 2 ingridients to make a dish. Then you can give it to a customer and help de new one.
+Top-down/Isometric horde survival game
+In this game players need to defend a central base from waves of enemy hordes. Enemies continue to spawn in waves until the base is destroyed. The players need to keep defeating all the enemies until it becomes too difficult to keep up. If the base is destroyed the round will automatically reset after a short loss screen. 
 
-### Controls:
-It's a point-and-click mobile restaurant game. This means you control the game by pressing on the screen (or with the mouse if playing on PC). You press on kitchen appliances to do different things such as grill fish, combine ingredients to make a dish, and serve drinks. You do this all to fulfill orders for the customers; you can also click on them to take and give their order.
+### Player
+When the player first joins the game they will be prompted with a class selection menu. The classes all have different weapons and skills/spells The player can move along the x/z axis using WASD and can look and aim in a 360 degree radius using the mouse. Attacks can be performed with left mouse button. The executed attack depends on the players selected class, weapon and projectile type. There are both melee and ranged weapon types. Players can also place structures on predetermined locations. These structures will help players defend from the hordes. Players can non-verbally communicate with each other trough emotes (social) and pings (tactical). If a player dies they will respawn after a short time.
 
-### Cooking:
-How to make dishes is simple. You need 2 ingredients that can be combined into a dish. For example, a cooked fish and bread make a fish burger or a cooked fish and a taco shell make a fish taco. To cook a fish, you first grab a raw fish from the pile by clicking on it, then click on the grill to place the fish on it, wait a little, and the fish is cooked and ready to be used.
+### Enemies
+Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. Player will be able to use the same weapons as the player.
 
-There are also drinks that are dispensed from the drink machine. When clicking on it, you get a little menu with 3 options for drinks such as iced coffee, iced tea, and iced water. Then you can serve them to the customer.
+### Leveling
+The player will gain experience from achieving certain goals while playing. This experience is only for the currently played class. When classes level up the player will unlock new weapons and projectiles/spells to use.
+
+### Shop
+The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 0 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
