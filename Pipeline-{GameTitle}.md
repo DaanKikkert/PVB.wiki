@@ -1,13 +1,12 @@
 # Index
-
-## - Engine
-###  - Tools
-###  - Testing
-###  - Stand up/down
-###  - Gitflow
-###  - Conventies
-###  - Client requirements
-###  - Styleboard
+Engine
+Tools
+Testing
+Stand up/down
+Gitflow
+Conventies
+Client requirements
+Styleboard
 
 ## Engine
 ### Game engine: **Unity**
