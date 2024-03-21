@@ -17,6 +17,7 @@ _If you use an asset, always add an V and the version number behind it in the na
 
 ---------------------------------------------------------------------------------------------
 ## **Animation Name Convention:**
+Example: tree_Anim_v2
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Animation Clip:` |  | _Anim |  | 
@@ -25,6 +26,7 @@ _If you use an asset, always add an V and the version number behind it in the na
 | `Morph Target:` |  | _MT |  |
 ---------------------------------------------------------------------------------------------
 ## **Material Name Convention:**
+Example: M_Floor_v5
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Material:` | M_ |  |  | 
@@ -32,6 +34,7 @@ _If you use an asset, always add an V and the version number behind it in the na
 | `Physics Material:` | PM_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Texture Name Convention:**
+Example: Texture_Ground_D_v3
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Textures:` | Texture_ |  |  | 
@@ -49,17 +52,20 @@ _If you use an asset, always add an V and the version number behind it in the na
 | `Media:` |  |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Audio Name Convention:**
+Example: Theme_Boss_v4
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Audio:` | Theme_ |  |  |
 | `SFX:` | SFX_ |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Video Name Convention:**
+Example: Intro_Vid_v3
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Video:` |  | _Vid |  |
 ---------------------------------------------------------------------------------------------
 ## **Sprite Name Convention:**
+Example: Spr_UI_v5
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
 | `Sprite:` | Spr_ |  |  |
