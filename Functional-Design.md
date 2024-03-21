@@ -7,7 +7,7 @@ In this game players need to defend a central base from waves of enemy hordes. E
 When the player first joins the game they will be prompted with a class selection menu. The classes all have different weapons and skills/spells The player can move along the x/z axis using WASD and can look and aim in a 360 degree radius using the mouse. Attacks can be performed with left mouse button. The executed attack depends on the players selected class, weapon and projectile type. There are both melee and ranged weapon types. Players can also place structures on predetermined locations. These structures will help players defend from the hordes. Players can non-verbally communicate with each other trough emotes (social) and pings (tactical). If a player dies they will respawn after a short time.
 
 ### Enemies
-Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. Player will be able to use the same weapons as the player.
+Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. There will be several enemy types. Only the weakest ones will spawn in the early waves but as the game progresses stronger enemies will begin to spawn.
 
 ### Leveling
 The player will gain experience from achieving certain goals while playing. This experience is only for the currently played class. When classes level up the player will unlock new weapons and projectiles/spells to use.
