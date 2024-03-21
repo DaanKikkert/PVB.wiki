@@ -139,3 +139,6 @@ Public sealed class Projectile : ScriptableObject
      public int baseMoveSpeed;
 
      public void ResetSpeed() => _currentSpeed = baseMoveSpeed; 
+}
+```
+
