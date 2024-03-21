@@ -1,5 +1,7 @@
 # A Functional Design Document (FDD) focuses on the gameplay mechanics and features:
 
+## Core Gameplay
+
 ## Example:
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Core gameplay:
