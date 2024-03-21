@@ -1,3 +1,7 @@
+Unity C# code conventions.
+
+All code should be in English. Always try to adhere to the Single Responsibility Principle. And make sure the code is DRY (Don't Repeat Yourself)
+
 ##  Casing
 
 ### Camel case
@@ -39,8 +43,25 @@ Consider these rules for your variables and fields:
 **Avoid too many prefixes or special encoding**: The variable or function name should be clear enough and easily readable. Only prefixes based on the access modifier should be used (see below).
 
 **Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity. Variables should be private by default.
-* Only use public if absolutely necessary.
+* Only use public if absolutely necessary. Only use [SerializeField] when the variable needs to be ajustable in the editor
 * Remember that you’ll need to use protected if you want this in a subclass later.
+
+```
+//public variables should follow the default conventions
+public int publicExample;
+
+//private variables should start with an _underscore
+private int _privateExample;
+
+//Serialized variables should follow public example rules
+[SerializeField] private int serializedExample;
+
+//protected variables should start with p_
+protected int p_protectedExample;
+
+//internal variables should start with i_
+internal int i_internalExample;
+``` 
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Classes
