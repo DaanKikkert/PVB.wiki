@@ -106,3 +106,15 @@ public bool IsNewPosition(Vector3 currentPosition)
     return (transform.position == newPosition);
 }
 ```
+
+## Enums
+
+Enum names are written in Pascal Case, the constants are written in full capitals with snake casing. The default constant should always be at the top
+```
+Enum Example
+{
+    EXAMPLE_CONSTANT
+    ANOTHER_EXAMPLE
+}
+
+```
