@@ -1,3 +1,5 @@
+A TDD serves as a blueprint for your programmers, outlining the game's technical aspects. Here's how to build one on a GitHub Wiki:
+
 - Introduction: Briefly describe the game, genre, target platform (PC, mobile etc.), and core functionalities.
 - Game Architecture: Explain how the game will be structured. This might involve components like the game engine, networking (if multiplayer), and data management. You can include diagrams for better visualization.
 - Core Systems: Delve deeper into the technical details of major systems:
