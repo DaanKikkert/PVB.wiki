@@ -8,7 +8,7 @@ We decided to use Unity as most of the team has the most experience in it.
 We decided to use this version of Unity because its the latest Unity version with LTS which is the most stable unity version which means it has a much lower chance of crashing or breaking.
 
 ## Tools
-###- **Graphics**: 
+###  **Graphics**: 
 Adobe Photoshop, Blender, Maya, 3DS max, Indesign, Substance painter
 ###  **Version Control**:
 Git, GitHub, Github Desktop
