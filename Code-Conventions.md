@@ -15,6 +15,7 @@ We write all *variable names* in camel case. For example:
 `maxHealthPoints`
 
 `endOfFile`
+
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Pascal case
