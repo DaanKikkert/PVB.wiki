@@ -19,14 +19,14 @@ Players can build structures such as ballistas in order to help them hold back t
 *When you create functional design for a feature you should add it here*
 
 ## Enemy spawning
-At a determined distance of the base in each direction there will be zombies spawned. Then on each spawner location there will be an area where the zombies are allowed to spawn. In that area the zombies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will hold a prefab the enemy
+At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic itll spawn which enemy for which wave.
 
 
 
 ![SpawningVS](https://media.discordapp.net/attachments/1220653411909894205/1220653561084510231/Zones.png?ex=660fb937&is=65fd4437&hm=ef08304079f0296a6eff44ab1dc2c59a1996304d157d3850db63177feb354f69&=&format=webp&quality=lossless&width=473&height=473)
 
 
-In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every zombie will spawn in a row and drop down every collumn. 
+In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones
 
 **Enemy Features:**
 
