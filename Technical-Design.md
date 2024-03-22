@@ -49,7 +49,6 @@ graph TD;
    Attack_Target --> Target_Dead?;
    Target_Dead? --> |Yes| Is_Player_InRange;
    Target_Dead? --> |No| Continue_Attacking;
-   Continue_Attacking --> Is_Player_InRange;
 
 
 
