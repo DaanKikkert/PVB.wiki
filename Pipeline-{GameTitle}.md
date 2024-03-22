@@ -17,7 +17,7 @@ We decided to use Unity as most of the team has the most experience in it. Unity
 We decided to use this version of Unity because its the latest Unity version with LTS which is the most stable unity version which means it has a much lower chance of crashing or breaking.
 
 ## Models
-For modeling we use either Blender , 3DS Max or Maya.
+For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit-scale should be 1.
 
 ## Texturing
 for texturing we use Photoshop and Substance designer. 
