@@ -19,7 +19,7 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 ```mermaid
 graph TD;
     Wave starts--> ZoneSize;
-    Get current wave--> SpawnEnemies;
+    Getcurrentwave--> SpawnEnemies;
     SpawnEnemies --> Wave;
     Wave --> StrengthenEnemies;
     StrengthenEnemies --> ExtraEnemies;
