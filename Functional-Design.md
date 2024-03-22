@@ -18,7 +18,7 @@ Players can build structures such as ballistas in order to help them hold back t
 ## Features
 *When you create functional design for a feature you should add it here*
 
-### Enemy spawning
+## Enemy spawning
 At a determined distance of the base in each direction there will be zombies spawned. Then on each spawner location there will be an area where the zombies are allowed to spawn. In that area the zombies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will hold a prefab the enemy
 
 
