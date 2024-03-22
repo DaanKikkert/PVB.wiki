@@ -9,6 +9,24 @@ When the player first joins the game they will be prompted with a class selectio
 ### Enemies
 Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. There will be several enemy types, some melee and some ranged. Only the weakest ones will spawn in the early waves but as the game progresses stronger enemies will begin to spawn.
 
+It has 3 main things, the enemy has to do, like:
+- Targeting
+- Movement
+- Attacking
+- Dying
+
+**Targeting:**
+The Enemy has to Target the nearest target it's at, but the player is its first and highest priority, even if the enemy is at the nearest building.
+
+**Movement:**
+The Enemy is able to walk towards the target.
+
+**Attacking:**
+The enemy is able to attack it’s target, giving off damage to the target, which also includes the Player. 
+
+**Dying:**
+The enemy is able to die after the health of the enemy reaches 0.
+
 ### Shop
 The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 1 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
 
