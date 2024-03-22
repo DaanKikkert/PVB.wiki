@@ -105,6 +105,20 @@ Only use tooltips when a variable name is not enough to know what exactly the va
 
 ---------------------------------------------------------------------------------------------------------------------------
 
+## If statements
+
+An if statement does not need brackets if there is only one line after it. Always seperate if statements with a line.
+
+```cs
+    if(_exampleBool)
+       ExampleFunction();
+    else
+    {
+       ExampleFunction();
+       AnotherFunction();
+    }
+```
+
 ## Classes
 
 Follow these standard rules when naming your classes and interfaces:
