@@ -48,8 +48,6 @@ graph TD;
    Attack_Target --> Target_Dead?;
    Target_Dead? --> |Yes| Find_New_Target;
    Target_Dead? --> |No| Continue_Attacking;
-   Start((Start)) --> Enemy_Dies;
-   Enemy_Dies --> Enemy_Dissapears;
 
 
 
