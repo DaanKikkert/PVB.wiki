@@ -18,13 +18,13 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 
 ```mermaid
 graph TD;
-    Wave starts--> ZoneSize;
-    Getcurrentwave--> SpawnEnemies;
-    SpawnEnemies --> Wave;
-    Wave --> StrengthenEnemies;
-    StrengthenEnemies --> ExtraEnemies;
-    ExtraEnemies --> RandomSpawn;
-    RandomSpawn --> SpawnEnemies;
-    RandomSpawn --> |Next Zone| Distance;
+     Start((Start))--> Wave-starts
+    Wave-starts--> Get-current-wave;
+    Get-current-wave--> Calculate-enemies-Count
+    Calculate-enemiesCount-->Spawn-enemies
+    Spawn-enemies-->Killed-all-enemies?
+    Killed-all-enemies?--> |Next Zone| Wave-starts;
+
+
 
 ```
