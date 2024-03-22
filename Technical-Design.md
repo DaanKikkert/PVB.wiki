@@ -46,7 +46,7 @@ graph TD;
    Is_Enemy_At_Target? --> |Yes| Attack_Target;
    Is_Enemy_At_Target? --> |No| Move_Towards_Target;  
    Attack_Target --> Target_Dead?;
-   Target_Dead? --> |Yes| Find_New_Target;
+   Target_Dead? --> |Yes| Is_Player_InRange;
    Target_Dead? --> |No| Continue_Attacking;
 
 
