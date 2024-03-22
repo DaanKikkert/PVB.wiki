@@ -28,7 +28,7 @@ At a determined distance of the base in each direction there will be enemies spa
 
 In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones.
 
-**Enemy Features:**
+## Enemy Features:
 
 The enemy has 4 main things to follow, like:
 - Targeting
