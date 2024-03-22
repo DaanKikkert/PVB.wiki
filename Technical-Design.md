@@ -34,7 +34,11 @@ graph TD;
 
 - **Enemy AI:**
 
-The enemy will target it's nearest structure and attack it if they are near the structure, when the player comes in range, the enemy will come for the player and attack them, giving them the highest priority, if the player is out of range, they will again search for the nearest structure for them to attack until they eventually get their health to 0, and die.
+The enemy then gets an script for targeting, movement and attacking, within the targeting script, the script will target the nearest structure it finds, if the player comes near the enemy, it will target the player. 
+
+For the Enemy movement script, it will use the navmesh to get to the nearest structure for the enemy to attack, if the player gets to close to the enemy, the enemy will follow the player so it can attack the player.
+
+When the Enemy uses the Attacking script, it will give the player or the structure it hits, damage. If the player or structure have an health of 0 or below, the player dies or the structure collapses.
 
 ```mermaid
 graph TD;
