@@ -31,3 +31,25 @@ graph TD;
 
 
 ```
+
+Enemy AI:
+
+```mermaid
+graph TD;
+  Enemy_Spawns --> Enemy_Exists;
+  Enemy_Exists --> Is_Player_InRange?
+  Is_Player_InRange? --> Yes [Player Target];
+  Is_Player_InRange? --> No [Get Nearest Structure];
+  Player Target --> Move_To_Player;
+  Get Nearest Structure --> Find Nearest Structure;
+  Move_To_Player | Find Nearest Structure --> Is_Enemy_At_Target?
+  Is_Enemy_At_Target? --> Yes [Attack Target];
+  Is_Enemy_At_Target? --> No [Move Towards Target];
+  Attack Target --> Target_Dead?
+  Target_Dead? --> Yes [Find New Target];
+  Target_Dead? --> No [Continue Attacking];
+  Enemy_Dies --> Game Over;
+
+
+
+```
