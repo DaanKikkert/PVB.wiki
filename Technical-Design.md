@@ -32,7 +32,9 @@ graph TD;
 
 ```
 
-Enemy AI:
+- **Enemy AI:**
+
+The enemy will target it's nearest structure and attack it if they are near the structure, when the player comes in range, the enemy will come for the player and attack them, giving them the highest priority, if the player is out of range, they will again search for the nearest structure for them to attack until they eventually get their health to 0, and die.
 
 ```mermaid
 graph TD;
