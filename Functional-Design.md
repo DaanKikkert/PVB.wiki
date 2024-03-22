@@ -18,6 +18,22 @@ Players can build structures such as ballistas in order to help them hold back t
 # Features
 *When you create functional design for a feature you should add it here*
 
+
+## Player Functions:
+
+The player has to obey within the few rules it has with the following features is needed:
+- Movement
+- Attacking
+- Buying in shop
+- Emoting
+- Building
+- Gaining Damage
+- Getting Currency
+- Inventory
+- Classes
+- Minimap
+
+
 ## Enemy wave spawning
 At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic itll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themself will have some extra health
 
