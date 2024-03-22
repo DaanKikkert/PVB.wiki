@@ -37,8 +37,8 @@ Example: M_Floor_v5
 Example: Texture_Ground_D_v3
 | Asset Type: | Prefix: | Suffix: | Note: | 
 | ------------- | ------------- | ------------- | ------------- | 
-| `Textures:` | Texture_ |  |  | 
-| `Textures (Diffuse/Albedo/Base/Colour):` | Texture_ | _D |  |
+| `Textures:` | T_ |  |  | 
+| `Textures (Diffuse/Albedo/Base/Colour):` | T_ | _D |  |
 | `Textures (Normal):` | T_ | _N |  |
 | `Textures (Roughness):` | T_ | _R |  |
 | `Textures (Alpha/Opacity):` | T_ | _A |  |
