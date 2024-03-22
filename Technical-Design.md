@@ -23,7 +23,7 @@ graph TD;
     Get-current-wave--> Calculate-enemies-Count
     Calculate-enemies-Count-->Spawn-enemies
     Spawn-enemies-->Killed-all-enemies?
-    Killed-all-enemies?--> |Next Zone| Wave-starts;
+    Killed-all-enemies?--> |Safe period| Wave-starts;
 
 
 
