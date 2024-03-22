@@ -20,6 +20,9 @@ Players can build structures such as ballistas in order to help them hold back t
 
 ### Enemy spawning
 At a determined distance of the base in each direction there will be zombies spawned. Then on each spawner location there will be an area where the zombies are allowed to spawn. In that area the zombies will be generated either randomly or strictly in a row depending on what we the developers want.
+
+
+
 ![SpawningVS](https://media.discordapp.net/attachments/1220653411909894205/1220653561084510231/Zones.png?ex=660fb937&is=65fd4437&hm=ef08304079f0296a6eff44ab1dc2c59a1996304d157d3850db63177feb354f69&=&format=webp&quality=lossless&width=473&height=473)
 
 
