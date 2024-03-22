@@ -47,7 +47,7 @@ Captitalized snake casing is used for constant names
 
 Namespace names should be written in Pascal Case. Every **Class**, **ScriptableObject** and **Struct** should be inside of a namespace.
 
-```
+```cs
 namespace ExampleNamespace
 {
      public class ExampleClass : MonoBehaviour
