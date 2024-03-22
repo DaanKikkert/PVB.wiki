@@ -21,7 +21,7 @@ graph TD;
      Start((Start))--> Wave-starts
     Wave-starts--> Get-current-wave;
     Get-current-wave--> Calculate-enemies-Count
-    Calculate-enemiesCount-->Spawn-enemies
+    Calculate-enemies-Count-->Spawn-enemies
     Spawn-enemies-->Killed-all-enemies?
     Killed-all-enemies?--> |Next Zone| Wave-starts;
 
