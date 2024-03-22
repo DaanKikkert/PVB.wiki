@@ -51,16 +51,17 @@ The enemy has 4 main things to follow, like:
 - Attacking
 - Dying
 
-**Targeting:**
-The Enemy has to Target the nearest target it's at, but the player is its first and highest priority, even if the enemy is at the nearest building.
 
 ![targetEnemy](https://cdn.discordapp.com/attachments/997077680765800569/1220708181387382934/boom.png?ex=660fec16&is=65fd7716&hm=d9ded0a8abdf2718af2f1ed6eac6d9efed29dd6649e70455ede18c8367adb527&)
 
+**Targeting:**
+The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest on point, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
+
 **Movement:**
-The Enemy is able to walk towards the target.
+The Enemy is able to walk towards the target of structure or the player to attack them.
 
 **Attacking:**
-The enemy is able to attack it’s target, giving off damage to the target, which also includes the Player. 
+The enemy is able to attack the structure or player it's targeting, until the player or structure have 0 health. Making the player dead or the structure collapse.
 
 **Dying:**
-The enemy is able to die after the health of the enemy reaches 0.
+The enemy is able to die after the health of the enemy reaches 0 after the player or the structure that is shooting the enemy has shot them or hit them by their projectiles or for the player hit by an sword.
