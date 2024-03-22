@@ -14,7 +14,7 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 - Development Tools & Technologies: List the programming languages, libraries, and frameworks used for development.
 - Testing Strategy: Outline how the game will be tested (unit tests, integration tests, manual testing).
 
--**Enemy spawning**: At a certain distance away from the base there will be a zone with a certain width and height. For this example its 100x100. Every zone will have an list which contains enemies which it will spawn. After a wave the enemies will get a stronger and the spawners will spawn extra enemies.
+-**Enemy wave spawning**: On wave 1 each zone will have the exact same amount of zombies that it will spawn. Itll use a for loop so it itterates through the total spawn ammount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn untill it has spawned the amount of enemies its required to.
 
 ```mermaid
 graph TD;
