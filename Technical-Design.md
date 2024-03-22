@@ -24,6 +24,7 @@ graph TD;
     Wave-starts--> Get-current-wave;
     Get-current-wave--> Calculate-enemies-Count
     Calculate-enemies-Count-->Spawn-enemies
+    Add-Health-Corrolating-To-Wave-->Spawn-enemies
     Spawn-enemies-->Killed-all-enemies?
     Killed-all-enemies?--> |Safe period| Wave-starts;
 
