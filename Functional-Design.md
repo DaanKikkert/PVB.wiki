@@ -18,7 +18,7 @@ Players can build structures such as ballistas in order to help them hold back t
 ## Features
 *When you create functional design for a feature you should add it here*
 
-**Enemy Features: **
+**Enemy Features:**
 
 The enemy has 4 main things to follow, like:
 - Targeting
