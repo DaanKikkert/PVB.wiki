@@ -36,20 +36,24 @@ Enemy AI:
 
 ```mermaid
 graph TD;
-*Enemy_Spawns;  
-Enemy_Spawns --> Enemy_Exists;
-Enemy_Exists --> Is_Player_InRange?;
-Is_Player_InRange? --> Yes [Player Target];
-Is_Player_InRange? --> No [Get Nearest Structure];
-Player Target --> Move_To_Player;
-Get Nearest Structure --> Find Nearest Structure;
-Move_To_Player | Find Nearest Structure --> Is_Enemy_At_Target?
-Is_Enemy_At_Target? --> Yes [Attack Target];
-Is_Enemy_At_Termget? --> No [Move Towards Target];  
-Attack Target --> Target_Dead?
-Target_Dead? --> Yes [Find New Target];
-Target_Dead? --> No [Continue Attacking];
-Enemy_Dies --> Game Over;
+   Start((Start)) --> Enemy_Spawns;
+   Enemy_Spawns --> Enemy_Exists;
+   Enemy_Exists --> Is_Player_InRange;
+   Is_Player_InRange --> |Yes| Player_Target;
+   Is_Player_InRange --> |No| Get_Nearest_Structure;
+   Player_Target --> Move_To_Player;
+   Get_Nearest_Structure --> Find_Nearest_Structure;
+   Move_To_Player & Find_Nearest_Structure --> Is_Enemy_At_Target?;
+   Start((Start)) --> Is_Enemy_At_Target;
+   Is_Enemy_At_Target --> |Yes| Attack_Target;
+   Is_Enemy_At_Target --> |No| Move_Towards_Target;  
+   Attack_Target --> Target_Dead?;
+   Target_Dead --> |Yes| Find_New_Target;
+   Target_Dead --> |No| Continue_Attacking;
+   Start((Start)) --> Enemy_Dies;
+   Enemy_Dies --> Enemy_Dissapears;
+
+
 
 
 ```
