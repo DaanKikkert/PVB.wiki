@@ -74,7 +74,7 @@ Consider these rules for your variables and fields:
 * Only use public if absolutely necessary. Only use [SerializeField] when the variable needs to be ajustable in the editor
 * Remember that you’ll need to use protected if you want this in a subclass later.
 
-```
+```cs
 //public variables should follow the default conventions
 public int publicExample;
 
@@ -111,7 +111,7 @@ Follow these standard rules when naming your classes and interfaces:
 * **Use pascal case nouns for class names:** This will keep your classes organized.
 * **If you have a MonoBehaviour in a file, the source file name must match:** You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
 
-```
+```cs
 // EXAMPLE: Class formatting
 public class ExampleClass : MonoBehaviour
 {
@@ -160,7 +160,7 @@ Within each of these groups order by access:
 
  **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
-```
+```cs
 // EXAMPLE: Interfaces
 public interface IKillable
 {
@@ -181,7 +181,7 @@ Functions perform actions, so apply these rules to name them accordingly:
 * **Use camel case for parameters:** Format parameters passed into the functions like local variables.
 * **Functions returning bool should ask questions:** Much like Boolean variables themselves, prefix functions with a verb if they return a true-false condition. This phrases them in the form of a question (e.g., **IsGameOver**, **HasStartedTurn**).
 
-```
+```cs
 // EXAMPLE: Methods start with a verb.
 public void SetInitialPosition(float x, float y, float z)
 {
@@ -198,7 +198,8 @@ public bool IsNewPosition(Vector3 currentPosition)
 ## Enums
 
 Enum names are written in **Pascal Case**, the constants are written in full capitals with **Snake Casing**. The default constant should always be at the top
-```
+
+```cs
 Enum Example
 {
     EXAMPLE_CONSTANT
@@ -210,7 +211,7 @@ Enum Example
 
 Struct names are written in **Pascal Case**. Everything inside follows the usual code conventions
 
-```
+```cs
 public struct ExampleStruct
 {
     public example x;
@@ -222,7 +223,7 @@ public struct ExampleStruct
 
 Scriptable objects only hold data and settings, the name needs to clearly reflect what it is for. Always include the CreateAssetMenu.
 
-```
+```cs
 [CreateAssetMenu(fileName = "NewProjectileData", menuName = "Projectile Data")]
 Public sealed class Projectile : ScriptableObject
 {
