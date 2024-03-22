@@ -38,6 +38,7 @@ The enemy has 4 main things to follow, like:
 
 **Targeting:**
 The Enemy has to Target the nearest target it's at, but the player is its first and highest priority, even if the enemy is at the nearest building.
+
 ![targetEnemy](https://github.com/DaanKikkert/PVB/assets/47526227/50d298e0-3a63-4f1d-90c4-3f24550f0cde)
 
 **Movement:**
