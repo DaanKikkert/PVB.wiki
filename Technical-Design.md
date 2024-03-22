@@ -13,3 +13,5 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 - Data & File Formats: Specify file formats for game data (levels, characters, audio, textures etc.).
 - Development Tools & Technologies: List the programming languages, libraries, and frameworks used for development.
 - Testing Strategy: Outline how the game will be tested (unit tests, integration tests, manual testing).
+
+-**Enemy spawning**: At a certain distance away from the base there will be a zone with a certain width and height. For this example its 100x100. Every zone will have an list which contains enemies which it will spawn. After a wave the enemies will get a stronger and the spawners will spawn extra enemies.
