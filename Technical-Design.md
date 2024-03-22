@@ -43,7 +43,6 @@ graph TD;
    Player_Target --> Move_To_Player;
    Get_Nearest_Structure --> Find_Nearest_Structure;
    Move_To_Player & Find_Nearest_Structure --> Is_Enemy_At_Target?;
-   Start((Start)) --> Is_Enemy_At_Target?;
    Is_Enemy_At_Target? --> |Yes| Attack_Target;
    Is_Enemy_At_Target? --> |No| Move_Towards_Target;  
    Attack_Target --> Target_Dead?;
