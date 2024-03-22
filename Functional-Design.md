@@ -54,7 +54,7 @@ The enemy has 4 main things to follow, like:
 **Targeting:**
 The Enemy has to Target the nearest target it's at, but the player is its first and highest priority, even if the enemy is at the nearest building.
 
-![targetEnemy](https://github.com/DaanKikkert/PVB/assets/47526227/50d298e0-3a63-4f1d-90c4-3f24550f0cde)
+![targetEnemy](https://cdn.discordapp.com/attachments/997077680765800569/1220707903334252565/boom.png?ex=660febd3&is=65fd76d3&hm=da044d4cbd6933d30c7a0296489b8488bbc62719ce814a44cbf11878bb454bfe&)
 
 **Movement:**
 The Enemy is able to walk towards the target.
