@@ -39,16 +39,16 @@ Example: Texture_Ground_D_v3
 | ------------- | ------------- | ------------- | ------------- | 
 | `Textures:` | Texture_ |  |  | 
 | `Textures (Diffuse/Albedo/Base/Colour):` | Texture_ | _D |  |
-| `Textures (Normal):` | Texture_ | _N |  |
-| `Textures (Roughness):` | Texture_ | _R |  |
-| `Textures (Alpha/Opacity):` | Texture_ | _A |  |
-| `Textures (Ambient Occlusion):` | Texture_ | _AO |  |
-| `Textures (Height Map):` | Texture_ | _HM |  |
-| `Textures (Emissive):` | Texture_ | _E |  |
-| `Textures (Mask):` | Texture_ | _M |  |
-| `Textures (Specular):` | Texture_ | _S |  |
-| `Textures (Packed):` | Texture_ |  |  |
-| `Textures (Cube):` | Texture_ | _C |  |
+| `Textures (Normal):` | T_ | _N |  |
+| `Textures (Roughness):` | T_ | _R |  |
+| `Textures (Alpha/Opacity):` | T_ | _A |  |
+| `Textures (Ambient Occlusion):` | T_ | _AO |  |
+| `Textures (Height Map):` | T_ | _HM |  |
+| `Textures (Emissive):` | T_ | _E |  |
+| `Textures (Mask):` | T_ | _M |  |
+| `Textures (Specular):` | T_ | _S |  |
+| `Textures (Packed):` | T_ |  |  |
+| `Textures (Cube):` | T_ | _C |  |
 | `Media:` |  |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Audio Name Convention:**
