@@ -1,4 +1,4 @@
-## Core Gameplay
+# Core Gameplay
 
 Top-down/Isometric horde survival game
 In this game players need to defend a central base from waves of enemy hordes. Enemies continue to spawn in waves until the base is destroyed. The players need to keep defeating all the enemies until it becomes too difficult to keep up. If the base is destroyed the round will automatically reset after a short loss screen. 
