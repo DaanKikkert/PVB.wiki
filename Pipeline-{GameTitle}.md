@@ -30,14 +30,6 @@ Rigging is done in Maya or Blender.
 ## Prefabs
 All prefabs should have an empty game object as a parent. This is done so that each child object of a prefab can easily be scaled and positioned individually without affecting other parts of the prefab. the transform values of the empty parent object should all be reset to defaults when the object is made into a prefab.
 
-## Tools
-###  **Graphics**: 
-- Adobe Photoshop 
-- Blender 
-- Maya
-- 3DS max 
-- Indesign
-- Substance painter
 ###  **Version Control**:
 - Git
 - GitHub
