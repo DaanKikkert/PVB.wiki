@@ -8,8 +8,7 @@ List of Links:
 | - [GitFlow](https://github.com/DaanKikkert/PVB/wiki/Gitflow) | The agreements we have made together as an team how the git branches should work |
 | - [Pipeline](https://github.com/DaanKikkert/PVB/wiki/Pipeline) | |
 | - [Technical Design](https://github.com/DaanKikkert/PVB/wiki/Technical-Design) |  |
-| - [Functional Design](https://github.com/DaanKikkert/PVB/wiki/Functional-Design) |
-| - [Asset Workflow](https://github.com/DaanKikkert/PVB/wiki/Asset-Workflow) |  |
+| - [Functional Design](https://github.com/DaanKikkert/PVB/wiki/Functional-Design) | |
 | - [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/) |  |
 | - [Code Conventions](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions) |   |
 
