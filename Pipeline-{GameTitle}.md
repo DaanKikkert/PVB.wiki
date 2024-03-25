@@ -32,13 +32,19 @@ All prefabs should have an empty gameobject as a parent. This is done so that ea
 ###  **Graphics**: 
 Adobe Photoshop, Blender, Maya, 3DS max, Indesign, Substance painter
 ###  **Version Control**:
-Git, GitHub, Github Desktop
+- Git
+- GitHub
+- Github Desktop
 ###  **Project Management**: 
-Trello, Miro
+- Trello 
+- Miro
 ###  **Contact**: 
-Discord
+- Discord
 ###  **IDE**: 
-Visual studio Code, Rider
+- Visual studio Code 
+- Rider
+###  **Packages**
+- Probuilder
 
 ## Testing
 
