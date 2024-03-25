@@ -17,7 +17,7 @@ We decided to use Unity as most of the team has the most experience in it. Unity
 We decided to use this version of Unity because its the latest Unity version with LTS which is the most stable unity version which means it has a much lower chance of crashing or breaking.
 
 ## Models
-For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit-scale should be 1.
+For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit-scale should be 1 unit = 1 meter.
 
 ## Texturing
 for texturing we use Photoshop and Substance designer. Substance designer is used for tiling environmental textures while Photoshop is used for all other textures. All texture resolutions should be in a power of two (for example 512x512) with preferably equal length and width unless otherwise necessary. Textures should never use the alpha channel, unless it is a color/albedo/diffuse texture that also requires the alpha channel for transparency/opacity.
