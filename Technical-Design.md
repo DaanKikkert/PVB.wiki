@@ -36,9 +36,9 @@ graph TD;
 
 The enemy then gets an script for targeting, movement and attacking, within the targeting script, the script will target the nearest structure it finds, if the player comes near the enemy, it will target the player. 
 
-For the Enemy movement script, it will use the navmesh to get to the nearest structure for the enemy to attack, if the player gets to close to the enemy, the enemy will follow the player so it can attack the player.
+For the Enemy movement script, it will use the navmesh to get to the nearest structure for the enemy to attack, if the player gets too close to the enemy, the enemy will follow the player so it can attack the player.
 
-When the Enemy uses the Attacking script, it will give the player or the structure it hits, damage. If the player or structure have an health of 0 or below, the player dies or the structure collapses.
+When the Enemy uses the Attacking script, it will give the player or the structure it hits damage. If the player or structure has a health value of 0 or below, the player dies or the structure collapses.
 
 ```mermaid
 graph TD;
