@@ -16,7 +16,7 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 
 ##  Enemy wave spawning
 
-On wave 1 each zone will have the exact same amount of zombies that it will spawn. Itll use a for loop so it itterates through the total spawn ammount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn untill it has spawned the amount of enemies its required to.
+On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
 
 ```mermaid
 graph TD;
@@ -24,7 +24,7 @@ graph TD;
     Wave-starts--> Get-current-wave;
     Get-current-wave--> Calculate-enemies-Count
     Calculate-enemies-Count-->Spawn-enemies
-    Add-Health-Corrolating-To-Wave-->Spawn-enemies
+    Add-Health-Correlating-To-Wave-->Spawn-enemies
     Spawn-enemies-->Killed-all-enemies?
     Killed-all-enemies?--> |Safe period| Wave-starts;
 
