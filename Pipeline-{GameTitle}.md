@@ -20,7 +20,7 @@ We decided to use this version of Unity because its the latest Unity version wit
 For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit-scale should be 1.
 
 ## Texturing
-for texturing we use Photoshop and Substance designer. 
+for texturing we use Photoshop and Substance designer. Substance designer is used for tiling environmental textures
 
 ## Rigging
 Rigging is done in Maya or Blender.
