@@ -30,7 +30,12 @@ All prefabs should have an empty gameobject as a parent. This is done so that ea
 
 ## Tools
 ###  **Graphics**: 
-Adobe Photoshop, Blender, Maya, 3DS max, Indesign, Substance painter
+- Adobe Photoshop 
+- Blender 
+- Maya
+- 3DS max 
+- Indesign
+- Substance painter
 ###  **Version Control**:
 - Git
 - GitHub
