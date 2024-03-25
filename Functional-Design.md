@@ -58,10 +58,10 @@ The enemy has 4 main things to follow, like:
 The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest target, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
 
 **Movement:**
-The Enemy is able to walk towards the target of structure or the player to attack them. If they target the player, they will stop at nothing to catch the player, while if the enemy is going for an normal structure, it will casually go for the nearest structure to destroy.
+The Enemy is able to walk towards the target to attack them, which can be either the players or a structure. If they target the player, they will stop for nothing to catch the player, if the enemy is going for a structure instead, it will target and go to the nearest structure to destroy it.
 
 **Attacking:**
-The enemy is able to attack the structure or player it's targeting, until the player or structure have 0 health. Making the player dead or the structure collapse.
+The enemy is able to attack the structure or player it's targeting, until the player or structure has 0 health which results in either killing the player or destroying the structure.
 
 **Dying:**
-The enemy is able to die after the health of the enemy reaches 0 after the player or the structure that is shooting the enemy has shot them or hit them by their projectiles or for the player hit by an sword.
+The enemy is able to die after the health of the enemy reaches 0 after the player or the structure that is attacking the enemy has shot them with a gun/ranged weapon or attacked them with a sword.
