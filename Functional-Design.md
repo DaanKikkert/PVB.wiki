@@ -55,7 +55,7 @@ The enemy has 4 main things to follow, like:
 ![targetEnemy](https://cdn.discordapp.com/attachments/997077680765800569/1220708181387382934/boom.png?ex=660fec16&is=65fd7716&hm=d9ded0a8abdf2718af2f1ed6eac6d9efed29dd6649e70455ede18c8367adb527&)
 
 **Targeting:**
-The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest on point, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
+The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest target, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
 
 **Movement:**
 The Enemy is able to walk towards the target of structure or the player to attack them. If they target the player, they will stop at nothing to catch the player, while if the enemy is going for an normal structure, it will casually go for the nearest structure to destroy.
