@@ -14,7 +14,7 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 - Development Tools & Technologies: List the programming languages, libraries, and frameworks used for development.
 - Testing Strategy: Outline how the game will be tested (unit tests, integration tests, manual testing).
 
-** Enemy wave spawning
+##  Enemy wave spawning
 
 On wave 1 each zone will have the exact same amount of zombies that it will spawn. Itll use a for loop so it itterates through the total spawn ammount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn untill it has spawned the amount of enemies its required to.
 
