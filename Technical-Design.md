@@ -32,7 +32,7 @@ graph TD;
 
 ```
 
-- **Enemy AI:**
+## Enemy AI
 
 The enemy then gets an script for targeting, movement and attacking, within the targeting script, the script will target the nearest structure it finds, if the player comes near the enemy, it will target the player. 
 
