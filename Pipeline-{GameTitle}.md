@@ -14,7 +14,7 @@
 We decided to use Unity as most of the team has the most experience in it. Unity also seems the most well-suited for making high-performance web-games out of all considered options. We are using the Universal Render Pipeline because we believe it gives the best balance between visuals and performance.
 
 ### Version: **2022.3.19f1**
-We decided to use this version of Unity because it's the latest Unity version with LTS which is the most stable unity version which means it has a much lower chance of crashing or breaking.
+We decided to use this version of Unity because it's the latest Unity version with LTS. This means it is likely the most stable version of Unity while still being mostly up to date with features.
 
 ## Models
 For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit scale should be 1 unit = 1 meter, with X-forward, Z-right, Y-up orientation. Once exported, the artist makes a new github branch to import the model. Once imported, the artist verifies the orientation and scale of the model, imports textures, creates materials, and applies the textures and materials . All static environmental models should be made into a complete prefab by the artist. Once finished, this is uploaded to github and a pull request is made.
@@ -24,8 +24,9 @@ for texturing we use Photoshop and Substance designer. Substance designer is use
 
 ## Shaders
 Shaders must be made in-engine, as shaders from other sources (for example Blender shaders) are not supported in the final product
+
 ## Rigging
-Rigging is done in Maya or Blender.
+Rigging is done in Maya or Blender. Preferably by the artist that made the model.
 
 ## Prefabs
 All prefabs should have an empty game object as a parent. This is done so that each child object of a prefab can easily be scaled and positioned individually without affecting other parts of the prefab. the transform values of the empty parent object should all be reset to defaults when the object is made into a prefab.
