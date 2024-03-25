@@ -23,7 +23,7 @@ For modeling we use either Blender , 3DS Max or Maya. A model needs to be export
 for texturing we use Photoshop and Substance designer. Substance designer is used for tiling environmental textures while Photoshop is used for all other textures. All texture resolutions should be in a power of two (for example 512x512 or 256X1024) with preferably equal length and width unless otherwise necessary. Textures should never use the alpha channel, unless it is a color/albedo/diffuse texture that also requires the alpha channel for transparency/opacity.
 
 ## Shaders
-Shaders must be made in-engine, as shaders from other sources (for example Blender shaders) are not supported in the final product
+Shaders must be made in-engine, as shaders from other sources (for example Blender shaders) are not supported in the final product.
 
 ## Rigging
 Rigging is done in Maya or Blender. Preferably by the artist that made the model.
