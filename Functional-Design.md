@@ -19,7 +19,7 @@ Players can build structures such as ballistas in order to help them hold back t
 *When you create functional design for a feature you should add it here*
 
 
-## Player Functions:
+## Player Functions
 
 The player has to obey within the few rules it has with the following features is needed:
 - Movement
