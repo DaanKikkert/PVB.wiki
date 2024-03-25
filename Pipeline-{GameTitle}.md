@@ -17,7 +17,7 @@ We decided to use Unity as most of the team has the most experience in it. Unity
 We decided to use this version of Unity because it's the latest Unity version with LTS. This means it is likely the most stable version of Unity while still being mostly up to date with features.
 
 ## Models
-For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. the scale should be 0.0.0 and the unit scale should be 1 unit = 1 meter, with X-forward, Z-right, Y-up orientation. Once exported, the artist makes a new github branch to import the model. Once imported, the artist verifies the orientation and scale of the model, imports textures, creates materials, and applies the textures and materials . All static environmental models should be made into a complete prefab by the artist. Once finished, this is uploaded to github and a pull request is made.
+For modeling we use either Blender , 3DS Max or Maya. A model needs to be exported as an FBX. The scale should be 0.0.0 and the unit scale should be 1 unit = 1 meter, with X-forward, Z-right, Y-up orientation. Once exported, the artist makes a new GitHub branch to import the model. Once imported, the artist verifies the orientation and scale of the model, imports textures, creates materials, and applies the textures and materials . All static environmental models should be made into a complete prefab by the artist. Once finished, this is uploaded to GitHub and a pull request is made.
 
 ## Texturing
 for texturing we use Photoshop and Substance designer. Substance designer is used for tiling environmental textures while Photoshop is used for all other textures. All texture resolutions should be in a power of two (for example 512x512 or 256X1024) with preferably equal length and width unless otherwise necessary. Textures should never use the alpha channel, unless it is a color/albedo/diffuse texture that also requires the alpha channel for transparency/opacity.
@@ -34,7 +34,7 @@ All prefabs should have an empty game object as a parent. This is done so that e
 ###  **Version Control**:
 - Git
 - GitHub
-- Github Desktop
+- GitHub Desktop
 ###  **Project Management**: 
 - Trello 
 - Miro
