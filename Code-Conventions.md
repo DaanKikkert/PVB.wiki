@@ -1,6 +1,6 @@
 Unity C# code conventions.
 
-All code should be in English. Always try to adhere to the Single Responsibility Principle. And make sure the code is DRY (Don't Repeat Yourself)
+All code should be in English. Always try to adhere to the [Single Responsibility Principle](https://en.wikipedia.org/wiki/Single_responsibility_principle). And make sure the code is [DRY (Don't Repeat Yourself)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 
 ##  Casing
 
