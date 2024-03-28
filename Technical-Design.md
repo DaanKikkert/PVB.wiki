@@ -14,6 +14,9 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 - Development Tools & Technologies: List the programming languages, libraries, and frameworks used for development.
 - Testing Strategy: Outline how the game will be tested (unit tests, integration tests, manual testing).
 
+##  Player turning
+The turning of the player will use an raycast. The cursor will aim at a point in the scene itll return a vector 3 which will subtract from the current position so I know what the direction is and set that as the rotation.
+
 ##  Enemy wave spawning
 
 On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
