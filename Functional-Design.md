@@ -65,3 +65,8 @@ The enemy is able to attack the structure or player it's targeting, until the pl
 
 **Dying:**
 The enemy is able to die after the health of the enemy reaches 0 after the player or the structure that is attacking the enemy has shot them with a gun/ranged weapon or attacked them with a sword.
+
+### Castle:
+
+## Dynamic Player Spawning:
+The player can spawn at any point which we desire. It will be flexible so it's adjustable to the map. 
