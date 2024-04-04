@@ -68,3 +68,23 @@ The enemy is able to die after the health of the enemy reaches 0 after the playe
 
 ## Dynamic Player Spawning:
 The player can spawn at any point which we desire. It will be flexible so it's adjustable to the map. 
+
+## Universal Health
+Health Features:
+
+•	Healing
+
+•	Setting max health
+
+•	Death
+
+
+The universal health script has 3 main functions:
+
+1: Setting the max health for objects which use the Universal Health script. The objects can differentiate in health so its required that we can set the health value via the inspector.
+
+2: The amount of healing an object which uses the Universal Health script receives can differentiate per object and changes according to the healing source.
+
+3: Death will be regulated by the Universal Health script and when an object with a health value reaches 0 health, the object will die.
+
+In the prefabs each object can receive its own max health.
