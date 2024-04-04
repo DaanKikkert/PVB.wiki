@@ -85,6 +85,5 @@ The universal health script has 3 main functions:
 
 2: The amount of healing an object which uses the Universal Health script receives can differentiate per object and changes according to the healing source.
 
-3: Death will be regulated by the Universal Health script and when an object with a health value reaches 0 health, the object will die.
+3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
 
-In the prefabs each object can receive its own max health.
