@@ -63,3 +63,8 @@ graph TD;
 
 
 ```
+
+## Universal Health Script
+
+This script is used by every single object that needs health, like the player, enemy, structures or the main base, the Enemy deals damage to the base, structures or player, the Player deals damage to enemies, and some structures can deal damage to the enemy. 
+
