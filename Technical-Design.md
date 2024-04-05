@@ -91,13 +91,10 @@ class Player {
 
 class Enemy {
     + DealDamage(target: HealthSystem): void
+    + DealDamage(stucture: Structure): void
 }
 
 class Structure {
-    + DealDamage(enemy: Enemy): void
-}
-
-class Base {
     + DealDamage(enemy: Enemy): void
 }
 
