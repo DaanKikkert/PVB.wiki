@@ -41,11 +41,13 @@ Hoe gaan wij het verbeteren:
 -	Duidelijker presentatie alsof je een kind een presentatie geeft.
 
 Plannen voor sprint review 2:
--	Forced Tutorial maken  
--	Core gameplay maken
--	Demo maken
--	Alles ombouwen wat wij hadden belooft van Sprint Review 1
--	Benamingen Folder structuur 
+-	Demo
+-	User Testen
+-	Core pillars
+-	Verwerken in project
+-	Op bord schrijven wat wij gaan doen
+-	Begin van week, opschrijven wat af moet van vorige week
+-	Elke vrijdag een nieuwe build maken
 
 ---------------------------------------------------------------
 # Retrospectives Sprint 2: 
