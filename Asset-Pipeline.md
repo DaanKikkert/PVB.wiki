@@ -31,27 +31,6 @@ All prefabs should have an empty game object as a parent. This is done so that e
 ##  Version Control
 We use GitHub for our version control, see [Gitflow](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 
-
-###  **Project Management**: 
-- Trello 
-- Miro
-###  **Contact**: 
-- Discord
-###  **IDE**: 
-- Visual studio Code 
-- Rider
-###  **Packages**
-- Probuilder
-- Photon pun
-
-## Testing
-
-### How will we test
-We will test every mechanic during development with 2 methods. The normal way is to use the mechanic as intended and doing the complete opposite of the mechanic. Example if you walk against something and an event is supposed to trigger then first we will walk against it against each side of the object to see if it works as intended. With the gamebreaking method we will try and barely touch the object.
-
-### When will we test
-We will test a mechanic after its individual usage is finished. If it works with different mechanics we will test it again to see if the two mechanics are not breaking the other.
-
 ## GitHub flow
 **Gitflow**: [See Gitflow page](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 ## Conventions
@@ -61,21 +40,4 @@ We will test a mechanic after its individual usage is finished. If it works with
 
 **Asset naming conventions**:
 [See asset naming conventions page](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions)
-
-
-## Client requirements
-### Always live
-The game must always have a running server. the player should be able to join and immediately play.
-### Co-Op
-The game must be able to play with one or more people. It should have as little delay as possible 
-### Communication
-In the game you should be able to interact with each other with the use of emotes and no other way so no voice and no text.
-### Online progression
-After leaving the game the player should be able to rejoin and pick up where they left off.
-### Instant gaming
-The player should be able to join and play the game after booting it up with a max of 5 seconds delay.
-### Meaningful connections
-The players should really work together and feel like if the other wasn't there they couldn't have done it.
-
-## Styleboard
 
