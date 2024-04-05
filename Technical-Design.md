@@ -65,8 +65,10 @@ graph TD;
 ```
 
 ## Universal Health Script
+This script is used by every single object that needs health, like the player, enemy, structures or the main base.
 
-This script is used by every single object that needs health, like the player, enemy, structures or the main base, the Enemy deals damage to the base, structures or player, the Player deals damage to enemies, and some structures can deal damage to the enemy. 
+### Damage Dealing (Universal Health)
+This script gets used to damage to damage each object that are bound to categories, the Enemy, the Player, the Structure and the main base. the Enemy deals damage to the base, structures or player, the Player deals damage to enemies, and some structures can deal damage to the enemy. 
 
 ```mermaid
 graph TD;
