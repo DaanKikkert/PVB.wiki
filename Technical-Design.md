@@ -80,30 +80,3 @@ graph TD;
     K[Structure] -->|DealDamage| J
     M[Base] -->|DealDamage| J
 ```
-<!--
-@startuml Healthsystem
-
-class HealthSystem {
-    + currentHealth: int
-    + maxHealth: int
-    + TakeDamage(amount: int): void
-    + Heal(amount: int): void
-}
-
-class Player {
-    + DealDamage(enemy: Enemy): void
-}
-
-class Enemy {
-    + DealDamage(target: HealthSystem): void
-    + DealDamage(stucture: Structure): void
-}
-
-class Structure {
-    + DealDamage(enemy: Enemy): void
-}
-
-Player --> HealthSystem
-Enemy --> HealthSystem
-Structure --> HealthSystem
-```
