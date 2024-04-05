@@ -68,3 +68,41 @@ graph TD;
 
 This script is used by every single object that needs health, like the player, enemy, structures or the main base, the Enemy deals damage to the base, structures or player, the Player deals damage to enemies, and some structures can deal damage to the enemy. 
 
+```mermaid
+graph TD;
+    A[Player] -->|DealDamage| B[Enemy]
+    C[Enemy] -->|DealDamage| D[HealthSystem]
+    E[Structure] -->|DealDamage| D
+    F[Base] -->|DealDamage| D
+```
+<!--
+@startuml Healthsystem
+
+class HealthSystem {
+    + currentHealth: int
+    + maxHealth: int
+    + TakeDamage(amount: int): void
+    + Heal(amount: int): void
+}
+
+class Player {
+    + DealDamage(enemy: Enemy): void
+}
+
+class Enemy {
+    + DealDamage(target: HealthSystem): void
+}
+
+class Structure {
+    + DealDamage(enemy: Enemy): void
+}
+
+class Base {
+    + DealDamage(enemy: Enemy): void
+}
+
+Player --> HealthSystem
+Enemy --> HealthSystem
+Structure --> HealthSystem
+Base --> HealthSystem
+```
