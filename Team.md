@@ -3,7 +3,7 @@
 | ---------- | ----- |
 | [Byron van Herrewaarden](https://mrboss2003.wixsite.com/my-portfolio) | Developer |
 | [Daan Kikkert](https://daankikkertdev.nl/) | Lead Developer, Git Manager, Scrum Manager Dev |
-| [Dirk ten Have](https://dirk-ten-have.nl) | Notulist |
+| [Dirk ten Have](https://dirk-ten-have.nl) | Developer, Notulist |
 | [Guido van der Kort](https://guidovdkort.nl) | Developer |
 --------------------------------------------------
 | Artist: | Role: |
