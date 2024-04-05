@@ -1,18 +1,6 @@
 # Retrospectives Sprint 1: 
 ---------------------------------------------------------------
 
-Wat kan er beter: 
--	Communicatie
--	Afspraken
--	Eigen taken bewaken
--	Weten wat je moet doen
--	Duidelijkheid aan benaming structuur
--	Vaker progressie delen
--	Discord channels schoner houden
--	Beter onze progressie uitleggen
--	Betere taak verdeling
--	Geen taken toevoegen die niet geplant zijn.
-
 Wat ging goed: 
 -	Snel met concept gekomen
 -	Besprekingen gingen beter
@@ -29,6 +17,18 @@ Wat ging niet goed:
 -	Betere stand downs
 -	Communicatie via discord channels
 -	Concentratie
+
+Wat kan er beter: 
+-	Communicatie
+-	Afspraken
+-	Eigen taken bewaken
+-	Weten wat je moet doen
+-	Duidelijkheid aan benaming structuur
+-	Vaker progressie delen
+-	Discord channels schoner houden
+-	Beter onze progressie uitleggen
+-	Betere taak verdeling
+-	Geen taken toevoegen die niet geplant zijn.
 
 Hoe gaan wij het verbeteren: 
 -	Visuele stand downs voor devs en artists
