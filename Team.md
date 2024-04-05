@@ -9,6 +9,6 @@
 | Artist: | Role: |
 | ---------- | ----- |
 | [Kyle Pechler](https://www.artstation.com/kyle_pechler) | Game Artist |
-| [Max de Jong](https://www.artstation.com/maximilliaan) | P.O. Contact |
+| [Max de Jong](https://www.artstation.com/maximilliaan) | Game Artist, P.O. Contact |
 | [Nando Dobal](https://www.artstation.com/nando_dobal) | Lead Artist, Scrum Manager Art |
 --------------------------------------------------
