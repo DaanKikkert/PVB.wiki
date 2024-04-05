@@ -71,9 +71,14 @@ This script is used by every single object that needs health, like the player, e
 ```mermaid
 graph TD;
     A[Player] -->|DealDamage| B[Enemy]
-    C[Enemy] -->|DealDamage| D[HealthSystem]
-    E[Structure] -->|DealDamage| D
-    F[Base] -->|DealDamage| D
+    C[Structure] -->|DealDamage| D[Enemy]
+    E[Enemy] -->|DealDamage| F[Player]
+    E -->|DealDamage| G[Structure]
+    E -->|DealDamage| H[Base]
+
+    I[Enemy] -->|DealDamage| J[HealthSystem]
+    K[Structure] -->|DealDamage| J
+    M[Base] -->|DealDamage| J
 ```
 <!--
 @startuml Healthsystem
@@ -97,12 +102,6 @@ class Enemy {
 class Structure {
     + DealDamage(enemy: Enemy): void
 }
-
-Player --> Enemy
-Structure --> Enemy
-Enemy --> Player
-Enemy --> Structure
-Enemy --> Base
 
 Player --> HealthSystem
 Enemy --> HealthSystem
