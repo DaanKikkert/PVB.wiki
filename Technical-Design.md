@@ -98,8 +98,13 @@ class Structure {
     + DealDamage(enemy: Enemy): void
 }
 
+Player --> Enemy
+Structure --> Enemy
+Enemy --> Player
+Enemy --> Structure
+Enemy --> Base
+
 Player --> HealthSystem
 Enemy --> HealthSystem
 Structure --> HealthSystem
-Base --> HealthSystem
 ```
