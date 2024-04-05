@@ -5,7 +5,6 @@
 - [Testing](#Testing)
 - [Gitflow](#Gitflow)
 - [Conventies](#Conventies)
-- [Client requirements](#Client-requirements)
 
 ## Engine
 ### Game engine: **Unity**
