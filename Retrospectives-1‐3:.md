@@ -1,4 +1,4 @@
-# Retrospective 1: 
+# Retrospectives Sprint 1: 
 ---------------------------------------------------------------
 
 Wat kan er beter: 
@@ -46,3 +46,11 @@ Plannen voor sprint review 2:
 -	Demo maken
 -	Alles ombouwen wat wij hadden belooft van Sprint Review 1
 -	Benamingen Folder structuur 
+
+---------------------------------------------------------------
+# Retrospectives Sprint 2: 
+---------------------------------------------------------------
+
+---------------------------------------------------------------
+# Retrospectives Sprint 3: 
+---------------------------------------------------------------
