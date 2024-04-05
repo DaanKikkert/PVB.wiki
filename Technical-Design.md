@@ -75,8 +75,4 @@ graph TD;
     E[Enemy] -->|DealDamage| F[Player]
     E -->|DealDamage| G[Structure]
     E -->|DealDamage| H[Base]
-
-    I[Enemy] -->|DealDamage| J[HealthSystem]
-    K[Structure] -->|DealDamage| J
-    M[Base] -->|DealDamage| J
 ```
