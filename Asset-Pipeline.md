@@ -28,9 +28,6 @@ Rigging is done in Maya or Blender. Preferably by the artist that made the model
 ## Prefabs
 All prefabs should have an empty game object as a parent. This is done so that each child object of a prefab can easily be scaled and positioned individually without affecting other parts of the prefab. the transform values of the empty parent object should all be reset to defaults when the object is made into a prefab.
 
-##  Version Control
-We use GitHub for our version control, see [Gitflow](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
-
 ## GitHub flow
 **Gitflow**: [See Gitflow page](https://github.com/DaanKikkert/PVB/wiki/Gitflow)
 ## Conventions
