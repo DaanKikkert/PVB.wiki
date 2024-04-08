@@ -130,8 +130,8 @@ Follow these standard rules when naming your classes and interfaces:
 public class ExampleClass : MonoBehaviour
 {
 
-    public int PublicField;
-    public static int MyStaticField;
+    public int publicField;
+    public static int myStaticField;
 
     private int packagePrivate;
     private int myPrivate;
