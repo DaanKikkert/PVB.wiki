@@ -49,6 +49,7 @@ Example: Texture_Ground_D_v3
 | `Textures (Specular):` | T_ | _S |  |
 | `Textures (Packed):` | T_ |  |  |
 | `Textures (Cube):` | T_ | _C |  |
+| `Render Texture` | RT_ |  |  |
 | `Media:` |  |  |  |
 ---------------------------------------------------------------------------------------------
 ## **Audio Name Convention:**
