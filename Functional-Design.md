@@ -87,3 +87,7 @@ The universal health script has 3 main functions:
 
 3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
 
+## Structure Placement
+
+
+
