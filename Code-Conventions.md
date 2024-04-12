@@ -194,6 +194,7 @@ Functions perform actions, so apply these rules to name them accordingly:
 * **Start the name with a verb:** Add context if necessary (e.g., **GetDirection**, **FindTarget**, etc.)
 * **Use camel case for parameters:** Format parameters passed into the functions like local variables.
 * **Functions returning bool should ask questions:** Much like Boolean variables themselves, prefix functions with a verb if they return a true-false condition. This phrases them in the form of a question (e.g., **IsGameOver**, **HasStartedTurn**).
+* **Functions should always be separated by a line**
 
 ```cs
 // EXAMPLE: Methods start with a verb.
