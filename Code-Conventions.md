@@ -117,6 +117,9 @@ else
    ExampleFunction();
    AnotherFunction();
 }
+
+if(_anotherExample)
+   SecondExampleFunction();
 ```
 
 ## Classes
