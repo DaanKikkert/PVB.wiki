@@ -38,7 +38,7 @@ The player has to obey within the few rules it has with the following features i
 At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic it'll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themselves will have some extra health
 
 
-![SpawningVS](https://media.discordapp.net/attachments/1220653411909894205/1220653561084510231/Zones.png?ex=660fb937&is=65fd4437&hm=ef08304079f0296a6eff44ab1dc2c59a1996304d157d3850db63177feb354f69&=&format=webp&quality=lossless&width=473&height=473)
+![Spawn](https://github.com/DaanKikkert/PVB/assets/70703520/467b2db5-4ed4-4d2a-a8fa-cc7aedf1fde2)
 
 
 In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones.
