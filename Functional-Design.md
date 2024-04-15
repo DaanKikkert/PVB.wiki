@@ -88,6 +88,6 @@ The universal health script has 3 main functions:
 
 ## Structure Placement
 
-![StructurePlacement](https://github.com/DaanKikkert/PVB/assets/47526227/f0b422e9-f239-43cf-a196-a6d96b61e41e)
+![Lmao](https://github.com/DaanKikkert/PVB/assets/47526227/a1bec06a-38ad-4d4b-893d-e77fbdb19c51)
 
 
