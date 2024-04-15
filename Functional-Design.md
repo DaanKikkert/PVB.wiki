@@ -51,8 +51,7 @@ The enemy has 4 main things to follow, like:
 - Attacking
 - Dying
 
-
-![targetEnemy](https://cdn.discordapp.com/attachments/997077680765800569/1220708181387382934/boom.png?ex=660fec16&is=65fd7716&hm=d9ded0a8abdf2718af2f1ed6eac6d9efed29dd6649e70455ede18c8367adb527&)
+![targetEnemy](https://github.com/DaanKikkert/PVB/assets/47526227/c376727f-29e5-4244-b4f0-dfd0f87d1bf6)
 
 **Targeting:**
 The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest target, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
@@ -89,5 +88,6 @@ The universal health script has 3 main functions:
 
 ## Structure Placement
 
+![StructurePlacement](https://github.com/DaanKikkert/PVB/assets/47526227/f0b422e9-f239-43cf-a196-a6d96b61e41e)
 
 
