@@ -88,6 +88,10 @@ The universal health script has 3 main functions:
 
 ## Structure Placement
 
+When the player comes upon an place that isn't occupied and on an placeholder in the map, the player gains the chance to place an structure there to defend the main base against the enemies that try to attack the main base.
+
 ![Lmao](https://github.com/DaanKikkert/PVB/assets/47526227/a1bec06a-38ad-4d4b-893d-e77fbdb19c51)
+
+After the structure is spawned in, the structure will target the nearest enemy and shoot at it until it's dead. 
 
 
