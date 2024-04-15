@@ -94,4 +94,5 @@ When the player comes upon an place that isn't occupied and on an placeholder in
 
 After the structure is spawned in, the structure will target the nearest enemy and shoot at it until it's dead. 
 
+![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
 
