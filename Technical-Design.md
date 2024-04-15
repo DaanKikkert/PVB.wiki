@@ -78,3 +78,11 @@ graph TD;
     E -->|DealDamage| G[Structure]
     E -->|DealDamage| H[Base]
 ```
+
+## Structure Building: 
+
+This script gets used when the player is on an placeholder place, where they are able to buy structures from the shop, if the player already has placed an structure on there, they can't create another structure on the same place. 
+
+## Structure Behaviour:
+
+This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
