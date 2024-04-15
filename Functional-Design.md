@@ -37,7 +37,6 @@ The player has to obey within the few rules it has with the following features i
 ## Enemy wave spawning
 At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic it'll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themselves will have some extra health
 
-
 ![Spawn](https://github.com/DaanKikkert/PVB/assets/70703520/467b2db5-4ed4-4d2a-a8fa-cc7aedf1fde2)
 
 
