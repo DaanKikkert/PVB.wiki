@@ -92,6 +92,10 @@ When the player comes upon an place that isn't occupied and on an placeholder in
 
 ![Lmao](https://github.com/DaanKikkert/PVB/assets/47526227/a1bec06a-38ad-4d4b-893d-e77fbdb19c51)
 
+If the player is upon the placeholder site where they can build, they can open the shop menu, by pressing E, they have an list with structures they can choose to place. 
+
+![Shop](https://github.com/DaanKikkert/PVB/assets/47526227/2bb08197-12f9-4d9f-a464-d8e34d1cd50c)
+
 After the structure is spawned in, the structure will target the nearest enemy and shoot at it until it's dead. 
 
 ![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
