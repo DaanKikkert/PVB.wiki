@@ -51,7 +51,7 @@ The enemy has 4 main things to follow, like:
 - Attacking
 - Dying
 
-![targetEnemy](https://github.com/DaanKikkert/PVB/assets/47526227/c376727f-29e5-4244-b4f0-dfd0f87d1bf6)
+![targetEnemy](https://github.com/DaanKikkert/PVB/assets/47526227/5b224b66-10d2-44f3-892d-7af7253285ca)
 
 **Targeting:**
 The Enemy will target the nearest structure to attack, if the player is in range, despite the structure being the nearest target, the enemy will constantly follow the player and attack the player, because the player has the highest priority point to attack.
