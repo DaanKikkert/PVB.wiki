@@ -86,3 +86,8 @@ This script gets used when the player is on an placeholder place, where they are
 ## Structure Behaviour:
 
 This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
+
+
+## Classes system:
+
+A script called classes manager will have access to a folder where all the classes will be stored in. A class is an gameobject. object with its level written in a JSON file. So If a player selects a specific class it will load the Gameobject with all the correct scripts and stats.
