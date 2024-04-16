@@ -90,4 +90,7 @@ This script gets used when the enemy is close in range of the structure, the str
 
 ## Classes system:
 
-A script called classes manager will have access to a folder where all the classes will be stored in. A class is an gameobject. object with its level written in a JSON file. So If a player selects a specific class it will load the Gameobject with all the correct scripts and stats.
+A script called classes manager will have access to a folder where all the classes will be stored in. A class is an gameobject and a scriptableobject. object with its level written in a JSON file. So If a player selects a specific class it will load the Gameobject with all the correct scripts and stats. For when the player must pick their class it will use the scriptableObject. In the scriptableobject the following data will be stored:
+- Sprite
+- Name
+- Description
