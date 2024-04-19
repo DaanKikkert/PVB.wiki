@@ -23,7 +23,7 @@ for texturing we use Photoshop and Substance designer. Substance designer is use
 Shaders must be made in-engine, as shaders from other sources (for example Blender shaders) are not supported in the final product.
 
 ## Rigging
-Rigging is done in Maya or Blender. Preferably by the artist that made the model.
+Rigging is done in Maya or Blender. Preferably by the artist that made the model. 
 
 ## Prefabs
 All prefabs should have an empty game object as a parent. This is done so that each child object of a prefab can easily be scaled and positioned individually without affecting other parts of the prefab. the transform values of the empty parent object should all be reset to defaults when the object is made into a prefab.
