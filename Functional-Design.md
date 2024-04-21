@@ -8,6 +8,8 @@ When the player first joins the game they will be prompted with a class selectio
 
 ### Enemies
 Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. There will be several enemy types, some melee and some ranged. Ranged enemies are significantly less common, otherwise the game would become a total bullet hell. Only the weakest enemies will spawn in the early waves but as the game progresses stronger enemies will begin to spawn.
+![EnemySheet](https://github.com/DaanKikkert/PVB/assets/54845837/02c53b3f-749f-41d9-b757-589ccb479634)
+
 
 ### Shop
 The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 1 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
