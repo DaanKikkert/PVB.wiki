@@ -8,6 +8,7 @@ When the player first joins the game they will be prompted with a class selectio
 
 ### Enemies
 Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. There will be several enemy types, some melee and some ranged. Ranged enemies are significantly less common, otherwise the game would become a total bullet hell. Only the weakest enemies will spawn in the early waves but as the game progresses stronger enemies will begin to spawn.
+![EnemySheet](https://github.com/DaanKikkert/PVB/assets/54845837/d7e3ca6a-7415-48ff-a165-473fcc308901)
 
 
 ### Shop
