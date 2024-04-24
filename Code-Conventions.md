@@ -74,6 +74,9 @@ Consider these rules for your variables and fields:
 * Only use public if absolutely necessary. Only use [SerializeField] when the variable needs to be ajustable in the editor
 * Remember that you’ll need to use protected if you want this in a subclass later.
 
+**Specify data types consistently**: It needs to be immediately clear to anyone reading the script what each variable is and does.
+* Do not use "var" as this could be a number of things 
+
 ```cs
 //public variables should follow the default conventions
 public int publicExample;
