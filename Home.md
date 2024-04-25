@@ -9,6 +9,7 @@ List of Links:
 | - [Pipeline](https://github.com/DaanKikkert/PVB/wiki/Pipeline) | |
 | - [Technical Design](https://github.com/DaanKikkert/PVB/wiki/Technical-Design) |  |
 | - [Functional Design](https://github.com/DaanKikkert/PVB/wiki/Functional-Design) | |
+| - [Stand Ups and Downs](https://github.com/DaanKikkert/PVB/wiki/Stand-Ups-&-Stand-Downs)| This page is dedicated for the things we had done for every single day we were working on the game |
 | - [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/) |  |
 | - [Code Conventions](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions) |   |
 | - [Retrospectives](https://github.com/DaanKikkert/PVB/wiki/Retrospectives-1‐3:#retrospectives-sprint-2)| The Good, the Bad, the things we can make better, the things how we should make it better |
