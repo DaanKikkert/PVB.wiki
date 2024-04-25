@@ -97,4 +97,5 @@ A script called classes manager will have access to a folder where all the class
 
 ## Ping system:
 
-A script that 
+A script that handles the ping system: pings are GameObject prefabs that will be instantiated when you call a function
+
