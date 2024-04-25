@@ -263,7 +263,7 @@
 | Byron: | Bezig met wavespawning is nu gemerged, geleerd voor examen, veel besproken voor user stories. Morgen verwacht klaar aan game reset, morgen ook beginnen aan Internet functies. |
 | Daan: | Begonnen met de sprint planning, pull reviews doorgekeken, 2 pull request gemerged, Dirk geholpen met pull request, to do’s aangemaakt voor taken, trello en github opgeknapt. |
 | Dirk: | Hotfixes gedaan voor de castle HP, had de universele HP gemerged met de enemy, castle en structure, heb een functional tekening gemaakt voor volgende feature om structures neer te zetten, moet de 2e functional tekening maken voor UI, daarna ga ik morgen verder werken aan Structure placement.
-Guido: bezig geweest met emote systeem, kan draaien naar speler toe, kan zeggen vanwaar het vandaan komt. Moet nog uitvogelen hoe het nog werkt. |
+| Guido: | bezig geweest met emote systeem, kan draaien naar speler toe, kan zeggen vanwaar het vandaan komt. Moet nog uitvogelen hoe het nog werkt. |
 | Kyle: | Ziek |
 | Max: | Begin gemaakt aan 3x2 tile voor muur, is nog niet af, is een beginnetje, kijken wat de juiste stijl is. Kan beginnen met de toren. |
 | Nando: | Slime idle gemaakt, slime gemaakt, skelet character gemaakt en aan het riggen. |
