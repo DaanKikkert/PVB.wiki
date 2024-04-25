@@ -2,150 +2,113 @@
 
 ## 18-03-2024 Stand Up:
 
-Byron: Ziek
-
-Daan: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
-
-Dirk: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
-
-Guido: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
-
-Kyle: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
-
-Max: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
-
-Nando: Lezingen krijgen en uitkiezen welk opdracht wij voor gaan
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Ziek |
+| Daan: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan |
+| Dirk: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan | 
+| Guido: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan |
+| Kyle: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan | 
+| Max: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan | 
+| Nando: | Lezingen krijgen en uitkiezen welk opdracht wij voor gaan | 
 
 ## 18-03-2024 Stand Down:
 
-Byron: Ziek
-
-Daan: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
-
-Dirk: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
-
-Guido: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
-
-Kyle: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
-
-Max: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
-
-Nando: Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Ziek | 
+| Daan: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
+| Dirk: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
+| Guido: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
+| Kyle: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
+| Max: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
+| Nando: | Lezingen gekregen en uitkiezen welk opdracht wij voor gingen, en uitgezocht wat wij gaan maken | 
 
 
 
 ## 19-03-2024 Stand Up:
-
-Byron: Concept Bespreken
-
-Daan: Concept Bespreken
-
-Dirk: Concept Bespreken
-
-Guido: Ziek
-
-Kyle: Concept Bespreken
-
-Max: /
-
-Nando: Concept Bespreken
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Concept Bespreken |
+| Daan: | Concept Bespreken |
+| Dirk: | Concept Bespreken | 
+| Guido: | Ziek |
+| Kyle: | Concept Bespreken | 
+| Max: | / |
+| Nando: | Concept Bespreken |
 
 ## 19-03-2024 Stand Down:
 
-Byron: Concept gekozen, pipeline geschreven.
-
-Daan: Concept uitgekozen, Code conventions op github gemaakt
-
-Dirk: Concept uitgekozen, Asset Name Conventions op Wiki gemaakt
-
-Guido: Ziek
-
-Kyle: 
-
-Max:
-
-Nando: Concept gekozen, research gedaan, Asset list  gemaakt en assets gedownload voor demo
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Concept gekozen, pipeline geschreven. | 
+| Daan: | Concept uitgekozen, Code conventions op github gemaakt |
+| Dirk: | Concept uitgekozen, Asset Name Conventions op Wiki gemaakt |
+| Guido: | Ziek |
+| Kyle: | |
+| Max: | |
+| Nando: | Concept gekozen, research gedaan, Asset list  gemaakt en assets gedownload voor demo | 
 
 
 ## 21-03-2024 Stand Up:
 
-Byron:  Verder met de pipeline, 
-
-Daan: Code convention uitwerken, pipeline samenbespreken
-
-Dirk: Verder aan de Wiki werken, zodat het goed er uit ziet.
-
-Guido: Ziek
-
-Kyle: Referencies maken voor mood en style board
-
-Max: 
-
-Nando: Style en Moodboard referencies opzoeken
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: |  Verder met de pipeline, |
+| Daan: | Code convention uitwerken, pipeline samenbespreken |
+| Dirk: | Verder aan de Wiki werken, zodat het goed er uit ziet. |
+| Guido: | Ziek |
+| Kyle: | Referencies maken voor mood en style board |
+| Max: | |
+| Nando: | Style en Moodboard referencies opzoeken |
 
 ## 21-03-2024 Stand Down:
 
-Byron: Pipeline besproken, to do’s gemaakt, networking gewerkt.
-
-Daan: Code conventions, functional design gemaakt, pipeline besproken, alle conventions besproken
-
-Dirk: Aan trello board gewerkt, Asset name conventions aangepast, Team pagina aangemaakt via WIKI.
-
-Guido: Ziek
-
-Kyle: Referencie borden, schetsen gemaakt
-
-Max: Miro style board gemaakt
-
-Nando: AVO vakken, base character model alvast maken
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Pipeline besproken, to do’s gemaakt, networking gewerkt. |
+| Daan: | Code conventions, functional design gemaakt, pipeline besproken, alle conventions besproken |
+| Dirk: | Aan trello board gewerkt, Asset name conventions aangepast, Team pagina aangemaakt via WIKI. |
+| Guido: | Ziek |
+| Kyle: | Referencie borden, schetsen gemaakt |
+| Max: | Miro style board gemaakt |
+| Nando: | AVO vakken, base character model alvast maken |
 
 ## 22-03-2024 Stand Up:
 
-Byron:  To do’s schrijven, bespreken wat hij kan doen, functional designs maken, onderzoek doen over networking.
-
-Daan:  Git wiki afmaken, functional designs 
-
-Dirk: Verder met de Git Wiki en nog functional designs maken
-
-Guido: Ziek
-
-Kyle: Verder met moodboard en style board
-
-Max: Werken aan de moodboard en Styleboard
-
-Nando: Aan de assets werken, assets downloaden
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | To do’s schrijven, bespreken wat hij kan doen, functional designs maken, onderzoek doen over networking. |
+| Daan: | Git wiki afmaken, functional designs |
+| Dirk: | Verder met de Git Wiki en nog functional designs maken |
+| Guido: | Ziek |
+| Kyle: | Verder met moodboard en style board |
+| Max: | Werken aan de moodboard en Styleboard |
+| Nando: | Aan de assets werken, assets downloaden |
 
 ## 22-03-2024 Stand Down:
 
-Byron: Functional en technisch design gemaakt, meer onderzoek naar multiplayer
-
-Daan: Git wiki afgerond, trello taken toegevoegd, Unity project opgezet, mensen gesteunt met technical designs.
-
-Dirk: Functional en Technisch designs gemaakt van de enemy AI.
-
-Guido: Ziek
-
-Kyle: Asset list ingevult, stain gemotiveerd, referencies gezocht,
-
-Max: Referencies gezocht environment en characters, schetsen gemaakt voor gebouwen.
-
-Nando: Scene opgebouwd, schetsen gemaakt, models klaar voor demo.
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Functional en technisch design gemaakt, meer onderzoek naar multiplayer |
+| Daan: | Git wiki afgerond, trello taken toegevoegd, Unity project opgezet, mensen gesteunt met technical designs. | 
+| Dirk: | Functional en Technisch designs gemaakt van de enemy AI. |
+| Guido: | Ziek |
+| Kyle: | Asset list ingevult, stain gemotiveerd, referencies gezocht |
+| Max: | Referencies gezocht environment en characters, schetsen gemaakt voor gebouwen. |
+| Nando: | Scene opgebouwd, schetsen gemaakt, models klaar voor demo. |
 
 ## 25-03-2024 Stand Up:
 
-Byron:  Bezig zijn met de enemy wave spawner
-
-Daan:  Pipeline aanvullen, player movement maken, weapon system maken en packages toevoegen
-
-Dirk: Bezig zijn met de enemy behaviour
-
-Guido: Alles inlezen voor hoe wij het gaan doen, Werken aan Health waardoor het kan gebruikt worden door meerdere dingen, zoals speler, enemy of structure.
-
-Kyle: Props kijken voor wat er moet gemaakt worden
-
-Max: Functional design maken
-
-Nando: Ziek
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: |  Bezig zijn met de enemy wave spawner |
+| Daan: | Pipeline aanvullen, player movement maken, weapon system maken en packages toevoegen |
+| Dirk: | Bezig zijn met de enemy behaviour |
+| Guido: | Alles inlezen voor hoe wij het gaan doen, Werken aan Health waardoor het kan gebruikt worden door meerdere dingen, zoals speler, enemy of structure. |
+| Kyle: | Props kijken voor wat er moet gemaakt worden |
+| Max: | Functional design maken |
+| Nando: | Ziek |
 
 ## 25-03-2024 Stand Down:
 
