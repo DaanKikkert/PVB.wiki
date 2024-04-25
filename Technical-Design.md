@@ -94,3 +94,7 @@ A script called classes manager will have access to a folder where all the class
 - Sprite
 - Name
 - Description
+
+## Ping system:
+
+A script that 
