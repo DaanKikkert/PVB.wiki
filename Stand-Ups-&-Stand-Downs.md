@@ -112,82 +112,63 @@
 
 ## 25-03-2024 Stand Down:
 
-Byron: Enemy wave spawner is klaar, player movement begin gemaakt
-
-Daan: Pipeline afgemaakt, begonnen aan technical design en functional design, begin gemaakt voor weapon systeem.
-
-Dirk: Begin gemaakt aan enemy behaviour, via een statemachine, ik heb verschillende states gemaakt, zoals de attack state en de targeting state, waar de enemy eerst de main building achter na gaat en als het dan het dichtste bij een structure is dat ze die dan meteen aanvallen, en als de speler in range is van de enemy dat de enemy de hoogste priority geeft aan de speler om hun aan te vallen.
-
-Guido: Functional design gemaakt voor Universal health systeem, werkende health systeem gemaakt waar HP wordt bijgehouden.
-
-Kyle: 3d model environment assets maken, documentatie miro gemaakt
-
-Max: Geholpen documentatie miro, schetsen gemaakt environment, storyboard, visual sheet environment
-
-Nando: Ziek
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Enemy wave spawner is klaar, player movement begin gemaakt |
+| Daan: | Pipeline afgemaakt, begonnen aan technical design en functional design, begin gemaakt voor weapon systeem. |
+| Dirk: | Begin gemaakt aan enemy behaviour, via een statemachine, ik heb verschillende states gemaakt, zoals de attack state en de targeting state, waar de enemy eerst de main building achter na gaat en als het dan het dichtste bij een structure is dat ze die dan meteen aanvallen, en als de speler in range is van de enemy dat de enemy de hoogste priority geeft aan de speler om hun aan te vallen. |
+| Guido: | Functional design gemaakt voor Universal health systeem, werkende health systeem gemaakt waar HP wordt bijgehouden. |
+| Kyle: | 3d model environment assets maken, documentatie miro gemaakt |
+| Max: | Geholpen documentatie miro, schetsen gemaakt environment, storyboard, visual sheet environment |
+| Nando: | Ziek |
 
 ## 26-03-2024 Stand Up:
 
-Byron:  Camera movement maken, examens maken
-
-Daan:  Werken met de weapon systeem
-
-Dirk: Aan de enemy werken totdat mijn laptop uitvalt.
-
-Guido: Werken met Universal Health
-
-Kyle: Environment assets bouwen
-
-Max: Thumbnails afmaken, visual sheets afmaken, schetsen maken, 
-
-Nando: Ziek
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: |  Camera movement maken, examens maken |
+| Daan: |  Werken met de weapon systeem |
+| Dirk: | Aan de enemy werken totdat mijn laptop uitvalt. |
+| Guido: | Werken met Universal Health |
+| Kyle: | Environment assets bouwen |
+| Max: | Thumbnails afmaken, visual sheets afmaken, schetsen maken |
+| Nando: | Ziek |
 
 ## 26-03-2024 Stand Down:
 
-Byron: Camera movement en player movement afgemaakt
-
-Daan: Verder gegaan met weapon/projectile systems en een test versie gemaakt voor de build die we donderdag gaan maken
-
-Dirk: Enemy movement afgemaakt, moet nog de health en de damage er in proberen te krijgen. Heb ook nog Guido geholpen met de Universele Health systeem om dat werkend te krijgen.
-
-Guido: Universele health afgemaakt, hoeft alleen nog maar gemerged te worden.
-
-Kyle: Environment assets gemaakt, style guide gemaakt
-
-Max: Storyboard afgemaakt, Styleboard gemaakt met Kyle.
-
-Nando: Ziek
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Camera movement en player movement afgemaakt |
+| Daan: | Verder gegaan met weapon/projectile systems en een test versie gemaakt voor de build die we donderdag gaan maken. |
+| Dirk: | Enemy movement afgemaakt, moet nog de health en de damage er in proberen te krijgen. Heb ook nog Guido geholpen met de Universele Health systeem om dat werkend te krijgen. |
+| Guido: | Universele health afgemaakt, hoeft alleen nog maar gemerged te worden. |
+| Kyle: | Environment assets gemaakt, style guide gemaakt. |
+| Max: | Storyboard afgemaakt, Styleboard gemaakt met Kyle. |
+| Nando: | Ziek |
 
 ## 28-03-2024 Stand Up:
 
-Byron:  Technical en functional design voor player movement maken, beginnen aan volgende functie. 
-
-Daan:  Alles mergen, 1e build maken, code reviews maken.
-
-Dirk: Guido helpen met Universele health system.
-
-Guido: Functional en Technical design maken voor universele health script
-
-Kyle: Verder met de environment
-
-Max: Style guide verder werken, AVO
-
-Nando: Ziek
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Technical en functional design voor player movement maken, beginnen aan volgende functie. |
+| Daan: | Alles mergen, 1e build maken, code reviews maken. |
+| Dirk: | Guido helpen met Universele health system. |
+| Guido: | Functional en Technical design maken voor universele health script |
+| Kyle: | Verder met de environment art |
+| Max: | Style guide verder werken, AVO |
+| Nando: | Ziek |
 
 ## 28-03-2024 Stand Down:
-Byron: Technical en functional design gemaakt voor speler, networking
 
-Daan: Alles gemerged, bezig met build, morgen afmaken.
-
-Dirk: Onderzoek gedaan naar Networking, Guido geholpen met Universal Healthscript.
-
-Guido: Begon met functional design universal health, universal healthscript opgesplitst met regeneration.
-
-Kyle: Environment assets gemaakt
-
-Max: Style guide, AVO
-
-Nando: Ziek
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Technical en functional design gemaakt voor speler, networking |
+| Daan: | Alles gemerged, bezig met build, morgen afmaken. |
+| Dirk: | Onderzoek gedaan naar Networking, Guido geholpen met Universal Healthscript. |
+| Guido: | Begon met functional design universal health, universal healthscript opgesplitst met regeneration. |
+| Kyle: | Environment assets gemaakt |
+| Max: | Style guide, AVO |
+| Nando: | Ziek |
 
 # April 2024:
 
