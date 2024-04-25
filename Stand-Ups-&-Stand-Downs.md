@@ -170,7 +170,7 @@
 | Max: | Style guide, AVO |
 | Nando: | Ziek |
 
-# April 2024:
+# April-2024:
 
 ## 02-04-2024 Stand Up:
 
@@ -533,5 +533,5 @@
 | Max: |  |
 | Nando: |  |
 
-# May 2024:
+# May-2024:
 
