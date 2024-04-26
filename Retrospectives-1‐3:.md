@@ -59,7 +59,7 @@ Plannen voor sprint review 2:
 - ER IS EEN BUILD (BIG W, NOCAP, ON GOD)
 
 
-### Minderer punten
+### Min punten
 
 - veel sneller een build hebben (maakt niet uit wat het is) @Developer
 
