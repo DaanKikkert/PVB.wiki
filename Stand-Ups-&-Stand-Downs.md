@@ -513,25 +513,25 @@
 
 | Name: | What are you gonna do Today? |
 | ----- | ------------------ |
-| Byron: |  |
-| Daan: |  |
-| Dirk: |  |  
-| Guido: |  |
-| Kyle: |  |
-| Max: |  | 
-| Nando: |  |
+| Byron: | Presentatie doen voor 2e retrospective |
+| Daan: | Ziek |
+| Dirk: | Presentatie doen voor 2e retrospective |  
+| Guido: | Presentatie doen voor 2e retrospective |
+| Kyle: | Presentatie doen voor 2e retrospective |
+| Max: | Presentatie doen voor 2e retrospective | 
+| Nando: | Presentatie doen voor 2e retrospective |
  
 ## 26-04-2024 Stand Down:
 
 | Name: | What have you done Today? |
 | ----- | ------------------ |
-| Byron: |  |
-| Daan: |  |
-| Dirk: |  |
-| Guido: |  |
-| Kyle: |  |
-| Max: |  |
-| Nando: |  |
+| Byron: | Presentatie gedaan, retrospective samen besproken |
+| Daan: | Ziek |
+| Dirk: | Presentatie gedaan, retrospective samen besproken |
+| Guido: | Presentatie gedaan, retrospective samen besproken |
+| Kyle: | Presentatie gedaan, retrospective samen besproken |
+| Max: | Presentatie gedaan, retrospective samen besproken |
+| Nando: | Presentatie gedaan, retrospective samen besproken |
 
 # May-2024:
 
