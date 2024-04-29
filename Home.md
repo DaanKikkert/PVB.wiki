@@ -1,10 +1,9 @@
 # Workflows
 
-List of Links:
+## List of Links:
 | Links: | Description: |
 | ------ | ------------ |
 | - [Team](https://github.com/DaanKikkert/PVB/wiki/Team) | Our team, including links to Portfolio |
-| - [Trello Board](https://trello.com/b/2upvWjrM/proeve-van-bekwaamheid)|
 | - [Concept](https://github.com/DaanKikkert/PVB/wiki/Concept) | Concept of the Game is written here. |
 | - [GitFlow](https://github.com/DaanKikkert/PVB/wiki/Gitflow) | The agreements we have made together as an team how the git branches should work |
 | - [Pipeline](https://github.com/DaanKikkert/PVB/wiki/Pipeline) | |
@@ -17,6 +16,10 @@ List of Links:
 | - [User Tests](https://github.com/DaanKikkert/PVB/wiki/User-Testing:)| The feedback we gained from players that played our game |
 | - [Definition of Done](https://github.com/DaanKikkert/PVB/wiki/Definition-of-Done)|
 
-
-***
-
+## Outer Links: 
+| Links: | Description: |
+| ------ | ------------ |
+| - [Trello Board](https://trello.com/b/2upvWjrM/proeve-van-bekwaamheid)|  |
+| - [Asset List](https://docs.google.com/spreadsheets/d/1ZzYDq4XQhRwtv6mHWhQQbxyLG4lLRAueq0rMshZFt0s/edit#gid=0)|
+| - [Miro Board](https://miro.com/app/board/uXjVKejZ8mk=/)| |
+| - [Google Drive](https://drive.google.com/drive/folders/1u_L3EASq8Z-8U1JTX_eDL1p59g5jPDYG)|  |
