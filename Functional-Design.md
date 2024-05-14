@@ -100,9 +100,18 @@ After the structure is spawned in, the structure will target the nearest enemy a
 ![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
 
 ## Classes system
-As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a diffre
-nt type of playstyle. Classes will have diffrent weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
+As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
 
 ![New Project (1)](https://github.com/DaanKikkert/PVB/assets/70703520/02f4ac1f-31f7-467a-b9cb-55fd772d1f00)
 
 As you can see in this visualsheet the player selects the knight class. Its a close range fighter with high defense and the player is level 10 so he has some experience playing with this class when he loads he'll have the same base stats as a level 10 knight. The other classes also have their speciality written the wizard has long range and high damage with the player level being level 7. The archer class is also range with medium defense and the player level is 15. 
+
+## Ping System
+When pressing a button you will place down a "ping" that is an object with a picture that will show certain emotes or events that are happing such as a warning sign to other players that the castle is under attack or that the player needs healing.
+see the image below for a preview of the ping menu.
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/1bf8590b-8945-401b-aca7-31eca077c31f)
+
+and when the ping is placed down it looks like this:
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/c9f6a33d-d607-4fca-a2d1-ddb468498eb1)
