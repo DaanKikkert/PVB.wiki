@@ -56,7 +56,7 @@ Plannen voor sprint review 2:
 
 ### Goede punten
 
-- ER IS EEN BUILD
+- Er is een build :)
 
 
 ### Min punten
