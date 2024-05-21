@@ -56,7 +56,7 @@ Plannen voor sprint review 2:
 
 ### Goede punten
 
-- ER IS EEN BUILD (BIG W, NOCAP, ON GOD)
+- ER IS EEN BUILD
 
 
 ### Min punten
