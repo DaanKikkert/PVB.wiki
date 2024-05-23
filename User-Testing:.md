@@ -8,4 +8,4 @@ Tester: Menno Weerman
 
 Tester: Ryan de Fost
 
-[![User Test 2: Ryan de Fost](https://img.youtube.com/vi/[XgfMNo-l720)](https://youtu.be/XgfMNo-l720/0.jpg)](https://www.youtube.com/watch?v=XgfMNo-l720)
+[![User Test 2: Ryan de Fost](https://img.youtube.com/vi/XgfMNo-l720/0.png)](https://youtu.be/XgfMNo-l720/0.jpg)](https://www.youtube.com/watch?v=XgfMNo-l720)
