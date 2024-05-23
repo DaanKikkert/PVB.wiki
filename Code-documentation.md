@@ -1,7 +1,7 @@
 On this page we will document all the created code for this project.
 ## Wat heb ik gemaakt?:
 
-## Enemy Movement:
+## Enemy Movement (Older versie):
 Ik had een behaviour gemaakt voor de enemy, dat het alleen eerst het kasteel target en als de enemy dichtbij de speler of structure is die het kasteel verdedigd. Target de enemy de speler of structure die in range zitten.
 
 ### Functional Design:
@@ -96,7 +96,11 @@ graph TD;
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
 ## Animaties Speler integreren:
+
+![2024-05-2321-59-19-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/70a781a7-685f-45f7-bdc8-32d18d921b8b)
+![2024-05-2321-54-03-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/ce236ce8-0c1d-40bc-9530-20b4b04d8356)
 
 ### Functional Design:
 De speler main model wordt dan gebruikt, waar de animaties dan worden afgespeeld, als de speler een bepaalde actie doet, zoals voor de archer, dat de speler tenminste kan schieten, nadat ze aan het aimen zijn. Voor de knight, de speler kan de enemy met de main model de enemy aanvallen. 
