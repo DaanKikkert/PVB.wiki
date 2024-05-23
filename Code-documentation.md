@@ -86,6 +86,9 @@ graph TD;
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Experience Bar (Gezamenlijk Gemaakt met Guido):
+
+![2024-05-2322-13-08-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/8c87f5d0-5d13-4476-bd8b-f1c4c5350900)
+
 Bij deze scripts had ik Guido geholpen om dit te maken, omdat hij er moeite mee had. Deze script wordt gebruikt voor als de speler een vijand dood, dan krijgen ze experience, waardoor de speler een idee krijgt voor progressie.
 Als een vijand dood gaat, krijgt de speler die de enemy dood Experience. 
 
