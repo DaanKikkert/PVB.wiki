@@ -49,6 +49,10 @@ graph TD;
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Tower Placement:
+
+![322396299-a1bec06a-38ad-4d4b-893d-e77fbdb19c51](https://github.com/DaanKikkert/PVB/assets/47526227/478521fe-398e-46c9-8ab7-94d813ac3a19)
+![322416413-2bb08197-12f9-4d9f-a464-d8e34d1cd50c](https://github.com/DaanKikkert/PVB/assets/47526227/5f0358e0-26da-404c-8ce4-90ac66ffcc05)
+
 Deze scripts worden gebruikt voor als de speler in range is van een plaatsje die marker heeft, daarmee popt er een UI op, waar de speler dan uit kan kiezen wat voor structure de speler wilt neerzetten, zodat de structure de enemies kan doodmaken. 
 Als er een structure al daar is neergezet, dan kan de speler geen structure meer zetten op dezelfde plek totdat de structure kapot gaat.
 
