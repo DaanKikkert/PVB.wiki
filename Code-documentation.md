@@ -93,7 +93,7 @@ Made by: Daan
 
 The first iteration of the enemy system was functional, however it was buggy and didn’t allow for any enemy variation. Therefore we decided to make a 2nd iteration. This system had its movement, targeting and attacking divided into 3 separate scripts, and was altered to use the universal weapon system. This new enemy system allowed for ranged and melee enemies to be made using the same scripts, and also added the ability to select what objects the enemy should target (In case we wanted an enemy that only focused on the base instead of the player, or vice versa). The enemy still used Unity's navmesh system for their pathfinding as this was the quickest and easiest way to do it.
 
-This flowchart describes the enemy's intended behaviour
+**This flowchart describes the enemy's intended behaviour**
 ![Enemy flowchart(1)](https://github.com/DaanKikkert/PVB/assets/54845837/b2c8e3c4-6369-49f4-8e05-b926f1794fd9)
 
 ### Enemy Movement
