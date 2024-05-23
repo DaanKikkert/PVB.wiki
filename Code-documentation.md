@@ -107,4 +107,5 @@ The ```EnemyAttack``` script does not do a lot by itself, but is made to work wi
 
 ### Enemy References
 The ```EnemyReferences``` script simply holds a few references that are required in more than one script to avoid having to do this for each script individually.
+
 ![image](https://github.com/DaanKikkert/PVB/assets/54845837/194473e5-1417-4eee-becb-6859176d6f12)
