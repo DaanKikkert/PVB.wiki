@@ -42,6 +42,7 @@ De AI players moeten nog attacken
 Features die nog geintegrate moeten worden:
 -	Ping system
 -	Emote system
+
 Deze features zijn beide ready for integration.
 
 Known bugs om te fixen:
