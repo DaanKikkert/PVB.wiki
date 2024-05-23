@@ -86,6 +86,12 @@ De waarde wordt ook geupdated met hoeveel experience je hebt verdient, de speler
 ### Technical Design:
 Deze script wordt alleen gebruikt bij de invoke event genaamd: ondeath, via de universal health script, dus als de enemy dood gaat, je kan de waarde voor hoeveel experience de speler krijgt aanpassen via de enemy zelf. 
 
+```mermaid
+graph TD;
+    A[Enemy] -->|OnDeath| B[Add Experience]
+    B -->|Give Experience| D[Player]
+```
+
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Animaties Speler integreren:
