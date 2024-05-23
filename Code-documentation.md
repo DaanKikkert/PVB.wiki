@@ -1,6 +1,4 @@
 On this page we will document all the created code for this project.
-
-# Documentation made by Dirk ten Have
 ## Wat heb ik gemaakt?:
 
 ## Enemy Movement:
