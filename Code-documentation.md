@@ -88,5 +88,11 @@ De animaties zijn anders voor andere classes, zoals voor de archer en de knight,
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-# Enemy
+## Enemy
+Made by: Daan
 
+### Functional Design
+The enemies need to siege the player's base and attack the players themselves if they get close. When the enemy first spawns its target will always be the main base. If a player enters its detection radius it will instead change its target to that player, and chase after them instead. If multiple players enter its radius it will target the closest one. When an enemy reaches its target it will stop an ajustable distance away from them and begin to attack it. These attacks depend on the weapon that the enemy was given. The enemies use the universal weapon system, so a weapon made for the player will also work on the enemy.
+
+### Technical Design
+The first iteration of the enemy system was functional, however it was buggy and didn’t allow for any enemy variation. Therefore we decided to make a 2nd iteration. This system had its movement, targeting and attacking divided into 3 separate scripts, and was altered to use the universal weapon system. This new enemy system allowed for ranged and melee enemies to be made using the same scripts, and also added the ability to select what objects the enemy should target (In case we wanted an enemy that only focused on the base instead of the player, or vice versa).
