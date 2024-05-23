@@ -86,12 +86,17 @@ De animaties zijn anders voor andere classes, zoals voor de archer en de knight,
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-## Enemy
+# Enemy
 Made by: Daan
 
-### Functional Design
+## Functional Design
 The enemies need to siege the player's base and attack the players themselves if they get close. When the enemy first spawns its target will always be the main base. If a player enters its detection radius it will instead change its target to that player, and chase after them instead. If multiple players enter its radius it will target the closest one. When an enemy reaches its target it will stop an ajustable distance away from them and begin to attack it. These attacks depend on the weapon that the enemy was given. The enemies use the universal weapon system, so a weapon made for the player will also work on the enemy, and the enemies can use both melee and ranged weapons. If an enemy is killed they are destroyed and will give the player experience.
 
-### Technical Design
+## Technical Design
 The first iteration of the enemy system was functional, however it was buggy and didn’t allow for any enemy variation. Therefore we decided to make a 2nd iteration. This system had its movement, targeting and attacking divided into 3 separate scripts, and was altered to use the universal weapon system. This new enemy system allowed for ranged and melee enemies to be made using the same scripts, and also added the ability to select what objects the enemy should target (In case we wanted an enemy that only focused on the base instead of the player, or vice versa). The enemy still used Unity's navmesh system for their pathfinding as this was the quickest and easiest way to do it.
+
+This flowchart describes the enemy's intended behaviour
 ![Enemy flowchart(1)](https://github.com/DaanKikkert/PVB/assets/54845837/b2c8e3c4-6369-49f4-8e05-b926f1794fd9)
+
+### Enemy Movement
+The ```EnemyMovement``` script is where the scripts communicate with the ```NavMeshAgent``` component to tell the enemy where and when to move. The ```SetTarget``` function is used to communicate the current target to the ```NavMeshAgent```. In the ```Update``` function the script checks wether or not it has reached its set ```stopDistance``` from the target. When it has the ```CheckLineOfSight``` function will start to be called, this checks if there are any obstacles between the enemy and the player, if there are the enemy will continue to move towards the player. If the enemy is within its stopping distance and has line of sight to the player the ```StopMove``` coroutine is called. This coroutine stops the player after a delay, otherwise ranged enemies would often stop halfway behind a wall and shoot it instead. When the enemy is stopped the ```FaceTarget``` will quickly lerp the enemy rotation towards the target, and keep doing so untill the target leaves its stopping distance/line of sight. 
