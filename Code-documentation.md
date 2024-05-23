@@ -6,8 +6,11 @@ Ik had een behaviour gemaakt voor de enemy, dat het alleen eerst het kasteel tar
 
 ### Functional Design:
 De enemy heeft 4 dingen wat het moet volgen:
+
 •	Targeting & Movement: De vijand valt als eerste de main gebouw aan, als de speler in range komt, dan valt hij de speler aan, als de speler uit de range is, dan gaat de vijand weer het main gebouw aanvallen. De enemy doet dat hetzelfde als het een gebouw tegenkomt die de enemy aanvalt.
+
 •	Aanvallen: Als de enemy in een range is waar het dichtbij is bij een gebouw of de speler, dan geeft het damage af, het valt het gebouw aan totdat het dood is, of dat een speler/ander gebouw die wordt neergezet om de vijand tegen te houden, meteen dat gaat aanvallen.
+
 •	Doodgaan: Als de health van de enemy 0 of minder dan 0 is, dan gaat de enemy dood.
 
 ### Technical Design:
@@ -18,6 +21,9 @@ Wanneer de enemy de aanval script gebruikt, zal dit de speler of de structuur di
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Healthbar (Merged with Universal Health):
+
+![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/c8313337-69b5-43ad-88e4-eec016baeaf3)
+
 De healthbar wordt gebruikt zodat de speler kan weten hoeveel health ze nog hebben, hoeveel health de enemies hebben en hoeveel health het kasteel en structure nog hebben.
 Het kan worden neergezet bij elke character/structure die het nodig heeft.
 
