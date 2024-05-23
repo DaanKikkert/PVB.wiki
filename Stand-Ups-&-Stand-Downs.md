@@ -535,3 +535,218 @@
 
 # May-2024:
 
+## 06-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Sprint planning maken |
+| Daan: | Sprint planning maken |
+| Dirk: | Sprint planning maken |
+| Guido: | Ziek |
+| Kyle: | Sprint planning maken |
+| Max: | Examen |
+| Nando: | Sprint planning maken |
+
+## 06-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Bug fixes gedaan |
+| Daan: | Sprint ingeplanned |
+| Dirk: | Sprint ingeplanned/Absent |
+| Guido: | Ziek |
+| Kyle: | Sprint ingeplanned |
+| Max: | Sprint ingeplanned |
+| Nando: | Sprint ingeplanned |
+
+## 07-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Ziek |
+| Daan: | Bugs in Game fixen |
+| Dirk: | Bugs in Game fixen |
+| Guido: | Begin van Experience Bar maken |
+| Kyle: | Art voor UI gemaakt |
+| Max: | Art gemaakt voor 2e bow variant |
+| Nando: | Custom Emoji's maken |
+
+## 07-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Ziek |
+| Daan: | Enemy bug fixen, targeting geoptimatiseerd, pull requests gemerged |
+| Dirk: | Geholpen met Guido aan Experience bar, documentatie begin gemaakt |
+| Guido: | Werken aan Experience bar |
+| Kyle: | Defeat scherm UI gemaakt |
+| Max: | Boog afgemaakt |
+| Nando: | Emoji's afgemaakt, renders afgemaakt |
+
+## 13-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Laatste dingen gepushed, zoals fake spelers |
+| Daan: | de fake player attack fixen en het naar develop mergen |
+| Dirk: | Animaties proberen af te maken |
+| Guido: | Documentatie maken |
+| Kyle: | Documentatie maken van sketches |
+| Max: | Presentatie aan 2e jaars, Hutje bouwen voor environment  |
+| Nando: | Examen |
+
+## 13-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Fake spelers gefixed, merge request gemaakt |
+| Daan: | Ziek |
+| Dirk: | geprobeerd om animaties intigreren in build, maar nog niet gelukt, ga morgen vragen om hulp bij Daan. |
+| Guido: | Aan Documentatie gewerkt |
+| Kyle: | Gewerkt aan 2e bow rig |
+| Max: | Presentaties gegeven 2e jaars, hutje gebouwd |
+| Nando: | Presentatie aan de 2e jaars gegeven. |
+
+## 14-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Verder werken aan Documentatie |
+| Daan: | Ziek |
+| Dirk: | Verder werken aan Documentatie |
+| Guido: | Verder werken aan Documentatie |
+| Kyle: | Bow rig afmaken en Verder werken aan Documentatie |
+| Max: | Hutje afmaken  |
+| Nando: | Examen |
+
+## 14-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Bezig om een build te maken, alles bij elkaar mergen met de animaties voor de speler die Dirk in de game heeft gekregen. |
+| Daan: | Ziek |
+| Dirk: | Develop gepulled in feature/animatie, documentatie gemaakt voor wat ik heb gemaakt deze hele periode.  |
+| Guido: | Examen, Aan Documentatie gewerkt |
+| Kyle: | Renders gemaakt, UI elementen gemaakt |
+| Max: | Hutje gemaakt als model afgemaakt, ruïne model gemaakt |
+| Nando: | Nederlands examen gemaakt, renders gemaakt. |
+
+## 16-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Nieuwe Build proberen te maken |
+| Daan: | Develop proberen te fixen, proberen om een nieuwe build aan te maken |
+| Dirk: | Verder werken aan Documentatie |
+| Guido: | Verder werken aan Documentatie |
+| Kyle: | Laatste 3 assets maken die nog op het bord staat |
+| Max: | Ruine afmaken, daarna verder werken aan documentatie  |
+| Nando: | Verder werken aan Documentatie |
+
+## 16-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Build gemaakt |
+| Daan: | Hele dag om een grote error te fixen, bijna klaar met deleted files fixen |
+| Dirk: | Verder gewerkt aan documentatie, Animatie voor archer gefixed  |
+| Guido: | Verder gewerkt aan documentatie |
+| Kyle: | Laatste Assets afgemaakt |
+| Max: | ruïne model afgemaakt |
+| Nando: | Video van build gemaakt om later in te leveren |
+
+## 17-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Ziek |
+| Daan: | Github fixen, experience bar implementen, Kijken hoe build afgemaakt kan worden |
+| Dirk: | Verder werken aan Documentatie |
+| Guido: | Verder werken aan Documentatie |
+| Kyle: | Laatste 3 assets in documentatie zetten |
+| Max: | Verder werken aan Documentatie  |
+| Nando: | Verder werken aan Documentatie |
+
+## 17-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Ziek |
+| Daan: | bezig geweest aan de build en github repository fixen |
+| Dirk: | Verder gewerkt aan documentatie  |
+| Guido: | Verder gewerkt aan documentatie |
+| Kyle: | Verder gewerkt aan documentatie |
+| Max: | Verder gewerkt aan documentatie |
+| Nando: | Verder gewerkt aan documentatie |
+
+## 21-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Verder werken aan Documentatie |
+| Daan: | Final build proberen te maken, Begin maken aan documentatie |
+| Dirk: | Verder werken aan Documentatie |
+| Guido: | Verder werken aan Documentatie |
+| Kyle: | Verder werken aan Documentatie |
+| Max: | Verder werken aan Documentatie  |
+| Nando: | Verder werken aan Documentatie |
+
+## 21-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Verder gewerkt aan documentatie, geholpen met Daan om de final build te maken |
+| Daan: | Proberen de final build te fixen |
+| Dirk: | Verder gewerkt aan documentatie  |
+| Guido: | Ziek |
+| Kyle: | Verder gewerkt aan documentatie |
+| Max: | Verder gewerkt aan documentatie |
+| Nando: | Ziek |
+
+## 23-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Nederlands Examen doen |
+| Daan: | Laatste paar dingen voor build afmaken, usertests maken |
+| Dirk: | Verder werken aan Documentatie en dat afmaken, Usertests maken |
+| Guido: | Verder werken aan Documentatie, Usertests maken |
+| Kyle: | Verder werken aan Documentatie |
+| Max: | Verder werken aan Documentatie  |
+| Nando: | Verder werken aan Documentatie, Presentatie maken |
+
+## 23-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Usertests gemaakt, Verder gewerkt aan documentatie |
+| Daan: | Build afgemaakt, documentatie begonnen |
+| Dirk: | Documentatie Afgemaakt, Usertests gemaakt  |
+| Guido: | Verder gewerkt aan documentatie |
+| Kyle: | Verder gewerkt aan documentatie |
+| Max: | Verder gewerkt aan documentatie |
+| Nando: | Verder gewerkt aan documentatie, Presentatie gemaakt |
+
+## 24-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Laatste retrospective houden |
+| Daan: | Laatste retrospective houden |
+| Dirk: | Laatste retrospective houden |
+| Guido: | Laatste retrospective houden |
+| Kyle: | Laatste retrospective houden |
+| Max: | Laatste retrospective houden |
+| Nando: | Laatste retrospective houden |
+
+## 24-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: |  |
+| Daan: |  |
+| Dirk: |  |
+| Guido: |  |
+| Kyle: |  |
+| Max: |  |
+| Nando: |  |
