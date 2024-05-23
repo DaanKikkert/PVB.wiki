@@ -76,6 +76,13 @@ De tower kan ook damage krijgen via de vijand, als de tower’s health op 0 is, 
 ### Technical Design:
 Deze script wordt alleen gebruikt op de tower die je dan hebt geplaatst via de tower placement script, het zoekt een target uit via een trigger range, als het eerste enemy in de trigger range komt, gaat de tower dat alleen aanvallen, tot de enemy dood is gegaan, en zoekt naar de volgende target.
 
+```mermaid
+graph TD;
+    A[Structure] -->|Look for Target| B[Search State]
+    A -->|Found Target| C[Attack State]
+    C -->|Out of Range| B
+```
+
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Experience Bar (Gezamenlijk Gemaakt met Guido):
