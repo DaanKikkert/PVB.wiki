@@ -88,8 +88,7 @@ Deze script wordt alleen gebruikt bij de invoke event genaamd: ondeath, via de u
 
 ```mermaid
 graph TD;
-    A[Enemy] -->|OnDeath| B[Add Experience]
-    B -->|Give Experience| D[Player]
+    A[Enemy] -->|OnDeath| -->| Add Experience | B[Player]
 ```
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
