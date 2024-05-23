@@ -37,13 +37,13 @@ Als het HP bij de healthbar op 0 is, gaat degene die er aan is geassigned met de
 Verder is het ook mogelijk om een maximale HP threshold te geven aan degene die de healthbar krijgt. 
 Verder als degene die de healthbar heeft damage krijgt, dan veranderd de healthbar ook met de hoeveelheid health het nog heeft.
 
-graph TD;
+```graph TD;
     A[Player] -->|DealDamage| B[Enemy]
     C[Structure] -->|DealDamage| D[Enemy]
     E[Enemy] -->|DealDamage| F[Player]
     E -->|DealDamage| G[Structure]
     E -->|DealDamage| H[Base]
-
+```
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
