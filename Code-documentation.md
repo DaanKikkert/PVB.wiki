@@ -63,6 +63,9 @@ Als er iets al op de plaats iets staat, kan de speler niet meer opnieuw iets daa
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Tower Behaviour:
+
+![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/4471c882-ef04-4371-a775-2258348d965e)
+
 De Structure behaviour wordt gebruikt waar als de structure wordt neergezet via de de tower placement script, als de structure wordt neergezet, zoekt het de dichtstbijzijnde vijand en probeert om de enemy neer te schieten.
 Als de enemy uit de range is dan kijkt de structure weer naar de dichtstbijzijnde vijand om die weer voor hoop te schieten.
 
