@@ -24,7 +24,7 @@ Wanneer de enemy de aanval script gebruikt, zal dit de speler of de structuur di
 
 ![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/c8313337-69b5-43ad-88e4-eec016baeaf3)
 
-De healthbar wordt gebruikt zodat de speler kan weten hoeveel health ze nog hebben, hoeveel health de enemies hebben en hoeveel health het kasteel en structure nog hebben.
+De healthbar wordt gebruikt zodat de speler kan weten hoeveel health de speler/main base/enemy/turret nog hebben.
 Het kan worden neergezet bij elke character/structure die het nodig heeft.
 
 ### Functional Design:
