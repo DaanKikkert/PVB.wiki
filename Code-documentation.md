@@ -105,6 +105,9 @@ The ```EnemyTargeting``` is where the target for the enemy is determined. On sta
 ### Enemy Attack
 The ```EnemyAttack``` script does not do a lot by itself, but is made to work with the universal weapon system. The ```Start``` function calls the ```SpawnWeapon``` function on the weapon ScriptableObject thats given to the script to initialize the weapon. The ```Attack``` function calls the attack function on the scriptable object aswell.
 
+![image](https://github.com/DaanKikkert/PVB/assets/54845837/12752386-0b7c-4f82-88e1-89ea276d6a66)
+
+
 ### Enemy References
 The ```EnemyReferences``` script simply holds a few references that are required in more than one script to avoid having to do this for each script individually.
 
