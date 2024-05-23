@@ -91,11 +91,6 @@ Made by: Daan
 
 ![EnemyMovementAndAttack](https://github.com/DaanKikkert/PVB/assets/54845837/d310dd75-8ef2-4846-b35f-3434a653bf14)
 
-
-## Functional Design
-The enemies need to siege the player's base and attack the players themselves if they get close. When the enemy first spawns its target will always be the main base. If a player enters its detection radius it will instead change its target to that player, and chase after them instead. If multiple players enter its radius it will target the closest one. When an enemy reaches its target it will stop an ajustable distance away from them and begin to attack it. These attacks depend on the weapon that the enemy was given. The enemies use the universal weapon system, so a weapon made for the player will also work on the enemy, and the enemies can use both melee and ranged weapons. If an enemy is killed they are destroyed and will give the player experience.
-
-## Technical Design
 The first iteration of the enemy system was functional, however it was buggy and didn’t allow for any enemy variation. Therefore we decided to make a 2nd iteration. This system had its movement, targeting and attacking divided into 3 separate scripts, and was altered to use the universal weapon system. This new enemy system allowed for ranged and melee enemies to be made using the same scripts, and also added the ability to select what objects the enemy should target (In case we wanted an enemy that only focused on the base instead of the player, or vice versa). The enemy still used Unity's navmesh system for their pathfinding as this was the quickest and easiest way to do it.
 
 This flowchart describes the enemy's intended behaviour
@@ -103,3 +98,13 @@ This flowchart describes the enemy's intended behaviour
 
 ### Enemy Movement
 The ```EnemyMovement``` script is where the scripts communicate with the ```NavMeshAgent``` component to tell the enemy where and when to move. The ```SetTarget``` function is used to communicate the current target to the ```NavMeshAgent```. In the ```Update``` function the script checks wether or not it has reached its set ```stopDistance``` from the target. When it has the ```CheckLineOfSight``` function will start to be called, this checks if there are any obstacles between the enemy and the player, if there are the enemy will continue to move towards the player. If the enemy is within its stopping distance and has line of sight to the player the ```StopMove``` coroutine is called. This coroutine stops the player after a delay, otherwise ranged enemies would often stop halfway behind a wall and shoot it instead. When the enemy is stopped the ```FaceTarget``` will quickly lerp the enemy rotation towards the target, and keep doing so untill the target leaves its stopping distance/line of sight. 
+
+### Enemy Targeting
+The ```EnemyTargeting``` is where the target for the enemy is determined. On start the ```ResetTargetToMainBase``` is called so that the enemy will always spawn with a target. The ```DetectPlayers``` function uses an OverlapSphere to check if any players are close, and there are, will call the ```SetNearestPlayerAsTarget``` function with the player as a parameter. If the function stops detecting players ```ResetTargetToMainBase``` is also called. ```SetNearestPlayerAsTarget``` First checks to see if there are multiple players nearby. If there is only a single player then that player will be set as the ```_enemyTarget```. If there are multiple players in range, the function will instead check which is the closest and set that as the target. The ```UpdateTarget``` function is required for the navemesh agent to follow its target if it moves as they do not do so by default. ```UpdateTarget``` simply communicates the current target's position to the navemesh agent every few frames, and also calls the ```GetTargetEdge``` function beforehand. ```GetTargetEdge``` will get the closest edge of the target's hitbox instead of its center so that the enemy doesn't end up walking against the target and doing nothing. ```GetTargetEdge``` then sets the enemy's target to the calculated position.
+
+### Enemy Attack
+The ```EnemyAttack``` script does not do a lot by itself, but is made to work with the universal weapon system. The ```Start``` function calls the ```SpawnWeapon``` function on the weapon ScriptableObject thats given to the script to initialize the weapon. The ```Attack``` function calls the attack function on the scriptable object aswell.
+
+### Enemy References
+The ```EnemyReferences``` script simply holds a few references that are required in more than one script to avoid having to do this for each script individually.
+![image](https://github.com/DaanKikkert/PVB/assets/54845837/194473e5-1417-4eee-becb-6859176d6f12)
