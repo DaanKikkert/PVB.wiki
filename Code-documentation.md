@@ -1,7 +1,6 @@
 On this page we will document all the created code for this project.
-## Wat heb ik gemaakt?:
 
-## Enemy Movement (Older versie):
+## Enemy Movement (Older versie), Gemaakt door: Dirk ten Have: 
 Ik had een behaviour gemaakt voor de enemy, dat het alleen eerst het kasteel target en als de enemy dichtbij de speler of structure is die het kasteel verdedigd. Target de enemy de speler of structure die in range zitten.
 
 ### Functional Design:
@@ -20,7 +19,7 @@ Wanneer de enemy de aanval script gebruikt, zal dit de speler of de structuur di
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Healthbar (Merged with Universal Health):
+## Healthbar (Merged with Universal Health), Gemaakt door: Dirk ten Have:
 
 ![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/c8313337-69b5-43ad-88e4-eec016baeaf3)
 
@@ -48,7 +47,7 @@ graph TD;
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Tower Placement:
+## Tower Placement, Gemaakt door: Dirk ten Have:
 
 ![322396299-a1bec06a-38ad-4d4b-893d-e77fbdb19c51](https://github.com/DaanKikkert/PVB/assets/47526227/478521fe-398e-46c9-8ab7-94d813ac3a19)
 ![322416413-2bb08197-12f9-4d9f-a464-d8e34d1cd50c](https://github.com/DaanKikkert/PVB/assets/47526227/5f0358e0-26da-404c-8ce4-90ac66ffcc05)
@@ -66,7 +65,7 @@ Als er iets al op de plaats iets staat, kan de speler niet meer opnieuw iets daa
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Tower Behaviour:
+## Tower Behaviour, Gemaakt door: Dirk ten Have:
 
 ![322409063-8e6526a4-fdc6-4005-ba3a-cfccef3c8087](https://github.com/DaanKikkert/PVB/assets/47526227/5943092e-fab2-495d-90a7-00aa773f42b8)
 
@@ -89,7 +88,7 @@ graph TD;
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Experience Bar (Gezamenlijk Gemaakt met Guido):
+## Experience Bar, Gemaakt door: Dirk ten Have & Guido van der Kort:
 
 ![2024-05-2322-13-08-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/8c87f5d0-5d13-4476-bd8b-f1c4c5350900)
 
@@ -111,7 +110,7 @@ graph TD;
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-## Animaties Speler integreren:
+## Animaties Speler integreren, Gemaakt door: Dirk ten Have (Scripts), Nando Dobal(Animaties):
 
 ![2024-05-2321-59-19-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/70a781a7-685f-45f7-bdc8-32d18d921b8b)
 ![2024-05-2321-54-03-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/ce236ce8-0c1d-40bc-9530-20b4b04d8356)
