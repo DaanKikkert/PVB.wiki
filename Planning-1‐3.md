@@ -25,6 +25,30 @@
 
 # Planning Sprint 3: 
 ---------------------------------------------------------------
-- New build 
-- Fixing and optimization of every script
-- Functional animations
+Sprint planning sprint 3
+
+Dit sprint gaat vrijwel puur om het afronden, integraten en refinen van de features die al bestaan. We zullen niet starten met het maken van nieuwe features.
+Het snel hebben van een betere build en deze (user)testen gaat erg belangrijk zijn deze sprint. Vanuit deze tests moeten duidelijke test result logs gemaakt worden vanuit waar we nieuwe bugfix todo’s moeten gaan maken.
+We hebben besloten om networking te laten liggen en in plaats daarvan AI players toe te voegen. Omdat het onderzoek naar networking niet soepel verliep zouden we nu elk script om moeten bouwen naar een network object, en dat leek ons niet realistisch.
+
+Features die nog afgerond moeten worden:
+-	Ping system 
+Het ping system moet andere visuals krijgen per ping
+-	Experience system
+De player moet nog experience krijgen als enemies worden verslagen
+-	AI players
+De AI players moeten nog attacken
+
+Features die nog geintegrate moeten worden:
+-	Ping system
+-	Emote system
+Deze features zijn beide ready for integration.
+
+Known bugs om te fixen:
+-	Als de enemy/speler doodgaat tijdens een melee attack crasht de game
+-	De enemy hit soms het kasteel niet
+
+Punten voor optimalisatie:
+-	Enemy targeting system moet geoptimaliseerd worden aangezien er veel spawnen.
+
+Verdere potentielë bugfixes en optimalisatie zal moeten blijken uit testing.
