@@ -262,6 +262,28 @@ The attack scripts are all very similar. In the ```Start``` function they call t
 ##  Player turning
 The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. 
 
+##  Enemy wave spawning
+
+On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
+
+```mermaid
+graph TD;
+     Start((Start))--> Wave-starts
+    Wave-starts--> Get-current-wave;
+    Get-current-wave--> Calculate-enemies-Count
+    Calculate-enemies-Count-->Spawn-enemies
+    Add-Health-Correlating-To-Wave-->Spawn-enemies
+    Spawn-enemies-->Killed-all-enemies?
+    Killed-all-enemies?--> |Safe period| Wave-starts;
+```
+## Fake players / Mock up players
+The fake players will use Unity's navmesh agents for the walking as we can bake the map and the fake players will adjust to the changes and doesn't require us to program anything extra to have him to know what places are obstacles. 
+
+The fake player also is required to detect enemies and players Ill add an collider which has an trigger which detects who walks in.
+If its an player it will do nothing but will remember the player for the emote system.
+If its an enemy it will look at the enemy and shoot at it with Daan's weapon system.
+And finally if there is nothing in the collider the fake player will start moving randomly again.
+
 # Technical design made by Guido
 
 ## Ping system
