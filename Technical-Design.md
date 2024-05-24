@@ -78,10 +78,6 @@ graph TD;
     E -->|DealDamage| G[Structure]
     E -->|DealDamage| H[Base]
 ```
-
-Script Layout: 
-
-![Schermafbeelding 2024-05-24 100817](https://github.com/DaanKikkert/PVB/assets/47526227/787b092f-5713-490c-983d-d1e1f755c37a)
  
 ### Health Bar: 
 
@@ -89,6 +85,10 @@ De Healthbar wordt gebruikt samen met de universal health, wat de speler, main g
 Als het HP bij de healthbar op 0 is, gaat degene die er aan is geassigned met deze healthbar dood gaat.
 Verder is het ook mogelijk om een maximale HP threshold te geven aan degene die de healthbar krijgt. 
 Verder als degene die de healthbar heeft damage krijgt, dan veranderd de healthbar ook met de hoeveelheid health het nog heeft.
+
+#### Script Layout: 
+
+![Schermafbeelding 2024-05-24 100817](https://github.com/DaanKikkert/PVB/assets/47526227/787b092f-5713-490c-983d-d1e1f755c37a)
 
 ## Structure Building: 
 
