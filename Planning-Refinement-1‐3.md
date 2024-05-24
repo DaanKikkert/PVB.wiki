@@ -47,6 +47,32 @@ Ook gaan we deze sprint de gameplay loop afronden en een aantal features aansche
 - Fake Player
 - Build for the game
 
+# Sprint refinement Sprint 2:
+**-US-01: As a player I want to be able to move so I can go to important locations**\
+The player movement is fully functional and implemented in the development branch and is therefore complete
+
+**-US-02: As a player I want enemies that come for me so I have something that threatens me**\
+The enemy script is functional and implemented in development and is therefore complete
+
+**US-03: As a player I want to play the game online so I can play with my friends and have more fun in the game.**\
+The networking is being researched. We already expected this userstory to last more than one sprint as all of us had little experience with networking.
+
+**US-04: As a player I want to be able to attack so I can defeat the enemies.**\
+The player has a simple attack system that is able to damage the enemies. This has been implemented into development and is therefore done.
+
+**US-05: As a player I want to be able to use different weapons with different ammunition types so I can have some gameplay variety.**\
+The system itself is completed, however it still needs to be implemented into the develop branch and is therefore barely unfinished.
+
+**US-06: As a player I want a base to defend from enemies so that I can lose the game**\
+  The base uses the universal health script and can be destroyed which resets the game. However the reset script has not been implemented into develop and the feature is therefore not complete.
+
+**US-07: As a player I want the enemies to spawn in scaling waves so that the game gets more challenging**\
+There is a system to spawn waves of enemies, however it doesn’t yet spawn waves when the previous wave is completed. Therefore the feature is not finished.
+
+**US-19: As a developer I want a generic health script which I can apply to any item so I can use it on anything which has health**\
+The health script is done and has been implemented into development and the feature is complete.
+
+
 # Planning Sprint 3: 
 ---------------------------------------------------------------
 Sprint planning sprint 3
