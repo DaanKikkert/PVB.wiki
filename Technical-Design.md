@@ -275,13 +275,15 @@ Using an Unity's threading/Ienumerator I can efficiently spread the task of the 
 ### FadeIn
 ```mermaid
 graph TD;
-     Start((Function called))--> image-to-alpha-0
-    image-to-alpha-0--> Get-tick;
-    Get-tick--> 1/duration=tick
-    Get-tick-->While-not-Finished
-    Add-Health-Correlating-To-Wave-->Spawn-enemies
-    Spawn-enemies-->Killed-all-enemies?
-    Killed-all-enemies?--> |Safe period| Wave-starts;
+   Start((Function called))--> image-to-alpha-0
+    image-to-alpha-0--> Get-tick-amount;
+    Get-tick-amount-->While-not-Finished
+    While-not-Finished--> add-tick-to-alpha
+    add-tick-to-alpha-->alpha-1?
+    alpha-1?-->No
+    No-->add-tick-to-alpha
+    alpha-1?-->Yes
+    Yes-->End
 ```
 
 # Technical design made by Guido
