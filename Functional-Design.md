@@ -113,6 +113,15 @@ After the structure is spawned in, the structure will target the nearest enemy a
 
 The structure will constantly look for an target to kill. If the enemy is in range of the structure, the structure will shoot towards the enemy, until the enemy is killed, it will only focus on one enemy, so if an second enemy would enter it's radius, the enemy would be safe for at the moment. Until the enemy is out of range or killed by the structure.
 
+## Player Animations:
+
+![2024-05-2321-59-19-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/ee2b7004-c55f-4b71-866f-221fd01a3b63)
+
+The player animations play off after the player begins to move or attack with their respective weapon of class.
+Like for the archer, the archer picks first an arrow up and shoots it from his bow, while for the knight, it has an animation where the player just swings his sword to attack their enemies. 
+
+
+
 # Functional designs made by Byron
 ## Classes system
 As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
