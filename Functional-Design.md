@@ -136,3 +136,5 @@ communication within the game so this was the best solution for his desire.
 ## This is an little visualization of the fake players interaction with the pings 
 
 ![Screenshot 2024-05-24 172617](https://github.com/DaanKikkert/PVB/assets/70703520/babccb0e-7f4b-4cc0-998e-7b1acf30283c)
+
+The yellow exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
