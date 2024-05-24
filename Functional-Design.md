@@ -101,6 +101,7 @@ After the structure is spawned in, the structure will target the nearest enemy a
 
 ## Classes system
 As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
+![Classes](https://github.com/DaanKikkert/PVB/assets/70703520/a26cbf66-ca05-42ec-8169-5810557260ee)
 
 ![New Project (1)](https://github.com/DaanKikkert/PVB/assets/70703520/02f4ac1f-31f7-467a-b9cb-55fd772d1f00)
 
@@ -127,6 +128,9 @@ The first iteration of the enemy system was functional, however it was buggy and
 ![Enemy flowchart(1)](https://github.com/DaanKikkert/PVB/assets/54845837/b2c8e3c4-6369-49f4-8e05-b926f1794fd9)
 
 ## Classes
+Made by Byron 
+
+We want the player do have different type of playstyles. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons. We believed it would be fun to have different ways of defending the base. 
 
 ### Enemy Movement
 The ```EnemyMovement``` script is where the scripts communicate with the ```NavMeshAgent``` component to tell the enemy where and when to move. The ```SetTarget``` function is used to communicate the current target to the ```NavMeshAgent```. In the ```Update``` function the script checks wether or not it has reached its set ```stopDistance``` from the target. When it has the ```CheckLineOfSight``` function will start to be called, this checks if there are any obstacles between the enemy and the player, if there are the enemy will continue to move towards the player. If the enemy is within its stopping distance and has line of sight to the player the ```StopMove``` coroutine is called. This coroutine stops the player after a delay, otherwise ranged enemies would often stop halfway behind a wall and shoot it instead. When the enemy is stopped the ```FaceTarget``` will quickly lerp the enemy rotation towards the target, and keep doing so untill the target leaves its stopping distance/line of sight. 
