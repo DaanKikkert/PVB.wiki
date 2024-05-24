@@ -90,6 +90,12 @@ The universal health script has 3 main functions:
 
 3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
 
+### Health Bar:
+
+![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/ff229800-28f9-4e6a-a605-3fc76d542758)
+
+The health bar is a part of the Universal Health, because it shows how much health the Main Building/Enemies/Player/Structures still have. If the health bar reaches 0. The one with the health bar dies. 
+
 ## Structure Placement
 
 When the player comes upon an place that isn't occupied and on an placeholder in the map, the player gains the chance to place an structure there to defend the main base against the enemies that try to attack the main base.
