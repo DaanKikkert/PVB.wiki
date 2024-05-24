@@ -27,18 +27,16 @@ Players can build structures such as ballistas in order to help them hold back t
 
 ## Player Functions
 
-The player has to obey within the few rules it has with the following features is needed:
-- Movement
-- Attacking
-- Buying in shop
-- Emoting
-- Building
-- Gaining Damage
-- Getting Currency
-- Inventory
-- Classes
-- Minimap
+The player has to have the following features at its core:
 
+- Movement:
+The player needs to be able to move around using WASD, and turn around using the mouse. The player can only move on the X&Z Axis, they cannot go up or down. The player's speed should be ajustable. The player should always face the exact position of the mouse on the screen.
+
+- Attacking:
+The player should be able to attack using Left Click. The attack performed should be based on the weapon system, and can be either melee or ranged.
+
+- Emoting:
+We wanted to implement the universal communication core pillar using emotes that the players can perform in order to non-verbally communicate emotions and thoughts.
 
 ## Enemy wave spawning
 At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic it'll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themselves will have some extra health
