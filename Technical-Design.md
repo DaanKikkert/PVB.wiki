@@ -88,11 +88,9 @@ So with that there are 2 states, the Search state and the Attacking state.
 
 ```mermaid
 graph TD;
-    A[Structure] -->|Search State: Looking for enemy| B[Target]
-    A -->|Found Target: Enemy detected| C[Attack State]
-    C -->|Attack State: Shooting enemy| B
-    C -->|Out Of Range or Enemy Defeated: Returning to search| A
-    B -->|Out Of Range or Death| A
+    A[Structure] -->|Look for Target| B[Search State]
+    A -->|Found Target| C[Attack State]
+    C -->|Out of Range or Death| B
 ```
 
 This script was made with the 2 states, when structure finds the target, it will go into the attack state, shooting towards the enemy that is nearby.
