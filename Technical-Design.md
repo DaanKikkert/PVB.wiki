@@ -289,6 +289,8 @@ graph TD;
 ## Reworked Emote system
 Due to some issues I reworked the emote system. Now simply the emote will spawn above the players head so everyone can see it who is near the player who emoted. 
 
+### How it should work
+![EmoteShowcase](https://github.com/DaanKikkert/PVB/assets/70703520/25b44530-c366-4249-b000-ef125be4c893)
 # Technical design made by Guido
 
 
