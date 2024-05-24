@@ -177,6 +177,14 @@ De animaties zijn anders voor andere classes, zoals voor de archer en de knight,
 De bovenste script is het script voor de movement, als de speler beweegt, gaat de speler ook bewegen met de animatie waarvan het ook nodig is.
 De script van beneden is hoe de speler de animatie gebruikt voor bijvoorbeeld de melee attack, of de archer attack.
 
+## Experience Systeem (Samen gemaakt met Guido):
+
+Deze script wordt alleen gebruikt bij de invoke event genaamd: ondeath, via de universal health script, dus als de enemy dood gaat, je kan de waarde voor hoeveel experience de speler krijgt aanpassen via de enemy zelf. 
+
+```mermaid
+graph TD;
+    A[Enemy] -->|Give experience OnDeath| B[Experience Bar]
+```
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
