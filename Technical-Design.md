@@ -263,6 +263,30 @@ The attack scripts are all very similar. In the ```Start``` function they call t
 ##  Player turning
 The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. 
 
+```c#
+ private void HandlePlayerTurning()
+ {
+     bool success = GetMousePosition().success;
+     Vector3 position = GetMousePosition().position;
+     if (success)
+     {
+         Vector3 direction = position - transform.position;
+         direction.y = 0;
+         body.forward = direction;
+     }
+ }
+
+ private (bool success, Vector3 position) GetMousePosition()
+ {
+     Ray ray = playerCamera.ScreenPointToRay(Input.mousePosition);
+     if (Physics.Raycast(ray, out RaycastHit hitInfo, Mathf.Infinity, ~ignoredLayers))
+         return (success: true, position: hitInfo.point);
+
+     else
+         return (success: false, position: Vector3.zero);
+ }
+```
+
 ##  Enemy wave spawning
 
 On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
@@ -329,7 +353,7 @@ Since we dont have an actuall multiplayer function Ill have the fake players alw
 ### How it should work
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/62ec5c05-89ca-4bae-aa58-b6ca8b6712c3)
 
-The yellow  exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
+The yellow exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
 
 
 # Technical design made by Guido
