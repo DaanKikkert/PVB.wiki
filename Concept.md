@@ -1,4 +1,4 @@
-# Medieval horde survival game
+# Medieval horde survival game: Castle Hassle
 
 The concept of the game is a survival game where a horde of enemies comes at you and tries to destroy your castle. There is at least one player but it can be played with multiple players who must work together to protect the castle from the endless waves of enemies. They come in increasingly larger groups and constantly grow stronger with each wave. The players will do their best to hold out for as long as possible by killing the enemies and protecting the castle. Each player has a class that specializes in a particular function, so careful consideration must be given to the composition of the team as each class has strengths and weaknesses.
 
