@@ -296,7 +296,7 @@ To load the classes in ill use an resource folder to get all the classes. I can 
 
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/5bb00a49-f012-4e9a-bf8e-2b01de3165ca)
 
-### This is the data which we use to make an new clase
+### This is the data which we use to make an new class
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/594fc08b-b51b-46a4-a41e-7dcb10ba42fc)
 
 # Technical design made by Guido
