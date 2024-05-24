@@ -82,11 +82,6 @@ The first iteration of the enemy system was functional, however it was buggy and
 **This flowchart describes the enemy's intended behaviour**
 ![Enemy flowchart(1)](https://github.com/DaanKikkert/PVB/assets/54845837/b2c8e3c4-6369-49f4-8e05-b926f1794fd9)
 
-## Classes
-Made by Byron 
-
-We want the player do have different type of playstyles. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons. We believed it would be fun to have different ways of defending the base. 
-
 ### Enemy Movement
 The ```EnemyMovement``` script is where the scripts communicate with the ```NavMeshAgent``` component to tell the enemy where and when to move. The ```SetTarget``` function is used to communicate the current target to the ```NavMeshAgent```. In the ```Update``` function the script checks wether or not it has reached its set ```stopDistance``` from the target. When it has the ```CheckLineOfSight``` function will start to be called, this checks if there are any obstacles between the enemy and the player, if there are the enemy will continue to move towards the player. If the enemy is within its stopping distance and has line of sight to the player the ```StopMove``` coroutine is called. This coroutine stops the player after a delay, otherwise ranged enemies would often stop halfway behind a wall and shoot it instead. When the enemy is stopped the ```FaceTarget``` will quickly lerp the enemy rotation towards the target, and keep doing so untill the target leaves its stopping distance/line of sight. 
 
@@ -258,6 +253,7 @@ And finally if there is nothing in the collider the fake player will start movin
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/f92c4bf6-aae7-4227-b126-3203acad0027)
 
 ## Class system
+
 Every class has his own UI element. Every Class will have its own unity button to fire a function attached to the onclick event. in as that class, an icon which will be an sprite so we can give the player visual feedback as to which class the player is going to play as. An TextmeshPro text element for the title to give the class an name and finally an  extmeshPro text element for the description to tell the player about the class and has some guidance as to how to play the chosen class.
 If we have extra time perhaps add an TextmeshPro text element for levels.
 
