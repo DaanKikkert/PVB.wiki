@@ -24,8 +24,9 @@ Deze sprint wordt gebruikt voor het implementeren van de core pillars. Deze core
 -	We wilden weapon unlocks hebben voor de speler doormiddel van het spelen van de game.
 
 **Instant gaming:**
--	We zullen bij het maken van assets simpelweg moeten letten op performance
+-	We zullen bij het maken van assets simpelweg moeten letten op performance.
 
+Ook gaan we deze sprint de gameplay loop afronden en een aantal features aanscherpen.
 
 **De volgende features zullen deze sprint gedeveloped worden:**
 - Class manager 
