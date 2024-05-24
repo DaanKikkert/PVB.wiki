@@ -12,7 +12,7 @@
 | - [Stand Ups and Downs](https://github.com/DaanKikkert/PVB/wiki/Stand-Ups-&-Stand-Downs)| This page is dedicated for the things we had done for every single day we were working on the game |
 | - [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/) | Our naming conventions  |
 | - [Code Conventions](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions) | Our code conventions  |
-| - [Retrospectives](https://github.com/DaanKikkert/PVB/wiki/Retrospectives-1‐3:#retrospectives-sprint-2)| The Good, the Bad, the things we can make better, the things how we should make it better |
+| - [Retrospectives](https://github.com/DaanKikkert/PVB/wiki/Retrospectives-1‐3)| The Good, the Bad, the things we can make better, the things how we should make it better |
 | - [User Tests](https://github.com/DaanKikkert/PVB/wiki/User-Testing:)| The feedback we gained from players that played our game |
 | - [Definition of Done](https://github.com/DaanKikkert/PVB/wiki/Definition-of-Done:)| Our rules for when we can say a part of the project is finished|
 
