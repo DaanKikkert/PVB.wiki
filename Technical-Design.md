@@ -63,6 +63,42 @@ Verder als degene die de healthbar heeft damage krijgt, dan veranderd de healthb
 
 This script gets used when the player is on an placeholder place, where they are able to buy structures from the shop, if the player already has placed an structure on there, they can't create another structure on the same place. 
 
+I made it all inside of one script to make it work by giving the script unto the player, I made the UI useable for everyone. 
+
+```c#
+     [SerializeField] private GameObject buildUI;
+     [SerializeField] private GameObject[] structures;
+        
+     private bool _canBuild;
+     private Transform _getTransform;
+
+     private void Start() => buildUI.SetActive(false);
+        
+     private void Update()
+     {
+           if (Input.GetKeyDown(KeyCode.E) && _canBuild)
+             buildUI.SetActive(true);
+     }
+        
+     private void OnTriggerEnter(Collider other)
+       {
+           if (other.CompareTag("BuildSite"))
+           {
+              _getTransform = other.transform;
+           if (_getTransform.childCount == 0)
+              _canBuild = true;
+       }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+       buildUI.SetActive(false);
+       _canBuild = false;
+    }
+```
+
+Inside of the UI of to even build the structure, it was quite an easy thing to do by just created
+
 ## Structure Behaviour:
 
 This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
