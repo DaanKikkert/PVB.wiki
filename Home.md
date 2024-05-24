@@ -10,6 +10,7 @@
 | - [Technical Design](https://github.com/DaanKikkert/PVB/wiki/Technical-Design) | Technical designs for features of our games |
 | - [Functional Design](https://github.com/DaanKikkert/PVB/wiki/Functional-Design) | Functional designs for features of our games |
 | - [Stand Ups and Downs](https://github.com/DaanKikkert/PVB/wiki/Stand-Ups-&-Stand-Downs)| This page is dedicated for the things we had done for every single day we were working on the game |
+| - [Sprint Review](https://github.com/DaanKikkert/PVB/wiki/Sprint-Review) | The feedback we gained from our client |
 | - [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions/) | Our naming conventions  |
 | - [Code Conventions](https://github.com/DaanKikkert/PVB/wiki/Code-Conventions) | Our code conventions  |
 | - [Retrospectives](https://github.com/DaanKikkert/PVB/wiki/Retrospectives-1‐3)| The Good, the Bad, the things we can make better, the things how we should make it better |
