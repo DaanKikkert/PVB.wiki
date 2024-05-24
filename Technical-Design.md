@@ -98,6 +98,17 @@ Inside of the UI of to even build the structure, you need an button for that, an
 
 This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
 
+So with that there are 2 states, the Search state and the Attacking state. 
+
+```mermaid
+graph TD;
+    A[Structure] -->|Search State: Looking for enemy| B
+    A -->|Found Target: Enemy detected| C[Attack State]
+    C -->|Attack State: Shooting enemy| D[Target]
+    C -->|Out Of Range or Enemy Defeated: Returning to search| A
+    D -->|Out Of Range or Death| A
+```
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Ping system:
