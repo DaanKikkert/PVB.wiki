@@ -287,8 +287,17 @@ And finally if there is nothing in the collider the fake player will start movin
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/f92c4bf6-aae7-4227-b126-3203acad0027)
 
 ## Class system
-Every class has his own UI element. Every Class will have its own 
+Every class has his own UI element. Every Class will have its own unity button to fire a function attached to the onclick event. in as that class, an icon which will be an sprite so we can give the player visual feedback as to which class the player is going to play as. An TextmeshPro text element for the title to give the class an name and finally an  extmeshPro text element for the description to tell the player about the class and has some guidance as to how to play the chosen class.
+If we have extra time perhaps add an TextmeshPro text element for levels.
 
+To load the classes in ill use an resource folder to get all the classes. I can use the size of the class folder to see how many empty class UI element it needs to spawn in. When one has spawned in ill load the first class in the class folder and give the empty class UI element all the data it needs to synchronize with that specific class. It will set the icon, description, title and will get the player and turn them into that class. 
+
+### This is an empty class UI element.
+
+![image](https://github.com/DaanKikkert/PVB/assets/70703520/5bb00a49-f012-4e9a-bf8e-2b01de3165ca)
+
+### This is the data which we use to make an new clase
+![image](https://github.com/DaanKikkert/PVB/assets/70703520/594fc08b-b51b-46a4-a41e-7dcb10ba42fc)
 
 # Technical design made by Guido
 
