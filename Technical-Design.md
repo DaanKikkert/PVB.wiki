@@ -290,8 +290,6 @@ And finally if there is nothing in the collider the fake player will start movin
 
 ## Ping system
 
-Ping and Emote System:
-
  
 ![image](https://github.com/DaanKikkert/PVB/assets/70884054/488333fc-da73-418b-8832-734bc5c8c02f)
 
