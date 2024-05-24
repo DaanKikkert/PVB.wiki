@@ -16,7 +16,7 @@ When the player first joins the game they will be prompted with a class selectio
 Enemies will spawn at predetermined spawn points on the map and move towards the base, if a player gets close enough to them they will move to attack them instead. There will be several enemy types, some melee and some ranged. Ranged enemies are significantly less common, otherwise the game would become a total bullet hell. Only the weakest enemies will spawn in the early waves but as the game progresses stronger enemies will begin to spawn. Enemies use the same weapon system that players do.
 
 ### Weapons
-We wanted a system that allowed us to quickly add more weapons for players and enemies to use. The weapons needed to be easy to put together and easy to apply to an attack script. The weapons also needed to be usable by both players and enemies alike. for the ranged weapon we also need to be able to change what projectile is fired
+We wanted a system that allowed us to quickly add more weapons for players and enemies to use. The weapons needed to be easy to put together and easy to apply to an attack script. The weapons also needed to be usable by both players and enemies alike. for the ranged weapon we also need to be able to change what projectile is fired and for melee weapons the hitbox needs to be adjustable.
 
 ### Shop
 The unlocked weapons and projectiles/spells need to be bought in a shop during gameplay. The players start with no money on wave 1 and will gain money by killing enemies. When a player leaves or the game is lost and resets they will lose all bought items and money.
