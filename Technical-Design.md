@@ -33,35 +33,6 @@ graph TD;
 
 ```
 
-## Enemy AI
-
-The enemy then gets an script for targeting, movement and attacking, within the targeting script, the script will target the nearest structure it finds, if the player comes near the enemy, it will target the player. 
-
-For the Enemy movement script, it will use the navmesh to get to the nearest structure for the enemy to attack, if the player gets too close to the enemy, the enemy will follow the player so it can attack the player.
-
-When the Enemy uses the Attacking script, it will give the player or the structure it hits damage. If the player or structure has a health value of 0 or below, the player dies or the structure collapses.
-
-```mermaid
-graph TD;
-   Start((Start)) --> Enemy_Spawns;
-   Enemy_Spawns --> Is_Player_InRange;
-   Is_Player_InRange --> |Yes| Player_Target;
-   Is_Player_InRange --> |No| Get_Nearest_Structure;
-   Player_Target --> Move_To_Player;
-   Get_Nearest_Structure --> Find_Nearest_Structure;
-   Move_To_Player & Find_Nearest_Structure --> Is_Enemy_At_Target?;
-   Is_Enemy_At_Target? --> |Yes| Attack_Target;
-   Is_Enemy_At_Target? --> |No| Move_Towards_Target;  
-   Move_Towards_Target --> Is_Player_InRange;
-   Attack_Target --> Target_Dead?;
-   Target_Dead? --> |Yes| Is_Player_InRange;
-   Target_Dead? --> |No| Continue_Attacking;
-
-
-
-
-```
-
 ## Universal Health Script
 This script is used by every single object that needs health, like the player, enemy, structures or the main base.
 
