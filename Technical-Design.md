@@ -1,6 +1,6 @@
-# Technical designs
 
-[See Byron's Technical designs](#Technical-designs-made-by-Byron)
+
+- [See Byron's Technical designs](#Technical-designs-made-by-Byron)
 
 ## Player Animations: 
 
