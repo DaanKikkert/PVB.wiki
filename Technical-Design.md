@@ -535,6 +535,24 @@ sequenceDiagram
 
 ## Experience function
 
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/fd02d847-80a2-4e67-a86a-1dae1e546a42)
+
+
+Show level is een text variabele die in de UI aan de speler het level laat zien en de show experience is precies het zelfde. Deze variabele pakken de values van je huidige experience en level waarde en plaatsen die op die placeholders
+
+De slider laat zien hoever je progress is met je level en die heeft een value dat veranderd gebaseerd op hoever je progress is met de experience.
+
+
+De experience float geeft een max value mee en als daar overheen gegaan wordt dan zal je terug gaan naar de value 0 en dan krijg je 1 level erbij.
+Zie hieronder
+ 
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/a4476f3e-779f-44ce-958c-c4f7b1444e63)
+
+
+Wat deze code doet is experience toevoegen aan je huidige experience wanneer een enemy dood gaat. Als jij over de max hoeveelheid van experience gaat, gaat je progress en waarde terug naar 0 maar krijg je +1 level erbij en die wordt ook gedisplayed op je scherm.
+
+Zie hieronder voor de sequence diagram van de experience code.
+
 ```mermaid
 sequenceDiagram
     participant Player
