@@ -123,24 +123,15 @@ see the gif below for a preview of the ping menu.
 ![PingShowcase](https://github.com/DaanKikkert/PVB/assets/70703520/35d197a7-124f-4cb6-b5e4-fd243e373f78)
 
 ## Fake player
-another for its range which has an trigger. The fake player walks around the stage in a 
-random direction after a set amount of seconds he’ll pick another direction. This will 
-loop the entire time till an enemy is within range or the player has pinged, this state is 
-called “Scouting”. If an object with the tag “Enemy” is within his range the fake player will 
-look at it and walk backwards of the direction the enemy is coming from. This will give 
-the fake player a longer lifetime as he manages to perfectly walk away however due to 
-the enemy being faster than the players he will eventually get caught if there is no 
-support. This state is called “Shooting”. The final state of the fake players is “Pinged” The 
-real player can ping the fake player to come over for whatever reason they desire. All the 
-players immediately ignore everything come to that pinged location as fast as they can. 
-This gives the real player the sense of communication between his teammates.
-Another feature the fake players can do is responding to emotes of the real player. The 
-real player can emote with certain keybinds. The fake players will repond with the same 
-emote to make the player feel as if they are talking to eachother. The client wanted 
-communication within the game so this was the best solution for his desire.
+The fake player walks around the mapin a random direction after a set amount of seconds he’ll pick another direction. This will loop the entire time untill an enemy is within range or the player has pinged. If Enemy is within its range the fake player will look at it and shoot the enemy. It will also walk a diffrent direction the enemy is coming from. This will give the fake player a longer lifetime as he manages to perfectly walk away however due to the enemy being faster than the players he will eventually get caught if there is no support. The real player can ping the fake player to come over for whatever reason they desire. All the fake players immediately ignore everything come to that pinged location as fast as they can. This gives the real player the sense of communication between his teammates. 
+ 
+Another feature the fake players can do is responding to emotes of the real player. The real player can emote with certain keybinds. The fake players will repond with the same emote to make the player feel as if they are talking to eachother. The client wanted communication within the game so this was the best solution for his desire. 
 
-## This is an little visualization of the fake players interaction with the pings 
+
+### This is an little visualization of the fake players interaction with the pings 
 
 ![Screenshot 2024-05-24 172617](https://github.com/DaanKikkert/PVB/assets/70703520/babccb0e-7f4b-4cc0-998e-7b1acf30283c)
 
 The yellow exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
+
+## Reworked Emotes
