@@ -102,9 +102,13 @@ If the player is upon the placeholder site where they can build, they can open t
 
 ![Shop](https://github.com/DaanKikkert/PVB/assets/47526227/2bb08197-12f9-4d9f-a464-d8e34d1cd50c)
 
+## Structure Behaviour
+
 After the structure is spawned in, the structure will target the nearest enemy and shoot at it until it's dead. 
 
 ![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
+
+The structure will constantly look for an target to kill. If the enemy is in range of the structure, the structure will shoot towards the enemy, until the enemy is killed, it will only focus on one enemy, so if an second enemy would enter it's radius, the enemy would be safe for at the moment. Until the enemy is out of range or killed by the structure.
 
 # Functional designs made by Byron
 ## Classes system
