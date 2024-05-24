@@ -92,38 +92,33 @@ Plannen voor sprint review 2:
 # Retrospectives Sprint 3: 
 ---------------------------------------------------------------
 
-### Wat Ging er goed?:
-- Art was prima, niet al te mooi, maar het was in de style
-- Animaties zijn er in gekomen
-- User Tests
+Retrospectove
 
-### Wat ging er niet Goed?:
+Goede Punten
+Art was prima
+Animaties zijn geimplementeerd
+Er zijn user test afgenomen
 
-- Github is een rommel
-- Build was niet goed gemaakt
-- We zijn achteruit gegaan qua content
-- Skeletons zijn opeens weg
 
-### Wat Kan er beter?:
+Slechte Punten
+Groote fout in de github en waren 2 weken bezig met alles herstellen
+Build was daardoor niet goed en miste features die eerst wel werkte
+Reset Systeem werkte niet meer, Skeletons spawnde niet meer, Ect ect
+Slechte comminucatie rondom de Github
+Niet zeggen dat iets klaar is terwijl het nog niet werkt in de build
+Langer concentratie vasthouden
 
-- Beter opletten
-- Meer communiceren
-- Wees niet bang om hulp te vragen
-- Core Pillars die niet belangrijk zijn, weg houden
-- Meer testen
-- Test Meerdere builds
+Hoe lossen we dit op
+Goed de in de Github werken en beter comminuceren
 
-### Feedback:
-      
-- Geen geluid
-- Geen duidelijk doel
-- Is alleen rondjes lopen/schieten? Aimen is kut
-- Damage klopt niet
-- Meer focus op core
-- Waarom emote systeem focus? Klant wilt zelf niet spelen
-- End goal?
-- Fake players voelen niet nuttig
-- Camera angle Meer op core focussen.
-
+Feedback van de klant
+Zat nog geen indicatie in dat het kasteel word aangevallen, iets van audio of visual que
+Zit nog geen duidelijk doel in de game, Win lose condition
+Momenteel kan je alleen maar rondjes lopen en schieten wat de klant niet echt enthausiast maakte om het te spelen
+De pijlen schieten naast de curser waar je mikt
+Damage van het kasteel gaat de min in, wat ook weer refereerd naar geen lose condition is
+Focus op de gameplay. zorg dat de win lose condition erin zit en de game cycle er is. Nu focussen we al op emotes terwijl dit nog niet belangrijk is voor de gameplay
+Fake spelers is een ok oplossing, maar ze voelen niet echt en voelt nu als een singeplayer game
+Camera angle is ook erg gericht op de voren, terwijl het een 360 game is en je vijanden van onder niet goed ziet
 [Sprint 3 Presentatie](https://github.com/DaanKikkert/PVB/files/15430950/Team06_Sprint3.pdf)
 
