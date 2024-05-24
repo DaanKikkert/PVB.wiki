@@ -102,9 +102,9 @@ So with that there are 2 states, the Search state and the Attacking state.
 
 ```mermaid
 graph TD;
-    A[Structure] -->|Search State: Looking for enemy| B
+    A[Structure] -->|Search State: Looking for enemy| B[Target]
     A -->|Found Target: Enemy detected| C[Attack State]
-    C -->|Attack State: Shooting enemy| D[Target]
+    C -->|Attack State: Shooting enemy| B
     C -->|Out Of Range or Enemy Defeated: Returning to search| A
     D -->|Out Of Range or Death| A
 ```
