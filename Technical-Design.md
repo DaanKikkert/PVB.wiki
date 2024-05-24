@@ -1,5 +1,5 @@
-##  Player turning
-The turning of the player will use an raycast. The cursor will aim at a point in the scene itll return a vector 3 which will subtract from the current position so I know what the direction is and set that as the rotation.
+#Technical designs
+[See Byron's Technical designs](#custom-id)
 
 ## Player Animations: 
 
@@ -253,4 +253,10 @@ public class MeleeWeapon : Weapon
    ```
     
 ## Attack Scripts
-The attack scripts are all very similar. In the ```Start``` function they call the ```SpawnWeapon``` function on from the weapon given to the script and give it a ```spawnPoint```. The ```Update``` function is where the attack function is called depending on either input for the player or a condition for enemies. There is also a timer that ticks down in ```Update```. the ```Attack``` function in all of these scripts first checks to see if the ```_attackTimer``` is zero. If it is zero then it will first call the weapon's ```SetAttackDireciton``` function, and after it will call the weapon's ```Attack``` function. It will then set the ```_attackTimer``` equal to the weapon's ```attackDelay``` value.  
+The attack scripts are all very similar. In the ```Start``` function they call the ```SpawnWeapon``` function on from the weapon given to the script and give it a ```spawnPoint```. The ```Update``` function is where the attack function is called depending on either input for the player or a condition for enemies. There is also a timer that ticks down in ```Update```. the ```Attack``` function in all of these scripts first checks to see if the ```_attackTimer``` is zero. If it is zero then it will first call the weapon's ```SetAttackDireciton``` function, and after it will call the weapon's ```Attack``` function. It will then set the ```_attackTimer``` equal to the weapon's ```attackDelay``` value. 
+
+
+# Technical designs made by Byron {#custom-id} 
+
+##  Player turning
+The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. 
