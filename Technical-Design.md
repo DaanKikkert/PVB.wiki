@@ -292,6 +292,28 @@ Every class has his own UI element. Every Class will have its own
 
 # Technical design made by Guido
 
+
+Universal Health:
+
+The universal health script is een script dat de health system voor elke game object managed in het unity project.
+Het zorgt voor: taking damage, healing, triggering events wanneer health veranderd of wanneer een gameobject dood gaat.
+ 
+De int maxhealth laat de max health zien van het gameobject
+Kan niet een negatief getal zijn.
+De int current health laat de huidige health value zien van het gameobject
+Het getal zit altijd tussen de 0 en MaxHealth value.
+De bool isfullhealth laat zien of de gameobject max health is
+Kan alleen maar werkend zijn gebaseerd op de health value.
+
+ 
+De heal health functie werkt als volgt: 
+Deze functie wordt aangeroepen en zorgt ervoor dat er health value wordt gegeven aan de currenthealth value.
+Als de currenthealth groter is dan maxhealth wordt de currenthealth vast gezet naar een max van de maxhealth zodat die niet kan overflowen. 
+En dan wordt de bool (een waarde dat alleen true of false kan zijn) isfullhealth true gezet en kan de gameobject geen healing meer krijgen. 
+Hieronder is een sequence diagram van deze code
+
+
+
 ## Ping system
 
  
