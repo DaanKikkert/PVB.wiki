@@ -39,13 +39,6 @@ The player should be able to attack using Left Click. The attack performed shoul
 - Emoting:
 We wanted to implement the universal communication core pillar using emotes that the players can perform in order to non-verbally communicate emotions and thoughts.
 
-## Enemy wave spawning
-At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic it'll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themselves will have some extra health
-
-![Spawn](https://github.com/DaanKikkert/PVB/assets/70703520/467b2db5-4ed4-4d2a-a8fa-cc7aedf1fde2)
-
-
-In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones.
 
 ## Enemy Features:
 
@@ -142,3 +135,11 @@ I used an “Raycast” which shoots a line from my mouse to the floor. That pos
 
 ## A visual representation
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/e329313f-be7e-4b8d-b858-0c8c1d1a0246)
+
+## Enemy wave spawning
+At a determined distance of the base in each direction there will be enemies spawned. Then on each spawner location there will be an area where the enemies are allowed to spawn. In that area the enemies will be generated either randomly or strictly in a row depending on what we the developers want. The spawners will have access to all the enemies and with logic it'll spawn which enemy for which wave. After every enemy has been killed a new wave will occur. In the new wave there will be more enemies and the enemies themselves will have some extra health
+
+![Spawn](https://github.com/DaanKikkert/PVB/assets/70703520/467b2db5-4ed4-4d2a-a8fa-cc7aedf1fde2)
+
+
+In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones.
