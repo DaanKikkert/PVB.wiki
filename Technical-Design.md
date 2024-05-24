@@ -291,6 +291,8 @@ And finally if there is nothing in the collider the fake player will start movin
 Ping and Emote System:
 
  
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/488333fc-da73-418b-8832-734bc5c8c02f)
+
 
 De lastmouseposition is een vector 3 die bijhoudt waar je muis als laatst is geweest in de wereld voordat je een ping create.
 De bool haspinged wordt aangeroepen wanneer er gepingd is en de gameobject gecreate is direct daarna gaat deze bool aan.
@@ -299,6 +301,8 @@ De delaybetweenpings is een private float die aangepast kan worden in de inspect
 De heightoffset variabele is een private, in de inspector aanpasbare value die de hoogte van waar de ping geplaatst wordt aanpast gebaseerd op de locatie van de waar de ping wordt gezet en zet het object dan hoger dan de originele locatie zodat het object niet in de grond zit.
 
  
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/1cf4cf02-e577-4977-977a-bc4632679838)
+
 
 Hier wordt een ienumerator aangemaakt die bij gaat houden wanneer een bepaalde tijd voorbij is dat dan de ping object die geplaatst is gedestroyed wordt.
 Hieronder staat een sequence diagram die dit laat zien: 
