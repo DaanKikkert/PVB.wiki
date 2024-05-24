@@ -167,3 +167,101 @@ At a determined distance of the base in each direction there will be enemies spa
 
 
 In this visual sheet you can see the zones and the base(The distance between them and the zone size are not on the same scale as the image). In the green zones/the spawn zones the zombies are allowed to spawn in that region they are allowed to pick any range which is inside of the zone or every enemies will spawn in a row and drop down every collumn. They player isn't allowed to go inside of the enemy spawn zones.
+
+Universal Health system
+
+ 
+
+1. Variabelen
+maximaleGezondheid: Dit is de maximale hoeveelheid gezondheid die een object kan
+hebben.
+bijGezondheidVerandering`: Een Unity-event dat wordt geactiveerd telkens wanneer de gezondheid van het object verandert.
+
+
+bijOverlijden:
+Een Unity-event dat wordt geactiveerd wanneer het object sterft (wanneer de gezondheid nul bereikt).
+isvolledigeGezondheid: Een booleaanse waarde die bijhoudt of het object zijn maximale gezondheid heeft.
+huidigeGezondheid: De huidige hoeveelheid gezondheid die het object heeft.
+heeftSchadeGehad en huidige Transform 
+Deze worden in deze code niet gebruikt, maar kunnen eventueel later worden uitgebreid voor extra functionaliteit.
+
+
+2. Functies
+KrijgMaximaleGezondheid Geeft de maximale hoeveelheid gezondheid van het object
+terug.
+StelMaximaleGezondheidIn
+ Stelt de maximale gezondheid van het object in.
+KrijgHuidigeGezondheid
+ Geeft de huidige hoeveelheid gezondheid van het object terug.
+StelHuidigeGezondheidIn
+Stelt de huidige gezondheid van het object in en activeert het bijGezondheidVerandering event.
+Awake
+Een Unity-functie die wordt aangeroepen wanneer het object wordt aangemaakt. Hierin wordt de huidige gezondheid ingesteld op de maximale gezondheid.
+NeemSchade
+Vermindert de huidige gezondheid met een bepaalde hoeveelheid schade en activeert het bijGezondheidVerandering` event. Als de gezondheid nul of minder wordt, wordt de `Overlijden` functie aangeroepen.
+GeneesGezondheid: Verhoogt de huidige gezondheid met een bepaalde hoeveelheid genezing en activeert het `bijGezondheidVerandering` event. Als de huidige gezondheid de maximale gezondheid bereikt of overschrijdt, wordt deze ingesteld op de maximale gezondheid en `isVolledigeGezondheid wordt `true`, anders wordt deze `false`.
+Overlijden Activeert het bijoverlijden event, wat aangeeft dat het object is gestorven.
+
+
+Ping System
+
+Deze code zorgt ervoor dat spelers in een spel specifieke locaties op de kaart kunnen markeren, vergelijkbaar met hoe je in sommige spellen een markering kunt plaatsen om je teamgenoten iets te laten zien. Hier is een eenvoudige uitleg van wat de speler ervaart:
+
+Wat Gebeurt Er in het Spel:
+
+1. Ping Activeren:
+Druk op de 'E' toets
+Wanneer je op de 'E' toets drukt, verschijnt er een klein menu op je scherm. Dit menu wordt gebruikt om een markering (ping) op de kaart te plaatsen.
+
+2. Ping Plaatsen
+Selecteer een Type Ping
+Terwijl het menu zichtbaar is, kun je een type ping kiezen (bijvoorbeeld een waarschuwing of een richtpunt). De ping wordt dan geplaatst op de locatie waar je muis op de kaart stond toen je op 'E' drukte.
+
+3. Ping Op Locatie
+Nauwkeurige Plaatsing
+De plek waar je muis op de kaart stond wordt geregistreerd, zodat de ping precies op die locatie verschijnt.
+
+4. Ping Verwijderen
+Tijdslimiet
+De ping blijft een bepaalde tijd zichtbaar (bijvoorbeeld 5 seconden) en verdwijnt daarna vanzelf.
+
+Hoe Gebruik Je Het:
+
+1. Menu Openen
+Druk op de 'E' toets om een menu te openen op de plek waar je muis is. Dit menu laat je kiezen welk type ping je wilt plaatsen.
+
+
+2. Ping Kiezen en Plaatsen:
+Terwijl het menu open is, selecteer je het gewenste type ping. De ping verschijnt dan direct op de plek waar je muis was toen je het menu opende.
+
+3. Automatische Verwijdering:
+De ping blijft gedurende een ingestelde tijd op de kaart zichtbaar en verdwijnt dan automatisch.
+ Je
+hoeft niets te doen om het te verwijderen.
+
+Voorbeeldsituatie:
+Stel je voor dat je in een teamspel bent en je ziet een vijand op een bepaalde plek. Je kunt op 'E' drukken om het pingmenu te openen, een waarschuwing ping kiezen, en de ping verschijnt op de plek waar je de vijand zag. Je teamgenoten zien deze ping en weten precies waar ze moeten kijken.
+Dit systeem helpt je om snel en effectief te communiceren met je team zonder te typen of te praten, gewoon door pings op belangrijke plekken te plaatsen.
+
+Experience System
+
+Deze code zorgt ervoor dat spelers in een Unity-game ervaringspunten kunnen verdienen en hun voortgang kunnen zien. Stel je voor dat je een personage bestuurt in een avonturenspel. Telkens wanneer je uitdagingen overwint of taken voltooit, verdien je ervaringspunten. Deze punten helpen je om sterker te worden en hogere niveaus te bereiken.
+
+De code doet het volgende:
+
+Ervaring bijhouden
+Het houdt bij hoeveel ervaringspunten je hebt verdiend terwijl je speelt.
+
+Niveau bijhouden
+Het houdt ook je huidige niveau bij, dat stijgt naarmate je meer ervaring opdoet.
+
+
+
+UI-weergave
+Het toont deze informatie aan de speler via een tekstveld dat je niveau laat zien, een ander tekstveld dat je huidige ervaring en het maximale ervaringsniveau laat zien, en een schuifregelaar die je voortgang visueel weergeeft.
+
+Level Up
+Telkens wanneer je genoeg ervaringspunten verdient om een nieuw niveau te bereiken, zal je niveau stijgen en zal de game je vertellen dat je sterker bent geworden.
+
+Kort gezegd, het is een belangrijk onderdeel van de RPG (Role-Playing Game) ervaring in de game, omdat het laat zien hoe je personage groeit en sterker wordt naarmate je het spel speelt.
+
