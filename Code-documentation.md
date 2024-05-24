@@ -30,6 +30,10 @@ Het kan worden neergezet bij elke character/structure die het nodig heeft.
 De healthbar script kan de speler laten zien hoeveel de speler/gebouwen/enemy health het nog bijvoorbeeld heeft. Het update constant hoeveel Health het nog heeft, dat de healthbar het ook laat zien via de slider.
 Dus als er damage wordt genomen, dan update de slider mee met de value van de health die nog aanwezig is. Als de health op 0 is gekomen, dan gaat de speler/gebouw/enemy dood.
 
+Script Layout: 
+
+![Schermafbeelding 2024-05-24 100817](https://github.com/DaanKikkert/PVB/assets/47526227/787b092f-5713-490c-983d-d1e1f755c37a)
+
 ### Technical Design:
 De Healthbar wordt gebruikt samen met de universal health, wat de speler, main gebouw, andere gebouwen of enemies kunnen gebruiken, zodat ze niet bijvoorbeeld na een hit dood gaan. 
 Als het HP bij de healthbar op 0 is, gaat degene die er aan is geassigned met deze healthbar dood gaat.
