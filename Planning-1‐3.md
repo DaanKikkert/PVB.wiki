@@ -33,10 +33,13 @@ We hebben besloten om networking te laten liggen en in plaats daarvan AI players
 
 **Features die nog afgerond moeten worden:**
 -	Ping system 
+
 Het ping system moet andere visuals krijgen per ping
 -	Experience system
+
 De player moet nog experience krijgen als enemies worden verslagen
 -	AI players
+
 De AI players moeten nog attacken
 
 **Features die nog geintegrate moeten worden:**
