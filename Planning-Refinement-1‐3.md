@@ -106,3 +106,16 @@ Deze features zijn beide ready for integration.
 -	Enemy targeting system moet geoptimaliseerd worden aangezien er veel spawnen.
 
 **Verdere potentielë bugfixes en optimalisatie zal moeten blijken uit testing.**
+
+## Sprint refinement sprint 2:
+**-	US-10: As a player I want to gain experience for my classes so that I have a sense of progression**\
+This mechanic is required to fufill one of the core pillars. And therefore we must continue to work on it.
+**-	US-11: As player I want to be able to use emotes to interact with other players so that I can make meaningful connections**\
+This mechanic too is a requirement for one of the core pillars of the game and therefore must be finished.
+**-	US-12: As a player I want to be able to build structures to help defend my base more easily**\
+This is an extra feature. It is close to finished but will go back into the product backlog, and is unlikely to be finished.
+**-	US-14: As a player, I want to a shop in order to build buildings or buy weapons**\
+While this feature was originally part of our core design, it is also not necessarily a requirement for the game to be shippable. There it has been put back into the product backlog but will likely not be finished.
+**-	US-17: As a player I want the enemies to drop currency so that I can buy items**\
+As the shop will no longer be worked on in sprint 3, this is also no longer necessary.
+
