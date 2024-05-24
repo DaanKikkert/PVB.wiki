@@ -286,6 +286,10 @@ And finally if there is nothing in the collider the fake player will start movin
 
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/f92c4bf6-aae7-4227-b126-3203acad0027)
 
+## Class system
+Every class has his own UI element. Every Class will have its own 
+
+
 # Technical design made by Guido
 
 ## Ping system
