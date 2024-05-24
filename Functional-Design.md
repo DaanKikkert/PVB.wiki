@@ -25,8 +25,6 @@ The unlocked weapons and projectiles/spells need to be bought in a shop during g
 Players can build structures such as ballistas in order to help them hold back the horde. These structures will need to be built on pre-determined locations on the map. These structures can also be destroyed by enemies that get too close.
 
 # Features
-*When you create functional design for a feature you should add it here*
-
 
 ## Player Functions
 
