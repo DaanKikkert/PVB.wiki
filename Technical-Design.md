@@ -284,6 +284,8 @@ If its an player it will do nothing but will remember the player for the emote s
 If its an enemy it will look at the enemy and shoot at it with Daan's weapon system.
 And finally if there is nothing in the collider the fake player will start moving randomly again.
 
+![image](https://github.com/DaanKikkert/PVB/assets/70703520/f92c4bf6-aae7-4227-b126-3203acad0027)
+
 # Technical design made by Guido
 
 ## Ping system
