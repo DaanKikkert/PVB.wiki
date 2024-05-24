@@ -111,11 +111,7 @@ As stated earlier when joining the game the player must make a choice which clas
 As you can see in this visualsheet the player selects the knight class. Its a close range fighter with high defense and the player is level 10 so he has some experience playing with this class when he loads he'll have the same base stats as a level 10 knight. The other classes also have their speciality written the wizard has long range and high damage with the player level being level 7. The archer class is also range with medium defense and the player level is 15. 
 
 ## Ping System
-When pressing a button you will place down a "ping" that is an object with a picture that will show certain emotes or events that are happing such as a warning sign to other players that the castle is under attack or that the player needs healing.
-see the image below for a preview of the ping menu.
+When pressing a button you will place down a "ping" that is an object with a picture that will tell the other people that you need somethingg such as a warning sign to other players that the castle is under attack or that the you need healing. Also since we dont have any other players we can make the fake players walk towards the ping
+see the gif below for a preview of the ping menu. 
 
-![image](https://github.com/DaanKikkert/PVB/assets/70884054/1bf8590b-8945-401b-aca7-31eca077c31f)
-
-and when the ping is placed down it looks like this:
-
-![image](https://github.com/DaanKikkert/PVB/assets/70884054/c9f6a33d-d607-4fca-a2d1-ddb468498eb1)
+![PingShowcase](https://github.com/DaanKikkert/PVB/assets/70703520/35d197a7-124f-4cb6-b5e4-fd243e373f78)
