@@ -104,7 +104,7 @@ After the structure is spawned in, the structure will target the nearest enemy a
 
 ![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
 
-# Functional Design made by Byron
+# Functional designs made by Byron
 ## Classes system
 As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
 ![Classes](https://github.com/DaanKikkert/PVB/assets/70703520/a26cbf66-ca05-42ec-8169-5810557260ee)
