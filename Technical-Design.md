@@ -95,6 +95,77 @@ graph TD;
     B -->|Out Of Range or Death| A
 ```
 
+This script was made with the 2 states, when structure finds the target, it will go into the attack state, shooting towards the enemy that is nearby.
+
+```c#
+        [Header("Is Searching: ")]
+        [SerializeField] private float range;
+        private bool _hasTargeted;
+        private Transform _currentTarget;
+
+        [Header("Is Attacking: ")] 
+        [SerializeField] private Weapon getWeapon;
+        
+        private bool _waitForNextProjectile;
+
+        private void Awake() => getWeapon.SpawnWeapon(transform);
+
+        // Update is called once per frame
+        private void Update()
+        {
+            if (_currentTarget == null || !IsTargetInRange(_currentTarget))
+            {
+                _hasTargeted = false;
+                FindNewTarget();
+            }
+
+            if (_currentTarget != null && !_waitForNextProjectile)
+                Attack();
+        }
+
+        private void FindNewTarget()
+        {
+            if (!_hasTargeted)
+            {
+                Collider[] colliders = Physics.OverlapSphere(transform.position, range);
+                foreach (Collider vCollider in colliders)
+                {
+                    // ReSharper disable once InvertIf
+                    if (vCollider.CompareTag("Enemy"))
+                    {
+                        _currentTarget = vCollider.transform;
+                        _hasTargeted = true;
+                        break;
+                    }
+                }
+            }
+        }
+
+        private bool IsTargetInRange(Transform target)
+        {
+            float distance = Vector3.Distance(transform.position, target.position);
+            return distance <= range;
+        }
+
+        private void Attack()
+        {
+            if (!_waitForNextProjectile)
+            {
+                _waitForNextProjectile = true;
+                StartCoroutine(Wait(getWeapon.attackDelay));
+                transform.LookAt(_currentTarget);
+                getWeapon.setAttackDirection(transform.rotation, transform.position);
+                getWeapon.Attack();
+            }
+        }
+
+        private IEnumerator Wait(float wait)
+        {
+            yield return new WaitForSeconds(wait);
+            _waitForNextProjectile = false;
+        }
+```
+
 ## Player Animations: 
 
 De animaties zijn geïntegreerd via scripts in de player movement script en de player attack script. Als de speler beweegt, dan krijg je een animatie dat de speler loopt, als de speler via de muis aanvalt, doet de speler een aanval animatie. 
