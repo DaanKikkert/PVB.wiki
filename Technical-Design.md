@@ -261,3 +261,29 @@ The attack scripts are all very similar. In the ```Start``` function they call t
 
 ##  Player turning
 The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. 
+
+# Technical design made by Guido
+
+## Ping system
+
+```mermaid
+sequenceDiagram
+  participant User as User
+  participant PingSystem as PingSystem
+  participant UnityEvent as UnityEvent
+  participant GameObject as GameObject
+  participant Coroutine as Coroutine
+
+  User ->> PingSystem: Press "E" key
+  PingSystem ->> PingSystem: Update()
+  PingSystem ->> PingSystem: GetMousePosition()
+  PingSystem -->> PingSystem: _lastMousePosition set
+  PingSystem ->> GameObject: background.SetActive(true)
+  User ->> PingSystem: Select Ping Type (SetPing)
+  PingSystem ->> Coroutine: DestroyPingAfterTime(pingIndex)
+  Coroutine ->> GameObject: Instantiate(pingPrefab)
+  PingSystem ->> UnityEvent: onPing.Invoke()
+  Coroutine ->> Coroutine: Wait for delayBetweenPings seconds
+  Coroutine ->> GameObject: Destroy(ping)
+  Coroutine -->> PingSystem: _hasPinged set to false
+```
