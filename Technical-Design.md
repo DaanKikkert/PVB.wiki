@@ -79,6 +79,17 @@ graph TD;
     E -->|DealDamage| H[Base]
 ```
 
+Script Layout: 
+
+![Schermafbeelding 2024-05-24 100817](https://github.com/DaanKikkert/PVB/assets/47526227/787b092f-5713-490c-983d-d1e1f755c37a)
+ 
+### Health Bar: 
+
+De Healthbar wordt gebruikt samen met de universal health, wat de speler, main gebouw, andere gebouwen of enemies kunnen gebruiken, zodat ze niet bijvoorbeeld na een hit dood gaan. 
+Als het HP bij de healthbar op 0 is, gaat degene die er aan is geassigned met deze healthbar dood gaat.
+Verder is het ook mogelijk om een maximale HP threshold te geven aan degene die de healthbar krijgt. 
+Verder als degene die de healthbar heeft damage krijgt, dan veranderd de healthbar ook met de hoeveelheid health het nog heeft.
+
 ## Structure Building: 
 
 This script gets used when the player is on an placeholder place, where they are able to buy structures from the shop, if the player already has placed an structure on there, they can't create another structure on the same place. 
