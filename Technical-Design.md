@@ -270,6 +270,22 @@ To load the classes in ill use an resource folder to get all the classes. I can 
 ### This is the data which we use to make an new class
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/594fc08b-b51b-46a4-a41e-7dcb10ba42fc)
 
+
+## Fade effect
+Using an Unity's threading/Ienumerator I can efficiently spread the task of the fade effects on a diffrent string while also being able to safely use an while loop. De functie is static so it can be used from all sorts of places. The function has 2 arguments which are: Canvas group and a float duration. See the flow chart to see how it works for each fade function. 
+
+### FadeIn
+```mermaid
+graph TD;
+     Start((Function called))--> image-to-alpha-0
+    image-to-alpha-0--> Get-tick;
+    Get-tick--> 1/duration=tick
+    Get-tick-->While-not-Finished
+    Add-Health-Correlating-To-Wave-->Spawn-enemies
+    Spawn-enemies-->Killed-all-enemies?
+    Killed-all-enemies?--> |Safe period| Wave-starts;
+```
+
 # Technical design made by Guido
 
 
