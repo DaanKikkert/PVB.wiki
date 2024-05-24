@@ -315,7 +315,28 @@ Als de currenthealth groter is dan maxhealth wordt de currenthealth vast gezet n
 En dan wordt de bool (een waarde dat alleen true of false kan zijn) isfullhealth true gezet en kan de gameobject geen healing meer krijgen. 
 Hieronder is een sequence diagram van deze code
 
+```mermaid
+sequenceDiagram
+    participant Player
+    participant UniversalHealth
+    participant GameObject
 
+    Player->>UniversalHealth: TakeDamage(amount)
+    UniversalHealth->>UniversalHealth: _currentHealth -= amount
+    alt _currentHealth <= 0
+        UniversalHealth->>UniversalHealth: Die()
+        UniversalHealth->>GameObject: Destroy(gameObject)
+    end
+    
+    Player->>UniversalHealth: HealHealth(amount)
+    UniversalHealth->>UniversalHealth: _currentHealth += amount
+    alt _currentHealth >= _maxHealth
+        UniversalHealth->>UniversalHealth: _currentHealth = _maxHealth
+        UniversalHealth->>UniversalHealth: isFullHealth = true
+    else
+        UniversalHealth->>UniversalHealth: isFullHealth = false
+    end
+```
 
 ## Ping system
 
