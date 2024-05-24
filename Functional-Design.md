@@ -67,7 +67,7 @@ The universal health script has 3 main functions:
 # Functional Designs Made by Dirk ten Have
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Enemy Features:
+## Enemy Features (Older Version):
 
 The enemy has 4 main things to follow, like:
 - Targeting
