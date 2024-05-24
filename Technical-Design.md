@@ -298,6 +298,8 @@ Universal Health:
 The universal health script is een script dat de health system voor elke game object managed in het unity project.
 Het zorgt voor: taking damage, healing, triggering events wanneer health veranderd of wanneer een gameobject dood gaat.
  
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/43ad2360-cfd3-4a8f-9ae3-f9bac39d5ca4)
+
 De int maxhealth laat de max health zien van het gameobject
 Kan niet een negatief getal zijn.
 De int current health laat de huidige health value zien van het gameobject
