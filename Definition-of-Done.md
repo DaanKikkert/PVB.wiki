@@ -8,5 +8,3 @@
 - Functionality has been documented
 - Pushed to GitHub
 - Merged with development branch
-
-## Art Side
