@@ -387,3 +387,34 @@ sequenceDiagram
   Coroutine ->> GameObject: Destroy(ping)
   Coroutine -->> PingSystem: _hasPinged set to false
 ```
+
+## Experience function
+
+```mermaid
+sequenceDiagram
+    participant Player
+    participant ExperienceScript
+    participant UI
+
+    Player->>ExperienceScript: Start()
+    ExperienceScript->>UI: showSlider.maxValue = maxExperience
+    ExperienceScript->>UI: showSlider.value = 0
+    ExperienceScript->>UI: showExperience.text = _currentExperience + "/" + maxExperience
+    ExperienceScript->>UI: showLevel.text = "Level: " + _currentLevel
+
+    Player->>ExperienceScript: AddExperience(experience)
+    ExperienceScript->>ExperienceScript: _currentExperience += experience
+    ExperienceScript->>UI: showSlider.value = _currentExperience
+    ExperienceScript->>UI: showExperience.text = _currentExperience + "/" + maxExperience
+    ExperienceScript->>UI: showLevel.text = "Level: " + _currentLevel
+
+    alt if (_currentExperience >= maxExperience)
+        ExperienceScript->>UI: showSlider.value = 0
+        ExperienceScript->>ExperienceScript: maxExperience += experiencePerLevelIncrease + _currentLevel * experienceTimesLevelMultiplier
+        ExperienceScript->>ExperienceScript: _currentExperience = 0
+        ExperienceScript->>UI: showSlider.maxValue = maxExperience
+        ExperienceScript->>ExperienceScript: _currentLevel += 1
+        ExperienceScript->>UI: showExperience.text = _currentExperience + "/" + maxExperience
+        ExperienceScript->>UI: showLevel.text = "Level: " + _currentLevel
+    end
+```
