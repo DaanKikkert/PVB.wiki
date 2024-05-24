@@ -123,6 +123,15 @@ graph TD;
 De speler main model wordt dan gebruikt, waar de animaties dan worden afgespeeld, als de speler een bepaalde actie doet, zoals voor de archer, dat de speler tenminste kan schieten, nadat ze aan het aimen zijn. Voor de knight, de speler kan de enemy met de main model de enemy aanvallen. 
 Verder heeft de animaties een animatie layer, waardoor als de speler bijvoorbeeld aanvalt, terwijl ze lopen, dan geeft het af dat de speler aanvalt, dan geeft het meer dynamisch af dat er meerdere animaties zijn gebruikt, terwijl wij eigenlijk dezelfde animaties gebruiken met een layer er bij, zodat het die illusie wel geeft. 
 
+### Script Layout:
+
+![Walking](https://github.com/DaanKikkert/PVB/assets/47526227/db9c44b8-6519-4e48-b45c-0e01c2ed4cee)
+![Anim](https://github.com/DaanKikkert/PVB/assets/47526227/bd66d4cf-d2c0-4f11-aec4-ebfb2f910464)
+
+De bovenste script is het script voor de movement, als de speler beweegt, gaat de speler ook bewegen met de animatie waarvan het ook nodig is.
+De script van beneden is hoe de speler de animatie gebruikt voor bijvoorbeeld de melee attack, of de archer attack.
+
+
 ### Technical Design:
 De animaties zijn geïntegreerd via scripts in de player movement script en de player attack script. Als de speler beweegt, dan krijg je een animatie dat de speler loopt, als de speler via de muis aanvalt, doet de speler een aanval animatie. 
 De animaties zijn anders voor andere classes, zoals voor de archer en de knight, zijn de animaties anders, want de knight hoeft alleen te zwaaien met zijn zwaard en voor de archer heb je dat de speler eerst een arrow pakt en dan gaat aimen voordat het aanvalt.
