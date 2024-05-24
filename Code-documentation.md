@@ -162,6 +162,9 @@ The ```EnemyReferences``` script simply holds a few references that are required
 # Weapons
 In this game we wanted to handle the attacking using weapons. This was so that the same system could be used for all things that needed to attack, and so that all those things needed a single attack script. We wanted these weapons to be easily adjustable and make it easy to add more of them. For this reason I decided to use Unity's ScriptableObjects. This way we could make a weapon in a few clicks and easily drag and drop them onto whatever we wanted. The ```Weapon``` parent class has all the necessary functions and variables that the scripts using the weapon need to interact with. Then I made the ```RangedWeapon``` and ```MeleeWeapon``` classes that inherit from ```Weapon```.
 
+![image](https://github.com/DaanKikkert/PVB/assets/54845837/533c21ed-57d6-4850-99c8-27058cafd312)
+
+
 ## Classes
 
 ### Weapon
