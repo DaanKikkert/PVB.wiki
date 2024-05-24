@@ -120,7 +120,11 @@ The structure will constantly look for an target to kill. If the enemy is in ran
 The player animations play off after the player begins to move or attack with their respective weapon of class.
 Like for the archer, the archer picks first an arrow up and shoots it from his bow, while for the knight, it has an animation where the player just swings his sword to attack their enemies. 
 
+## Experience bar (Samen gemaakt met Guido):
 
+![2024-05-2322-13-08-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/d5da4ade-8ccd-4534-8ab4-f3d8194da7c3)
+
+Zoals deze functie al zegt, dit geeft aan hoeveel experience de speler heeft gekregen door uit hun speeltijd in de game. Als de speler een enemy dood maakt, krijgt de speler experience, simpel als dat. De waarde wordt ook geupdated met hoeveel experience je hebt verdient, de speler kan ook een hoger level daarmee krijgen waardoor ze bijvoorbeeld sterker worden. De hoger de spelers level wordt, de hoger de maximale value voor de volgende level wordt, zodat er tenminste een idee is voor progressie.
 
 # Functional designs made by Byron
 ## Classes system
