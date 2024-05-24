@@ -106,7 +106,7 @@ graph TD;
     A -->|Found Target: Enemy detected| C[Attack State]
     C -->|Attack State: Shooting enemy| B
     C -->|Out Of Range or Enemy Defeated: Returning to search| A
-    D -->|Out Of Range or Death| A
+    B -->|Out Of Range or Death| A
 ```
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
