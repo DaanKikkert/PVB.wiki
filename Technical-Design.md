@@ -100,6 +100,8 @@ Inside of the UI of to even build the structure, you need an button for that, an
 
 This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
 
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Ping system:
 
 A script that handles the ping system: pings are GameObject prefabs that will be instantiated when you call a function
