@@ -287,10 +287,17 @@ graph TD;
 ```
 
 ## Reworked Emote system
-Due to some issues I reworked the emote system. Now simply the emote will spawn above the players head so everyone can see it who is near the player who emoted. 
+The emotes itself aren't complicated. Press a number key 1 through 4 and an diffrent emote will appear over that players head. However since multiplayer doesn't work the fake player will respond if the player is in its collider. If an actuall player is inside its range it will get the players Emote script and will use it to respond to the player with the exact same emote when the player emotes. 
+
+## Reworked Ping system
+Re using my turning script I can get the location of where the mouse is aimed in the scene. When opening the ping menu Ill use the last known mouse location and make it spawn there. On the ping menu the player should have a variety of ping to pick from and to place.
+Since we dont have an actuall multiplayer function Ill have the fake players always head towards the pings
 
 ### How it should work
-![EmoteShowcase](https://github.com/DaanKikkert/PVB/assets/70703520/25b44530-c366-4249-b000-ef125be4c893)
+![image](https://github.com/DaanKikkert/PVB/assets/70703520/62ec5c05-89ca-4bae-aa58-b6ca8b6712c3)
+The yellow  exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
+
+
 # Technical design made by Guido
 
 
