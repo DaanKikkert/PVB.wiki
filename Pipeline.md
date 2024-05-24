@@ -37,4 +37,3 @@ All prefabs should have an empty game object as a parent. This is done so that e
 
 **Asset naming conventions**:
 [See asset naming conventions page](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions)
-
