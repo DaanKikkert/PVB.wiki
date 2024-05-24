@@ -15,23 +15,6 @@ De animaties zijn anders voor andere classes, zoals voor de archer en de knight,
 De bovenste script is het script voor de movement, als de speler beweegt, gaat de speler ook bewegen met de animatie waarvan het ook nodig is.
 De script van beneden is hoe de speler de animatie gebruikt voor bijvoorbeeld de melee attack, of de archer attack.
 
-##  Enemy wave spawning
-
-On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
-
-```mermaid
-graph TD;
-     Start((Start))--> Wave-starts
-    Wave-starts--> Get-current-wave;
-    Get-current-wave--> Calculate-enemies-Count
-    Calculate-enemies-Count-->Spawn-enemies
-    Add-Health-Correlating-To-Wave-->Spawn-enemies
-    Spawn-enemies-->Killed-all-enemies?
-    Killed-all-enemies?--> |Safe period| Wave-starts;
-
-
-
-```
 
 ## Universal Health Script
 This script is used by every single object that needs health, like the player, enemy, structures or the main base.
