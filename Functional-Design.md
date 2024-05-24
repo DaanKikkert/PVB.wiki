@@ -34,14 +34,35 @@ The player has to have the following features at its core:
 - Movement:
 The player needs to be able to move around using WASD, and turn around using the mouse. The player can only move on the X&Z Axis, they cannot go up or down. The player's speed should be ajustable. The player should always face the exact position of the mouse on the screen.
 
-![2024-05-2321-59-19-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/c2a9820d-d8bb-4d9a-b07f-f0cbd85d5dc9)
-
 - Attacking:
 The player should be able to attack using Left Click. The attack performed should be based on the weapon system, and can be either melee or ranged.
 
 - Emoting:
 We wanted to implement the universal communication core pillar using emotes that the players can perform in order to non-verbally communicate emotions and thoughts.
 
+## Dynamic Player Spawning:
+The player can spawn at any point which we desire. It will be flexible so it's adjustable to the map. 
+
+## Universal Health
+Health Features:
+
+•	Healing
+
+•	Setting max health
+
+•	Death
+
+
+The universal health script has 3 main functions:
+
+1: Setting the max health for objects which use the Universal Health script. The objects can differentiate in health so its required that we can set the health value via the inspector.
+
+2: The amount of healing an object which uses the Universal Health script receives can differentiate per object and changes according to the healing source.
+
+3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
+
+# Functional Design: Made by Dirk ten Have
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Enemy Features:
 
@@ -65,28 +86,7 @@ The enemy is able to attack the structure or player it's targeting, until the pl
 **Dying:**
 The enemy is able to die after the health of the enemy reaches 0 after the player or the structure that is attacking the enemy has shot them with a gun/ranged weapon or attacked them with a sword.
 
-## Dynamic Player Spawning:
-The player can spawn at any point which we desire. It will be flexible so it's adjustable to the map. 
-
-## Universal Health
-Health Features:
-
-•	Healing
-
-•	Setting max health
-
-•	Death
-
-
-The universal health script has 3 main functions:
-
-1: Setting the max health for objects which use the Universal Health script. The objects can differentiate in health so its required that we can set the health value via the inspector.
-
-2: The amount of healing an object which uses the Universal Health script receives can differentiate per object and changes according to the healing source.
-
-3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
-
-### Health Bar:
+## Health Bar:
 
 ![2024-05-2321-36-34-ezgif com-video-to-gif-converter](https://github.com/DaanKikkert/PVB/assets/47526227/ff229800-28f9-4e6a-a605-3fc76d542758)
 
