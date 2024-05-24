@@ -97,7 +97,19 @@ I made it all inside of one script to make it work by giving the script unto the
     }
 ```
 
-Inside of the UI of to even build the structure, it was quite an easy thing to do by just created
+Inside of the UI of to even build the structure, you need an button for that, and what I used to create an function to let it spawn was by using this part of the code:
+
+```c#
+     public void Build(int numberOfStructure)
+     {
+         _canBuild = false;
+         GameObject spawnedObject = Instantiate(structures[numberOfStructure], _getTransform.position, Quaternion.identity);
+         spawnedObject.transform.parent = _getTransform;
+         spawnedObject.transform.localPosition += Vector3.up;
+            
+         buildUI.SetActive(false);
+     }
+```
 
 ## Structure Behaviour:
 
