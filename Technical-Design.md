@@ -48,6 +48,8 @@ graph TD;
     E -->|DealDamage| H[Base]
 ```
  
+## Technical Design: Made by Dirk ten Have
+
 ### Health Bar: 
 
 De Healthbar wordt gebruikt samen met de universal health, wat de speler, main gebouw, andere gebouwen of enemies kunnen gebruiken, zodat ze niet bijvoorbeeld na een hit dood gaan. 
