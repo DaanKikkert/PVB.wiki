@@ -96,9 +96,9 @@ Retrospectove
 
 Goede Punten
 
--Art was prima
--Animaties zijn geimplementeerd
--Er zijn user test afgenomen
+- Art was prima
+- Animaties zijn geimplementeerd
+- Er zijn user test afgenomen
 
 
 Slechte Punten
