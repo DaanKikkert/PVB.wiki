@@ -1,4 +1,7 @@
-- [See Byron's Functional designs](#Functional-designs-made-by-Byron)
+- [See Dirk's Functional Designs] (#Functional-Designs-Made-by-Dirk-ten-Have)
+- [See Byron's Functional Designs](#Functional-designs-made-by-Byron)
+
+
 # Assignment
 
 This project came from **Lynx Interactive**, a game company known for making social games that seek to connect people in unique ways. They asked us to make an online cooperative experience. They wanted this game to be **always-live** meaning players should be able to join an active server at any moment. They also wanted this game to connect people from all over the world, without language barriers forming. To this end they wanted the game to have no sort of verbal or text communication. Another core requirement was a sort of permanent, and persistent, progression. They wanted every minute of gameplay to offer some sort of reward for the player. Finally the game needed to load very quickly, so that dropping in feels smooth.
@@ -61,7 +64,7 @@ The universal health script has 3 main functions:
 
 3: When an object reaches 0 health, the Death function will be called which causes the object with 0 health to die and either destroy or respawn depending on if its and enemy/structure or a player/structure.
 
-# Functional Design: Made by Dirk ten Have
+# Functional Designs Made by Dirk ten Have
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Enemy Features:
