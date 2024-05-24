@@ -1,5 +1,9 @@
 # Planning Sprint 1: 
 ---------------------------------------------------------------
+Sprint 1 staat in het thema van core gameplay. We willen graag een basis hebben voor de game om op verder te bouwen.
+
+De volgende features zullen deze sprint gedeveloped worden:
+
 - Basic WASD player movement
 - Mouse to world postion turning
 - Health script adjustable for any object needing an health script
