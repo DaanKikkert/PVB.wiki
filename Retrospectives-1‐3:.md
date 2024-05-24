@@ -53,7 +53,7 @@ Plannen voor sprint review 2:
 
 ---------------------------------------------------------------
 # Retrospectives Sprint 2: 
----------------------------------------------------------------
+
 ## Sprint 2 Retrospective
 
 ### Goede punten
