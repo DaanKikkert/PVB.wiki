@@ -266,6 +266,21 @@ The turning of the player will use an raycast. The cursor will aim at a point in
 
 ## Ping system
 
+Ping and Emote System:
+
+ 
+
+De lastmouseposition is een vector 3 die bijhoudt waar je muis als laatst is geweest in de wereld voordat je een ping create.
+De bool haspinged wordt aangeroepen wanneer er gepingd is en de gameobject gecreate is direct daarna gaat deze bool aan.
+De delaybetweenpings is een private float die aangepast kan worden in de inspector vanwege de serialize field en deze variabele houdt de tijd bij voordat je opnieuw kan pingen.
+
+De heightoffset variabele is een private, in de inspector aanpasbare value die de hoogte van waar de ping geplaatst wordt aanpast gebaseerd op de locatie van de waar de ping wordt gezet en zet het object dan hoger dan de originele locatie zodat het object niet in de grond zit.
+
+ 
+
+Hier wordt een ienumerator aangemaakt die bij gaat houden wanneer een bepaalde tijd voorbij is dat dan de ping object die geplaatst is gedestroyed wordt.
+Hieronder staat een sequence diagram die dit laat zien: 
+
 ```mermaid
 sequenceDiagram
   participant User as User
