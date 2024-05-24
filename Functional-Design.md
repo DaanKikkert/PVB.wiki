@@ -34,6 +34,8 @@ The player has to have the following features at its core:
 - Movement:
 The player needs to be able to move around using WASD, and turn around using the mouse. The player can only move on the X&Z Axis, they cannot go up or down. The player's speed should be ajustable. The player should always face the exact position of the mouse on the screen.
 
+![image](https://github.com/DaanKikkert/PVB/assets/47526227/2ab8608b-52d1-41bf-958f-efa57801f933)
+
 - Attacking:
 The player should be able to attack using Left Click. The attack performed should be based on the weapon system, and can be either melee or ranged.
 
