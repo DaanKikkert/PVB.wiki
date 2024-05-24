@@ -295,6 +295,7 @@ Since we dont have an actuall multiplayer function Ill have the fake players alw
 
 ### How it should work
 ![image](https://github.com/DaanKikkert/PVB/assets/70703520/62ec5c05-89ca-4bae-aa58-b6ca8b6712c3)
+
 The yellow  exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
 
 
