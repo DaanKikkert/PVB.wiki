@@ -279,11 +279,11 @@ graph TD;
     image-to-alpha-0--> Get-tick-amount;
     Get-tick-amount-->While-not-Finished
     While-not-Finished--> add-tick-to-alpha
-    add-tick-to-alpha-->alpha-1?
-    alpha-1?-->No
+    add-tick-to-alpha-->is-alpha-1?
+    is-alpha-1?-->No
     No-->add-tick-to-alpha
-    alpha-1?-->Yes
-    Yes-->End
+    is-alpha-1?-->Yes
+    Yes-->End-Coroutine
 ```
 
 # Technical design made by Guido
