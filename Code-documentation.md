@@ -158,3 +158,123 @@ The ```EnemyAttack``` script does not do a lot by itself, but is made to work wi
 The ```EnemyReferences``` script simply holds a few references that are required in more than one script to avoid having to do this for each script individually.
 
 ![image](https://github.com/DaanKikkert/PVB/assets/54845837/194473e5-1417-4eee-becb-6859176d6f12)
+
+# Weapons
+In this game we wanted to handle the attacking using weapons. This was so that the same system could be used for all things that needed to attack, and so that all those things needed a single attack script. We wanted these weapons to be easily adjustable and make it easy to add more of them. For this reason I decided to use Unity's ScriptableObjects. This way we could make a weapon in a few clicks and easily drag and drop them onto whatever we wanted. The ```Weapon``` parent class has all the necessary functions and variables that the scripts using the weapon need to interact with. Then I made the ```RangedWeapon``` and ```MeleeWeapon``` classes that inherit from ```Weapon```.
+
+## Classes
+
+### Weapon
+This is the parent ScriptableObject class from which all weapon classes inherit.
+The ```SpawnWeapon``` function instantiates the model and sets its position to the parent given to the script. ```DespawnWeapon``` destroys the model. ```Attack``` is to be defined in the classes that inherit from this class, it is defined here so that an Attack script can call the ```Attack``` function on every kind of weapon without having to change the script. ```SetAttackDirection``` sets the position where the weapon attack should be done and also sets its direction towards the mouse position.
+
+```c#
+public abstract class Weapon : ScriptableObject  
+{  
+  [Header("Weapon stats")]  
+  [SerializeField] protected int damage;  
+  [SerializeField] public float attackDelay;  
+ 
+  [Header("Visuals")]  
+  [SerializeField] protected GameObject weaponModel;  
+  
+  public GameObject hitboxHolder;  
+  protected Vector3 p_attackSpawnPosition;  
+  protected Quaternion p_attackDirection;  
+  
+  protected GameObject p_model;  
+  
+public virtual void SpawnWeapon(Transform parent)  
+ {  
+	  p_model = Instantiate(weaponModel);  
+	  p_model.gameObject.transform.SetParent(parent);  
+	  p_model.transform.position = parent.transform.position;  
+	  p_model.transform.rotation = parent.transform.rotation;  
+ }
+   
+public virtual void DespawnWeapon()  
+ {  
+	  Destroy(p_model);  
+ }  
+  
+public abstract void Attack();  
+  
+public void setAttackDirection(Quaternion dir, Vector3 pos)  
+ {  
+	 p_attackDirection = dir;  
+     p_attackSpawnPosition = pos;  
+ }
+}
+ ```
+
+## Ranged Weapon
+The ```RangedWeapon``` class inherits from the ```Weapon``` class. The only thing this class changes is that it adds a ```projectile``` variable and that it overrides the ```Attack``` function to instantiate the projectile in the attack direction.
+
+```C#
+public class RangedWeapon : Weapon  
+{  
+ [Header("Projectile settings")]  
+ [SerializeField] private GameObject projectile;  
+  
+  public override void Attack()  
+	 {  
+		 Instantiate(projectile, p_attackSpawnPosition , p_attackDirection);  
+	 }
+ }
+ ```
+
+## Melee Weapon
+The ```MeleeWeapon``` class is a little more complicated. It overrides the ```SpawnWeapon``` function to additionally spawn a Collider for the melee attack and also to apply a script to that collider that handles dealing damage. ```DespawnWeapon``` also additionally destroys those two components. In the ```Attack``` function I wanted to use an Coroutine to toggle the collider, however I quickly realised that this is impossible in this script itself as that requires Monobehaviour. To get around this is I made a simple script called ```WeaponMonoInstance``` that I would use to handle this coroutine instead. The ```ToggleHitbox``` function simply toggles the hitbox on and off.
+
+```c#
+public class MeleeWeapon : Weapon
+    {
+        [Header("Hitbox Settings")]
+        [Tooltip("The amount of time the hitbox should be active")]
+        [SerializeField] private float hitBoxDuration = 0.1f;
+        [Tooltip("How far the hitbox should be placed in front of the player")]
+        [SerializeField] private float hitboxOffset = 1;
+        [SerializeField] private Vector3 hitboxScale = new Vector3(1, 1, 1);
+
+        private BoxCollider _hitbox;
+        private WeaponMonoInstance _monoInstance;
+        private DealDamageOnCollision _damageScript;
+
+        public override void Attack()
+        {
+            if (WeaponMonoInstance.instance != null)
+                WeaponMonoInstance.instance.StartCoroutine(ToggleHitbox());
+        }
+
+        private IEnumerator ToggleHitbox()
+        {
+            if(_hitbox != null)
+                _hitbox.enabled = true;
+            yield return new WaitForSeconds(hitBoxDuration);
+            if(_hitbox != null)
+                _hitbox.enabled = false;
+        }
+
+        public override void SpawnWeapon(Transform parent)
+        {
+            base.SpawnWeapon(parent);
+            _damageScript = hitboxHolder.AddComponent<DealDamageOnCollision>();
+            _hitbox = hitboxHolder.AddComponent<BoxCollider>();
+            _damageScript.SetDamage(damage);
+            _hitbox.size = hitboxScale;
+            _hitbox.center = new Vector3( 0, 0, hitboxOffset);
+            _hitbox.isTrigger = true;
+            _hitbox.enabled = false;
+        }
+
+        public override void DespawnWeapon()
+        {
+            base.DespawnWeapon();
+            Destroy(_hitbox);
+            Destroy(_damageScript);
+        }
+    }
+   ```
+    
+## Attack Scripts
+The attack scripts are all very similar. In the ```Start``` function they call the ```SpawnWeapon``` function on from the weapon given to the script and give it a ```spawnPoint```. The ```Update``` function is where the attack function is called depending on either input for the player or a condition for enemies. There is also a timer that ticks down in ```Update```. the ```Attack``` function in all of these scripts first checks to see if the ```_attackTimer``` is zero. If it is zero then it will first call the weapon's ```SetAttackDireciton``` function, and after it will call the weapon's ```Attack``` function. It will then set the ```_attackTimer``` equal to the weapon's ```attackDelay``` value.  
