@@ -17,6 +17,19 @@ Gameplay Mechanics: How will movement, combat, or resource gathering work?
 ##  Player turning
 The turning of the player will use an raycast. The cursor will aim at a point in the scene itll return a vector 3 which will subtract from the current position so I know what the direction is and set that as the rotation.
 
+## Player Animations: 
+
+De animaties zijn geïntegreerd via scripts in de player movement script en de player attack script. Als de speler beweegt, dan krijg je een animatie dat de speler loopt, als de speler via de muis aanvalt, doet de speler een aanval animatie. 
+De animaties zijn anders voor andere classes, zoals voor de archer en de knight, zijn de animaties anders, want de knight hoeft alleen te zwaaien met zijn zwaard en voor de archer heb je dat de speler eerst een arrow pakt en dan gaat aimen voordat het aanvalt.
+
+#### Script Layout:
+
+![Walking](https://github.com/DaanKikkert/PVB/assets/47526227/db9c44b8-6519-4e48-b45c-0e01c2ed4cee)
+![Anim](https://github.com/DaanKikkert/PVB/assets/47526227/bd66d4cf-d2c0-4f11-aec4-ebfb2f910464)
+
+De bovenste script is het script voor de movement, als de speler beweegt, gaat de speler ook bewegen met de animatie waarvan het ook nodig is.
+De script van beneden is hoe de speler de animatie gebruikt voor bijvoorbeeld de melee attack, of de archer attack.
+
 ##  Enemy wave spawning
 
 On wave 1 each zone will have the exact same amount of zombies that it will spawn. It'll use a for loop so it iterates through the total spawn amount. It uses a random number generator with its ranges being the the minimum and maximum their zone then it will spawn until it has spawned the amount of enemies its required to.
