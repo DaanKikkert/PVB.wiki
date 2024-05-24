@@ -103,8 +103,6 @@ After the structure is spawned in, the structure will target the nearest enemy a
 As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
 ![Classes](https://github.com/DaanKikkert/PVB/assets/70703520/a26cbf66-ca05-42ec-8169-5810557260ee)
 
-![New Project (1)](https://github.com/DaanKikkert/PVB/assets/70703520/02f4ac1f-31f7-467a-b9cb-55fd772d1f00)
-
 As you can see in this visualsheet the player selects the knight class. Its a close range fighter with high defense and the player is level 10 so he has some experience playing with this class when he loads he'll have the same base stats as a level 10 knight. The other classes also have their speciality written the wizard has long range and high damage with the player level being level 7. The archer class is also range with medium defense and the player level is 15. 
 
 ## Ping System
