@@ -135,3 +135,4 @@ Another feature the fake players can do is responding to emotes of the real play
 The yellow exclamation point is an ping all the black dots are fake players which immediatly get a path to the ping. It will take the shortest path there no matter where they are.
 
 ## Reworked Emotes
+A required core pillar is universal communication so we decied to fix this with emotes. Press an key and an emote will appear over your head. To make it feel like your actually talking to someone cause we didn't manage to implement multi-player an clever idea was to make the fake players respond with an emote. For now they will respond with the same emote.
