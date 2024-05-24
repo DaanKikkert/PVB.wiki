@@ -5,6 +5,5 @@
 - Code has been reviewed
 - No debug.logs left in code
 - Feature passed a functional test
-- Functionality has been documented
 - Pushed to GitHub
 - Merged with development branch
