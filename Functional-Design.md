@@ -136,3 +136,9 @@ The yellow exclamation point is an ping all the black dots are fake players whic
 
 ## Reworked Emotes
 A required core pillar is universal communication so we decied to fix this with emotes. Press an key and an emote will appear over your head. To make it feel like your actually talking to someone cause we didn't manage to implement multi-player an clever idea was to make the fake players respond with an emote. For now they will respond with the same emote.
+
+## Player turning
+I used an “Raycast” which shoots a line from my mouse to the floor. That position ill use and subtract it with the players current position to get the offset / direction. Then I set that direction on the players forward axis and it will turn to the specific position your mouse was hovering over.
+
+## A visual representation
+![image](https://github.com/DaanKikkert/PVB/assets/70703520/e329313f-be7e-4b8d-b858-0c8c1d1a0246)
