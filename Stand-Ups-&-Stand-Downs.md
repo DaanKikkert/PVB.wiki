@@ -731,22 +731,22 @@
 
 | Name: | What are you gonna do Today? |
 | ----- | ------------------ |
-| Byron: | Laatste retrospective houden |
-| Daan: | Laatste retrospective houden |
-| Dirk: | Laatste retrospective houden |
-| Guido: | Laatste retrospective houden |
-| Kyle: | Laatste retrospective houden |
-| Max: | Laatste retrospective houden |
-| Nando: | Laatste retrospective houden |
+| Byron: | Laatste retrospective houden & Eind Presentatie houden |
+| Daan: | Laatste retrospective houden & Eind Presentatie houden |
+| Dirk: | Laatste retrospective houden & Eind Presentatie houden |
+| Guido: | Ziek |
+| Kyle: | Laatste retrospective houden & Eind Presentatie houden |
+| Max: | Laatste retrospective houden & Eind Presentatie houden |
+| Nando: | Laatste retrospective houden & Eind Presentatie houden |
 
 ## 24-05-2024 Stand Down:
 
 | Name: | What have you done Today? |
 | ----- | ------------------ |
-| Byron: |  |
-| Daan: |  |
-| Dirk: |  |
-| Guido: |  |
-| Kyle: |  |
-| Max: |  |
-| Nando: |  |
+| Byron: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+| Daan: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+| Dirk: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+| Guido: | Ziek |
+| Kyle: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+| Max: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+| Nando: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
