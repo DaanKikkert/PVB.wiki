@@ -1,3 +1,4 @@
+- [See Byron's Functional designs](#Functional-designs-made-by-Byron)
 # Assignment
 
 This project came from **Lynx Interactive**, a game company known for making social games that seek to connect people in unique ways. They asked us to make an online cooperative experience. They wanted this game to be **always-live** meaning players should be able to join an active server at any moment. They also wanted this game to connect people from all over the world, without language barriers forming. To this end they wanted the game to have no sort of verbal or text communication. Another core requirement was a sort of permanent, and persistent, progression. They wanted every minute of gameplay to offer some sort of reward for the player. Finally the game needed to load very quickly, so that dropping in feels smooth.
@@ -103,6 +104,7 @@ After the structure is spawned in, the structure will target the nearest enemy a
 
 ![StructureShoots](https://github.com/DaanKikkert/PVB/assets/47526227/8e6526a4-fdc6-4005-ba3a-cfccef3c8087)
 
+# Functional Design made by Byron
 ## Classes system
 As stated earlier when joining the game the player must make a choice which class he wants to play as. Each class has its strength and weaknesses which each class has a different type of playstyle. Classes will have different weapons depending on their type, ranged or close range for example. Classes have a progression aspect to them each level will give their stats a little boost aswell as unlock new weapons.
 ![Classes](https://github.com/DaanKikkert/PVB/assets/70703520/a26cbf66-ca05-42ec-8169-5810557260ee)
