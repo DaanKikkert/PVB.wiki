@@ -107,7 +107,7 @@ Deze features zijn beide ready for integration.
 
 **Verdere potentielë bugfixes en optimalisatie zal moeten blijken uit testing.**
 
-## Sprint refinement sprint 2:
+## Sprint refinement sprint 3:
 **-	US-10: As a player I want to gain experience for my classes so that I have a sense of progression**\
 This mechanic is required to fufill one of the core pillars. And therefore we must continue to work on it.
 
