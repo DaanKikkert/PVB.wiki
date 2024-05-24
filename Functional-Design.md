@@ -1,4 +1,4 @@
-- [See Dirk's Functional Designs] (#Functional-Designs-Made-by-Dirk-ten-Have)
+- [See Dirk's Functional Designs](#Functional-Designs-Made-by-Dirk-ten-Have)
 - [See Byron's Functional Designs](#Functional-designs-made-by-Byron)
 
 
