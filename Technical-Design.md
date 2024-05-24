@@ -307,7 +307,8 @@ Het getal zit altijd tussen de 0 en MaxHealth value.
 De bool isfullhealth laat zien of de gameobject max health is
 Kan alleen maar werkend zijn gebaseerd op de health value.
 
- 
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/f20dbd35-b67a-4b31-8879-7932a6614c52)
+
 De heal health functie werkt als volgt: 
 Deze functie wordt aangeroepen en zorgt ervoor dat er health value wordt gegeven aan de currenthealth value.
 Als de currenthealth groter is dan maxhealth wordt de currenthealth vast gezet naar een max van de maxhealth zodat die niet kan overflowen. 
