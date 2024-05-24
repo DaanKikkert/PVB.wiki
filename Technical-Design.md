@@ -261,7 +261,7 @@ The attack scripts are all very similar. In the ```Start``` function they call t
 # Technical designs made by Byron
 
 ##  Player turning
-The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. 
+The turning of the player will use an raycast. The cursor will aim at a point in the scene it'll return a vector 3 which I can use to subtract from the current position so I know what the direction/offset is of the way I want to aim. I also have an extra feature on the getmouseposition which ignores certain layers so it targets certain area's
 
 ```c#
  private void HandlePlayerTurning()
