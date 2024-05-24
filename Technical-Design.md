@@ -286,6 +286,9 @@ graph TD;
     Yes-->End-Coroutine
 ```
 
+## Reworked Emote system
+Due to some issues I reworked the emote system. Now simply the emote will spawn above the players head so everyone can see it who is near the player who emoted. 
+
 # Technical design made by Guido
 
 
