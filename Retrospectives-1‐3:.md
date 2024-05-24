@@ -104,3 +104,36 @@ Plannen voor sprint review 2:
 ---------------------------------------------------------------
 # Retrospectives Sprint 3: 
 ---------------------------------------------------------------
+
+### Wat Ging er goed?:
+- Art was prima, niet al te mooi, maar het was in de style
+- Animaties zijn er in gekomen
+- User Tests
+
+### Wat ging er niet Goed?:
+
+- Github is een rommel
+- Build was niet goed gemaakt
+- We zijn achteruit gegaan qua content
+- Skeletons zijn opeens weg
+
+### Wat Kan er beter?:
+
+- Beter opletten
+- Meer communiceren
+- Wees niet bang om hulp te vragen
+- Core Pillars die niet belangrijk zijn, weg houden
+- Meer testen
+- Test Meerdere builds
+
+### Feedback:
+      
+- Geen geluid
+- Geen duidelijk doel
+- Is alleen rondjes lopen/schieten? Aimen is kut
+- Damage klopt niet
+- Meer focus op core
+- Waarom emote systeem focus? Klant wilt zelf niet spelen
+- End goal?
+- Fake players voelen niet nuttig
+- Camera angle Meer op core focussen.
