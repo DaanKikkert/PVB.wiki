@@ -95,14 +95,6 @@ This script gets used when the player is on an placeholder place, where they are
 
 This script gets used when the enemy is close in range of the structure, the structure will then shoot at the enemy that would deplete the health. It will only target the first enemy target, and not the 2nd one that is in range for now.
 
-
-## Classes system:
-
-A script called classes manager will have access to a folder where all the classes will be stored in. A class is an gameobject and a scriptableobject. object with its level written in a JSON file. So If a player selects a specific class it will load the Gameobject with all the correct scripts and stats. For when the player must pick their class it will use the scriptableObject. In the scriptableobject the following data will be stored:
-- Sprite
-- Name
-- Description
-
 ## Ping system:
 
 A script that handles the ping system: pings are GameObject prefabs that will be instantiated when you call a function
