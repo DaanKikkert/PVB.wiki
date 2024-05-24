@@ -86,6 +86,17 @@ Plannen voor sprint review 2:
 - Check even met zijn allen als er problemen zijn die relevant zijn @Developer
 - Exp toevoegen voor de pogression
 
+Feedback sprint 2
+
+- te ambiteus over wat haalbaar is voor de laatste sprint (hoe kunnen we de game echt leuk laten aanvoelen)
+- niet nieuwe dingen inmplementeren
+- multiplayer moet nog geregeld worden
+- zit nog geen progressie in de game zelf (elke seconde levert iets op)
+- Goed naar de core pillars kijken en zorgen dat de belangrijkste punter erin zit
+- camera die door het kasteel clipt
+- hoe weet je dat enemys aan het attacken zien op het casteel
+- als we dingen toe gaan voegen kunnen daar nog meer bugs door komen en dus is niet handig
+
 [Sprint 2 Presentatie](https://github.com/DaanKikkert/PVB/files/15430943/Team06_Sprint2.pdf)
 
 ---------------------------------------------------------------
