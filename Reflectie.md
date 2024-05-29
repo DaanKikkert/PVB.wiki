@@ -15,6 +15,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-29: As a player I want to be clearly able to see everything happening around me so that I can react**
 -	De fake players raken soms nogal verward, ze lopen tegen objecten aan en schieten op niets.
 -	De game reset niet als de base 0 hp heeft.
+      - **US-34: As the player, I want the scene to be reset after the main base HP has been lowered to 0 HP, so the player can continue playing**
 -	Enemies, players en fake players kunnen uit de map vallen.
       - **US-35: As the player, I don't want to  fall off the map, which also includes the enemies falling off, or fake players falling off so it won't softlock the game**
 -	Het is niet duidelijk wanneer de speler, base of enemies damage krijgen
