@@ -30,6 +30,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Je kan de XP bar zelf sliden door erop te klikken, dit heeft geen effect op de XP value.
        - **US-30: As developer I want the experience bar UI to be uninteractable as it should only move up if the player gains experience and nothing else.**
 -	De speler kan soms bovenop objecten lopen.
+      - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
 
 Uit deze bevindingen zijn de volgende userstories ontstaan:
 
