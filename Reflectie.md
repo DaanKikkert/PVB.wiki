@@ -2,14 +2,17 @@ Reflectie 29-05-2024
 
 De current build is op een aantal manieren een stap voor maar ook terug. Er zijn animaties, fake players, emotes/pings en een XP bar bijgekomen. Daarentegen is er in het process van deze dingen in een build toevoegen een aantal dingen gebroken. Dit komt door een fout die is gemaakt in de Github waardoor een groot aantal scripts zijn gerevert naar een oude versie. Deze fout werd te laat ontdekt en hierdoor is er dus veel nog steeds disfunctioneel. 
 
-De volgende punten vallen ons op:
+Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die ervan zijn gemaakt:
 
 -	Melee hitboxes colliden niet altijd, zelfs als ze intersecten.
 -	De mouse targeting werkt soms niet goed omdat de targeting raycast objecten kan raken die niet de vloer zijn
+      - **US-31: As a player I want to always face my mouse cursor so that I can aim properly**
 -	De scaling settings van de UI kloppen niet, dus de elementen staan soms niet op het scherm, of zijn te klein
 -	De archer player schiet niet recht (komt door een verkeerde aanpassing in gebruik van de shootpoint)
+       - **US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots**
 -	Omdat de fake players niet altijd bij de speler blijven voelt het vaak niet als een co-op experience.
 -	De camera positie en rotatie zorgen voor slecht overzicht. Er zitten soms objecten in de weg, en enemies onderaan het scherm zijn veel moeilijker te zien dan enemies verder boven.
+      - **US-29: As a player I want to be clearly able to see everything happening around me so that I can react**
 -	De fake players raken soms nogal verward, ze lopen tegen objecten aan en schieten op niets.
 -	De game reset niet als de base 0 hp heeft.
 -	Enemies, players en fake players kunnen uit de map vallen
@@ -20,5 +23,11 @@ De volgende punten vallen ons op:
 -	De player respawnt niet met full health
 -	De projectiles van de speler en fake players gaan door muren en objecten
 -	Niet elk deel van het kasteel heeft collider, of de colliders kloppen niet.
+       - **US-28: As a developer I want the castle walls to have proper colliders so that the players cannot walk trough them**
 -	Je kan de XP bar zelf sliden door erop te klikken, dit heeft geen effect op de XP value.
+       - **US-30: As developer I want the experience bar UI to be uninteractable as it should only move up if the player gains experience and nothing else.**
 -	De speler kan soms bovenop objecten lopen.
+
+Uit deze bevindingen zijn de volgende userstories ontstaan:
+
+- US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots
