@@ -9,6 +9,7 @@
 | - [Pipeline](https://github.com/DaanKikkert/PVB/wiki/Pipeline) | Our agreements about our game |
 | - [Technical Design](https://github.com/DaanKikkert/PVB/wiki/Technical-Design) | Technical designs for features of our games |
 | - [Functional Design](https://github.com/DaanKikkert/PVB/wiki/Functional-Design) | Functional designs for features of our games |
+| - [Reflectie](https://github.com/DaanKikkert/PVB/wiki/Reflectie) | Our Self reflection on the game that could be made better | 
 | - [Stand Ups and Downs](https://github.com/DaanKikkert/PVB/wiki/Stand-Ups-&-Stand-Downs)| This page is dedicated for the things we had done for every single day we were working on the game |
 | - [Sprint Review](https://github.com/DaanKikkert/PVB/wiki/Sprint-Review) | The feedback we gained from our client |
 | - [Asset Naming conventions](https://github.com/DaanKikkert/PVB/wiki/Asset-Naming-Conventions) | Our naming conventions  |
