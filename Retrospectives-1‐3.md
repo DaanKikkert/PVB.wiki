@@ -49,6 +49,18 @@ Plannen voor sprint review 2:
 -	Begin van week, opschrijven wat af moet van vorige week
 -	Elke vrijdag een nieuwe build maken
 
+## Goede punten van process & samenwerken:
+
+- We waren zeer vriendelijk met elkaar.
+- Goed kunnen lachen sloten niemand buiten.
+- We konden elkaar redelijk snel vinden als er een vraag was
+- We gingen naar elkaar toe als we zagen dat iemand moeite had met iets
+
+## Verbeter punten van  process & samenwerken:
+- Meer elkaar moeten vragen over hoe we bepaalde dingen wouden hebben. Ook aan Artist
+- Tijden de stand up/downs meer over werk vertellen en laten zien wat we hebben gedaan zo dat iedereen meer up to date is met wat er is gebeurd
+- Vaker optijd komen
+
 [Sprint 1 Presentatie](https://github.com/DaanKikkert/PVB/files/15430929/Team06_Sprint1.pdf)
 
 ---------------------------------------------------------------
