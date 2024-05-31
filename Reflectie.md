@@ -31,3 +31,26 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
        - **US-30: As developer I want the experience bar UI to be uninteractable as it should only move up if the player gains experience and nothing else.**
 -	De speler kan soms bovenop objecten lopen.
       - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
+
+## Retrospectieve Door uit Sprints 1-3 Voor onze Team:
+### Gemaakt door Dirk ten Have
+
+### Wat ging er goed?:
+
+-	We gaven goed kritiek op elkaars werk.
+-	Wij konden goed met elkaar overweg
+-	Trello board was goed onderhouden
+-	Wij gingen naar elkaar toe als iemand het moeilijk had met een feature.
+-	We hadden goed gedocumenteerd over de mechanics die waren gemaakt
+-	Pull requests waren goed bekeken en goed bij elkaar gezet naar Develop
+-	Duidelijke regels over lunch tijd
+-	Daily Stand up was goed behandeld
+
+Wat kan er beter?:
+
+-	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
+-	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
+-	Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
+-	Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
+-	We hadden eerder user tests moeten doen.
+-	Daily stand up moest wel nog meer besproken worden.
