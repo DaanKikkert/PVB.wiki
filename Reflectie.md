@@ -35,7 +35,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 ## Reflectie door uit Sprints 1-3 Voor onze Team en samenwerking:
 ### Gemaakt door Dirk ten Have
 
-### Wat ging er goed?:
+#### Wat ging er goed?:
 
 -	We gaven goed kritiek op elkaars werk.
 -	Wij konden goed met elkaar overweg
@@ -46,7 +46,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Duidelijke regels over lunch tijd
 -	Daily Stand up was goed behandeld
 
-### Wat kan er beter?:
+#### Wat kan er beter?:
 
 -	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
 -	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
