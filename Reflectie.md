@@ -33,24 +33,28 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
 
 ## Reflectie door uit Sprints 1-3 Voor onze Team en samenwerking:
-### Gemaakt door Dirk ten Have
 
 #### Wat ging er goed?:
 
--	We gaven goed kritiek op elkaars werk.
--	Wij konden goed met elkaar overweg
--	Trello board was goed onderhouden
--	Wij gingen naar elkaar toe als iemand het moeilijk had met een feature.
--	We hadden goed gedocumenteerd over de mechanics die waren gemaakt
--	Pull requests waren goed bekeken en goed bij elkaar gezet naar Develop
--	Duidelijke regels over lunch tijd
--	Daily Stand up was goed behandeld
+- We waren kritisch tijdens de retrospectives.
+- We waren zeer vriendelijk met elkaar.
+- Goed kunnen lachen sloten niemand buiten.
+- We konden elkaar redelijk snel vinden als er een vraag was.
+- We gingen naar elkaar toe als we zagen dat iemand moeite had met iets.
+- Goed kunnen discussieren. We deden niet kinderachtig over features die wel en niet wouden hebben
+- We toonen begrip naar elkaar als iets niet lukte.
 
 #### Wat kan er beter?:
 
--	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
--	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
--	Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
--	Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
--	We hadden eerder user tests moeten doen.
--	Daily stand up moest wel nog meer besproken worden.
+- Er moet een dedicated scrum master zijn die deze taak ook echt doet.
+- Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken .
+- De verbeterpunten genoemd in retrospectives moeten beter opgevolgd worden.
+- Meer elkaar moeten vragen over hoe we bepaalde dingen wouden hebben. Ook aan Artist.
+- Tijden de stand up/downs meer over werk vertellen en laten zien wat we hebben gedaan zo dat iedereen meer up to date is met wat er is gebeurd.
+- Vaker optijd komen.
+- Beter werken met GIT. Altijd opletten wat je pushed en dat je altijd eerst pulled tijdens je een branch maakt.
+- Niet vragen stellen dat al bekend zijn. We schrijven veel dus je antwoord zit waarschijnlijk ergens tussen de documenten.
+- Er moet beter overzicht komen over het hele project in de vorm van een aparte planning.
+- Niet meteen een taak overnemen waar iemand nog mee bezig is als ze niet weten hoe ze die taak moeten afmaken.
+- Zorg dat je je trello kaarten up to date houdt
+- Oke ik kan echt niks meer bedenken
