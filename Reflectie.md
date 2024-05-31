@@ -32,7 +32,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	De speler kan soms bovenop objecten lopen.
       - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
 
-## Retrospectieve Door uit Sprints 1-3 Voor onze Team:
+## Reflectie door uit Sprints 1-3 Voor onze Team en samenwerking:
 ### Gemaakt door Dirk ten Have
 
 ### Wat ging er goed?:
