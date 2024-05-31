@@ -46,7 +46,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Duidelijke regels over lunch tijd
 -	Daily Stand up was goed behandeld
 
-Wat kan er beter?:
+### Wat kan er beter?:
 
 -	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
 -	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
