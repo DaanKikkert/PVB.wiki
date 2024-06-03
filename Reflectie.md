@@ -4,6 +4,9 @@ De current build is op een aantal manieren een stap voor maar ook terug. Er zijn
 
 Omdat veel functies in de game niet werken is de game dus ook niet erg leuk om te spelen. Daarnaast is er weinig gevoel van samenwerking en connectie, het wegvallen van de networking was een groot gemist punt. Ook zijn er een aantal features al vrijwel gebruiksklaar die dankzij tijdsnood niet geïmplementeerd zijn.
 
+De core van de game is eigenlijk dus niet functioneel, en de extra features die onze game leuker zouden maken zijn niet geïmplementeerd. Ook zijn er veel bugs en andere issues die er voor zorgen dat de game niet erg speelbaar is. Toch is er een redelijk goede basis die, met redelijk wat refinement, voor een leuke game zou kunnen zorgen die aan alle core pillars van de opdrachtgever zou voldoen.
+
+
 Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die ervan zijn gemaakt:
 
 -	Melee hitboxes colliden niet altijd, zelfs als ze intersecten.
