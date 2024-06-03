@@ -42,15 +42,23 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 ## Reflectie Door uit Sprints 1-3 Voor onze Team:
 
 ### Wat ging er goed?:
+-       Git ging goet tot laatste week vanwege het niet pull development.
 -	We gaven goed kritiek op elkaars werk.
 -	Wij konden goed met elkaar overweg
+-       Wij wisten wat wij eruit konden houden en wat niet.
 -	Trello board was goed onderhouden
+-       Code conventies waren redelijk goed aangehouden.
+-       Folder structuur werd aan gedacht
 -	Wij gingen naar elkaar toe als iemand het moeilijk had met een feature.
 -	We hadden goed gedocumenteerd over de mechanics die waren gemaakt
 -	Pull requests waren goed bekeken en goed bij elkaar gezet naar Develop
 -	Duidelijke regels over lunch tijd
 -	Daily Stand up was goed behandeld
 -	Goed kunnen discussieren. We deden niet kinderachtig over features die wel en niet wouden hebben
+-       Concepten bedenken ging best snel en vloeiend.
+-       Presentaties waren goed ge-optimalizeerd
+-       Plannen voor de volgende sprints gingen goed
+-       Wij werkten met een actieve tempo
 ## Wat kan er beter?:
 -	Er moet een dedicated scrum master zijn die deze taak ook echt doet
 -	Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
