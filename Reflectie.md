@@ -112,7 +112,7 @@ We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich
 
 ### Aan het einde van week een nieuwe build maken
 -  Hoe gaan we dit bereiken:
-Elke week aan het einde van de week gaan we een nieuwe build maken. Dit word geforceed door de scrum master
+Elke week aan het einde van de week gaan we een nieuwe build maken. Maakt niet uit of er bugs of fouten in de build zitten, hij wordt gewoon gemaakt om zodat iedereen het kan testen. Deze build wordt ook door iedereen gespeeld zodat er voor iedereen duidelijk is waar het project staat. Dit word geforceed door de scrum master
 
 ### We gaan de whiteboard gebruiken voor nuttige info en om datums bij tehouden
 -  Hoe gaan we dit bereiken:
