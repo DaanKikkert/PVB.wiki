@@ -108,7 +108,7 @@ Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en
 
 ### Scrum master aan weizen
 -  Hoe gaan we dit bereiken:
-We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich neemt. Hij gaat veel verantwoordelijk hebben. De rest gaat zorgen dat hij nog aan zijn eigen taken kan werken.
+We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich neemt. Hij gaat veel verantwoordelijk hebben. De rest gaat zorgen dat hij nog aan zijn eigen taken kan werken. De scrum master houdt vooral de trello bij om te zien of alles wordt bijgehouden en of de progressie soepel verloopt.
 
 ### Aan het einde van week een nieuwe build maken
 -  Hoe gaan we dit bereiken:
