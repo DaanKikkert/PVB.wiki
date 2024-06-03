@@ -1,4 +1,4 @@
-Reflectie 29-05-2024
+## Reflectie game state 29-05-2024
 
 De current build is op een aantal manieren een stap voor maar ook terug. Er zijn animaties, fake players, emotes/pings en een XP bar bijgekomen. Daarentegen is er in het process van deze dingen in een build toevoegen een aantal dingen gebroken. Dit komt door een fout die is gemaakt in de Github waardoor een groot aantal scripts zijn gerevert naar een oude versie. Deze fout werd te laat ontdekt en hierdoor is er dus veel nog steeds disfunctioneel. 
 
