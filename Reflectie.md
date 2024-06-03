@@ -89,7 +89,7 @@ Probeer om eerder naar school toe te komen, dus neem bijvoorbeeld een eerdere tr
 
 ### Elkaar motiveren  om te werken zodat we kunnen concentratie houden
 -  Hoe gaan we dit bereiken:
-Zolang er maar 1 gene is die kan werken moet hij gaan proberen om de rest van het team aan het werk tezetten. 
+Als de groep opvalt dat iemand niet werkt vanaf een bepaalde tijd wordt dit tijdens de stand-down genoteerd. Dit zal waarschijnlijk leiden tot meer motivatie aangezien er anders een patroon zal verschijnen.
 
 ### Na elke build gaan we 2  user tests houden 1 persoon die de vorige versie heeft gespeeld en 1 nieuwe persoon die het hele spel speelt
 -  Hoe gaan we dit bereiken:
@@ -103,8 +103,6 @@ Byron's laptop is de zwakste en dus gaan we zijn laptop gebruiken om te zien hoe
 ### Geen onnodige vragen meer stellen terwijl ze all ge documenteerd 
 -  Hoe gaan we dit bereiken:
 Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en zo niet dat schrijf je het maar op en stel je het wanneer de vraag kan gesteld worden. Als iets belangrijks niet op de Git Wiki staat, geef het aan. Dan kan het toegevoegd worden.
-
-
 
 ### Scrum master aan weizen
 -  Hoe gaan we dit bereiken:
