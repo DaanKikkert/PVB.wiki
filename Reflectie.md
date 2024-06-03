@@ -66,6 +66,10 @@ We laten Dirk een nieuwe schema volgen waar hij zich zelf moet forceren om aan t
 -  Hoe gaan we dit bereiken:
 Tijdens de daily stand up en iemand zegt dat hij een nieuwe feature gaat aanmaken gaat iemand erbij zitten tijdens het aanmaken van een nieuwe branch.
 
+### Tijdens de daily stand up/down gaan we kijken naar de trello cards en die aanpassen indien nodig en voor het overneem probleem gaan de gene die het wil overnemen en de origine toegewezen persoon een gesprek hebben.
+-  Hoe gaan we dit bereiken:
+Deadlines zetten op de trello cards zodat mails naar je account worden gestuurd en ook de scrum master die hierbij ook oplet.
+
 ### Probeer om altijd op tijd te komen op school, zodat wij dan tenminste goed kunnen beginnen.
 - Hoe gaan we dit bereiken:
 Probeer om eerder naar school toe te komen, dus neem bijvoorbeeld een eerdere trein, of wordt eerder wakker, als je langer wilt slapen, dan zou het beste zijn om dan ook eerder naar bed toe te gaan.
