@@ -87,5 +87,26 @@ Deadlines zetten op de trello cards zodat mails naar je account worden gestuurd 
 - Hoe gaan we dit bereiken:
 Probeer om eerder naar school toe te komen, dus neem bijvoorbeeld een eerdere trein, of wordt eerder wakker, als je langer wilt slapen, dan zou het beste zijn om dan ook eerder naar bed toe te gaan.
 
+### Elkaar motiveren  om te werken zodat we kunnen concentratie houden
+-  Hoe gaan we dit bereiken:
+Zolang er maar 1 gene is die kan werken moet hij gaan proberen om de rest van het team aan het werk tezetten. 
+
+### Na elke build gaan we 2  user tests houden 1 persoon die de vorige versie heeft gespeeld en 1 nieuwe persoon die het hele spel speelt
+-  Hoe gaan we dit bereiken:
+Hier moeten we ons aanhouden na elke build. Probeer 1 persoon die veel tijd heeft de "Vaste klant" te zijn. 
+
+### We moeten de code optimalizeren en verbeteren met gebruik van Unity profiler en ook daar de tijd voor maken
+-  Hoe gaan we dit bereiken:
+Byron's laptop is de zwakste en dus gaan we zijn laptop gebruiken om te zien hoe het spel speelt op lower end laptops. Geen onnodige features schrijven en een direct werken aan wat we willen doen en waar we willen zijn.
+
+
+### Geen onnodige vragen meer stellen terwijl ze all ge documenteerd 
+-  Hoe gaan we dit bereiken:
+Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en zo niet dat schrijf je het maar op en stel je het wanneer de vraag kan gesteld worden.
+
+
+
+
+
 
  
