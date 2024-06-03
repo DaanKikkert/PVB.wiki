@@ -116,7 +116,7 @@ Elke week aan het einde van de week gaan we een nieuwe build maken. Maakt niet u
 
 ### We gaan de whiteboard gebruiken voor nuttige info en om datums bij tehouden
 -  Hoe gaan we dit bereiken:
-We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op be whiteboard.
+We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op be whiteboard. Belangrijke info op het whiteboard moet digitaal genoteerd of gefotografeerd worden voordat het wordt verwijderd. 
 
 # Project reflectie samenvatting op 03/06/2024
 We hebben samen gezeten en goed en lang na gedacht over hoe we samen hebben gewerkt. We hebben veel gesproken en nu dat we terug kijken zouden we veel dingen anders doen maar ook een goed deel dat we goed hebben gedaan. We konden goed zien wat beter kon en we begrijpen elkaar nu beter waarom we met sommige dingen moeite hadden en hoe we het kunnnen verbeteren voor later. 
