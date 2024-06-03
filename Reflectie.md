@@ -49,6 +49,8 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Daily Stand up was goed behandeld
 -	Goed kunnen discussieren. We deden niet kinderachtig over features die wel en niet wouden hebben
 ## Wat kan er beter?:
+-	Er moet een dedicated scrum master zijn die deze taak ook echt doet
+-	Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
 -	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
 -	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
 -	Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
