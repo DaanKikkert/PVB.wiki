@@ -2,6 +2,8 @@ Reflectie 29-05-2024
 
 De current build is op een aantal manieren een stap voor maar ook terug. Er zijn animaties, fake players, emotes/pings en een XP bar bijgekomen. Daarentegen is er in het process van deze dingen in een build toevoegen een aantal dingen gebroken. Dit komt door een fout die is gemaakt in de Github waardoor een groot aantal scripts zijn gerevert naar een oude versie. Deze fout werd te laat ontdekt en hierdoor is er dus veel nog steeds disfunctioneel. 
 
+Omdat veel functies in de game niet werken is de game dus ook niet erg leuk om te spelen. Daarnaast is er weinig gevoel van samenwerking en connectie.
+
 Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die ervan zijn gemaakt:
 
 -	Melee hitboxes colliden niet altijd, zelfs als ze intersecten.
