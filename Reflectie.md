@@ -57,9 +57,14 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Daily stand up moest wel nog meer besproken worden.
 
 ## Hoe gaan we verbeteren?:
+
 ### Voor de daily stand up/downs gaan we laten zien wat we hebben gedaan of nog gaan doen zodat het hele team weet waar we zijn op dit moment.
 -  Hoe gaan we dit bereiken:
 We laten Dirk een nieuwe schema volgen waar hij zich zelf moet forceren om aan te houden natuurlijk de rest van het team gaat hem hierbij helpen als hij het vergeet. 
+
+### Voor een nieuwe git branch aan te maken gaan we eerst een andere persoon vragen voor het maken van een nieuwe branch.
+-  Hoe gaan we dit bereiken:
+Tijdens de daily stand up en iemand zegt dat hij een nieuwe feature gaat aanmaken gaat iemand erbij zitten tijdens het aanmaken van een nieuwe branch.
 
 ### Probeer om altijd op tijd te komen op school, zodat wij dan tenminste goed kunnen beginnen.
 - Hoe gaan we dit bereiken:
