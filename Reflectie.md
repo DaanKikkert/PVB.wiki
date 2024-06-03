@@ -106,6 +106,18 @@ Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en
 
 
 
+### Scrum master aan weizen
+-  Hoe gaan we dit bereiken:
+We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich neemt. Hij gaat veel verantwoordelijk hebben. De rest gaat zorgen dat hij nog aan zijn eigen taken kan werken.
+
+### Aan het einde van week een nieuwe build maken
+-  Hoe gaan we dit bereiken:
+Elke week aan het einde van de week gaan we een nieuwe build maken. Dit word geforceed door de scrum master
+
+### We gaan de whiteboard gebruiken voor nuttige info en om datums bij tehouden
+-  Hoe gaan we dit bereiken:
+We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op be whiteboard.
+
 
 
 
