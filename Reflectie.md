@@ -102,7 +102,7 @@ Byron's laptop is de zwakste en dus gaan we zijn laptop gebruiken om te zien hoe
 
 ### Geen onnodige vragen meer stellen terwijl ze all ge documenteerd 
 -  Hoe gaan we dit bereiken:
-Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en zo niet dat schrijf je het maar op en stel je het wanneer de vraag kan gesteld worden.
+Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en zo niet dat schrijf je het maar op en stel je het wanneer de vraag kan gesteld worden. Als iets belangrijks niet op de Git Wiki staat, geef het aan. Dan kan het toegevoegd worden.
 
 
 
