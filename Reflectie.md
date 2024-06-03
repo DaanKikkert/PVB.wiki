@@ -22,6 +22,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-35: As the player, I don't want to  fall off the map, which also includes the enemies falling off, or fake players falling off so it won't softlock the game**
 -	Het is niet duidelijk wanneer de speler, base of enemies damage krijgen
 -	Er is een rogue enemy in de scene actief voordat de speler spawnt, deze begint dus gelijk de base aan te vallen
+      - **This enemy has been eradicated**
 -	Er is momenteel geen manier om tijdens runtime van class te veranderen.
       - **US-33: As the player, I want be able to change the player's class within the game, So I don't have to restart the game entirely**
 -	Enemies duwen de speler weg, terwijl dit niet persé de bedoeling was
