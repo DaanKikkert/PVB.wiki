@@ -73,6 +73,7 @@ Age: 20
 
 [![User Test 4: Daniel Nijkamp](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
+**Hier zijn alle belangrijke dingen die de tester benoemt/opmerkt tijdens het spelen:**
 - 0:20 De speler leest bij het opstarten van de game de controlls, hierbij miste wel uitleg over het openen van de class swap menu
 
 - 0:27: De speler kiest eerst voor de knight
