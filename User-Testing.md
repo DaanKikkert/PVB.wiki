@@ -73,6 +73,13 @@ Age: 20
 
 [![User Test 4: Daniel Nijkamp](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
+- Vind emotes leuk
+- Map zeer groot waardoor enemies moeilijk tevinden zijn
+- Op eerste blik denkt hij dat de fake players de enemies zijn.
+- Zou het fijn zijn als hij met de camera kan spelen specifiek een zoom in/out feature
+- Vind de visueels simpel en goed
+### Samenvatting
+We zagen plezier hebben tijdens het spelen ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen
 
 ## User test 5
 
@@ -81,3 +88,4 @@ Tester: João Jubitana
 Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
+
