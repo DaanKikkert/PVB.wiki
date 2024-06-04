@@ -137,18 +137,37 @@ Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
 
--    Wist niet meteen wie de vijanden en de fake spelers waren.
--    De camera clipt door het main gebouw in, wat zeer vervelend is
--    Speler weet niet wat ze moeten doen, misschien is het handiger om een tutorial erbij te zetten.
--    Het zou leuk zijn om de player de camera uit te laten zoomen of in te laten zoomen.
--    Archer is veel leuker om te spelen dan Knight, omdat de knight geen damage afgeeft aan de vijand.
--    Het voelt wel coöperatief, maar het voelt niet alsof je gecoördineerd is.
--    Misschien is het ook wel leuk om een boss fight er in toe te voegen
--    De game voelt een tonig omdat dezelfde enemies in spawnen, het zou misschien nog wat meer variaties er in moeten doen om het beter te maken.
-- Enemy vocht niet echt terug
-- Knight doet weinig tot geen damage.
-- Enemies zijn moeilijk te vinden
-- Emotes zijn leuk
+- 1:29: De tester gebruikt een emote en moet gelijk lachen.
+
+- 1:45: We vertellen de tester dat de mockup players geen enemies zijn. Omdat ze geen model hebben is dit dus verwarrend. De tester heeft op dit punt nog geen enkele enemy gezien
+
+- 2:39: Na lange tijd zoeken vind de speler de enemies, ze zaten vast onder het kasteel maar deden er geen damage op. De mockup players zijn nergens te vinden
+
+- 3:05: We vragen de speler wat hij vind van de camera. De speler zegt: "De camera voelt eigenlijk wel goed, ik zie vrijwel alles"
+
+- 3:10: De speler merkt dat hij niet richt naar de muis omdat de aiming het kasteel als object detecteerd.
+
+- 3:50: De tester vraagt of er een win condition is. We informeren hem dat de game oneindig door zou moeten gaan tot de basis wordt vernietigd.
+
+- 4:00: De speler vraagt of hij van class kan wisselen, we informeren hem dat het kan en hoe het moet.
+
+- 4:20: De speler weet niet zeker of de knight ook moet richten. We informeren hem dat dat wel moet.
+
+- 4:39: De speler probeert enemies aan te vallen als de knight, dit heeft weer geen effect. De speler denkt dat de knight gewoon erg weinig damage doet.
+
+- 5:00: De speler wisseld naar archer en zegt: "Ik vind archer toch iets leuker. archer doet iets meer damage"
+
+- 5:30: De base krijgt voor het eerst damage, ondanks het feit dat de enemies al lang proberen het aan te vallen.
+
+- 5:55: Een fake player schiet zeer snel door de map, dit is geen intended behaviour.
+
+- 6:15: Er is een fake player in de basis die voor geen duidelijke reden blijft respawnen.
+
+- 6:30: We vragen de tester of de game cooperatief voelt. De tester zegt: "Ik doe meer mijn eigen ding. Het voelt wel een beetje cooperatief omdat we samen één base defenden maar het voelt niet alsof we gecooördineerd moeten zijn. Het voelt alsof we zelf alles killen en kijken hoe ver we komen."
+De tester suggereerd dat een Bossfight misschien een goede manier zou zijn om players samen te brengen
+
+- 7:25: De speler noemt de game eentonig door een gebrek aan variatie in de enemies.
+
 
 ### Samenvatting
 Tijdens het spelen zagen we João lachen wat een goed teken was en ons blij maakt aangezien de speler plezier moet hebben tijdens het spelen. Dat gezegt   hij zag wel veel problemen zoals dat het niet duidelijk is dat de fake spelers bij jouw horen en dat de camera door objecten kan clippen. Hij wist ook niet het doel van het spel pas na het uitleggen en het rond kijken begreep hij dat hij de base moet verdedigen van vijanden. Hij vond de archer veel leuker dan de knight aangezien de archer wel schaden kon verrichten naar de enemies. Hij zag wel dat het spel coöperatief is maar niet gecoördineerd  is en wat wel een beetje naar is. Hij gelooft dat er ook geen nut is om samen tewerken om dat tegen te werken zei hij dat misschien een boss fight zou helpen. Ook hij zou graag andere enemies zien aangezien de slimes altijd hetzelfde zijn.
