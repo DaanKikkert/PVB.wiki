@@ -59,10 +59,20 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 - Presentaties waren goed ge-optimalizeerd
 - Plannen voor de volgende sprints gingen goed
 - Wij werkten met een actieve tempo
+
 ## Wat kan er beter?:
+- We moeten proberen om de concentratie te houden
 - Er moet een dedicated scrum master zijn die deze taak ook echt doet
+- Tijd proberen te maken om de code te optimalizeren
+- Minder onnodige vragen stellen (Frikandel Vragen)
+- We hadden onze features vaker moeten testen.
 - Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
-- Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
+- Daily Stand up/Stand downs had meer breder moeten zijn en in stand downs hadden we moeten laten zien wat wij hadden gedaan.
+- In overleg met de artists gaan zodat we weten hoe hun visueels wilden hebben.
+- Alloewel ging goed met het volgen van conventies, het kon beter.
+- Discord Schoon houden
+- Wij hadden meer de whiteboard moeten gebruiken en meer overzichtelijker moeten maken
+- Wij hadden moeten bijhouden aan datums
 - Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
 - Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
 - Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
