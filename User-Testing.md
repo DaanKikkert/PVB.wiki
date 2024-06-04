@@ -71,7 +71,13 @@ Tester: Daniel Nijkamp
 
 Age: 20
 
-[![User Test 3: Damon Jellema](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
+[![User Test 4: Daniel Nijkamp](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
 
 ## User test 5
+
+Tester: João Jubitana
+
+Age: 21
+
+[![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
