@@ -136,6 +136,13 @@ Tester: João Jubitana
 Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
+- 0:30 De tester kiest als eerste de archer
+
+- 0:35: De tester is verward over het ping menu. Ook blijkt het ping menu niet te werken voor de archer.
+
+- 0:43: De tester werward voor een lange tijd een mockup player voor een enemy, en is verward waarom hij ze niet kan neerhalen.
+
+- 0:50: De tester probeert een mockup player te killen die in een hoekje vastzit.
 
 - 1:29: De tester gebruikt een emote en moet gelijk lachen.
 
