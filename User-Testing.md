@@ -127,7 +127,7 @@ Date: 03-06-2024
 - 5:07: De tester opent het class selection UI en zegt dat hij de animaties vet vind.
 
 ### Samenvatting
-Voor dat het spel begon mist info dat de speler classes kawn swappen. Tijdens het speelen zagen we Daniel plezier hebben ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen.
+Voor dat het spel begon mist info dat de speler classes kawn swappen. Tijdens het spelen zagen we Daniel plezier hebben ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen.
 
 ## User test 5
 
@@ -137,3 +137,18 @@ Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
 
+-    Wist niet meteen wie de vijanden en de fake spelers waren.
+-    De camera clipt door het main gebouw in, wat zeer vervelend is
+-    Speler weet niet wat ze moeten doen, misschien is het handiger om een tutorial erbij te zetten.
+-    Het zou leuk zijn om de player de camera uit te laten zoomen of in te laten zoomen.
+-    Archer is veel leuker om te spelen dan Knight, omdat de knight geen damage afgeeft aan de vijand.
+-    Het voelt wel coöperatief, maar het voelt niet alsof je gecoördineerd is.
+-    Misschien is het ook wel leuk om een boss fight er in toe te voegen
+-    De game voelt een tonig omdat dezelfde enemies in spawnen, het zou misschien nog wat meer variaties er in moeten doen om het beter te maken.
+- Enemy vocht niet echt terug
+- Knight doet weinig tot geen damage.
+- Enemies zijn moeilijk te vinden
+- Emotes zijn leuk
+
+### Samenvatting
+Tijdens het spelen zagen we João lachen wat een goed teken was en ons blij maakt aangezien de speler plezier moet hebben tijdens het spelen. Dat gezegt   hij zag wel veel problemen zoals dat het niet duidelijk is dat de fake spelers bij jouw horen en dat de camera door objecten kan clippen. Hij wist ook niet het doel van het spel pas na het uitleggen en het rond kijken begreep hij dat hij de base moet verdedigen van vijanden. Hij vond de archer veel leuker dan de knight aangezien de archer wel schaden kon verrichten naar de enemies. Hij zag wel dat het spel coöperatief is maar niet gecoördineerd  is en wat wel een beetje naar is. Hij gelooft dat er ook geen nut is om samen tewerken om dat tegen te werken zei hij dat misschien een boss fight zou helpen. Ook hij zou graag andere enemies zien aangezien de slimes altijd hetzelfde zijn.
