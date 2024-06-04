@@ -42,32 +42,32 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 ## Reflectie  door team uit Sprints 1-3:
 
 ### Wat ging er goed?:
--       Git ging goet tot laatste week vanwege het niet pull development.
--	We gaven goed kritiek op elkaars werk.
--	Wij konden goed met elkaar overweg
--       Wij wisten wat wij eruit konden houden en wat niet.
--	Trello board was goed onderhouden
--       Code conventies waren redelijk goed aangehouden.
--       Folder structuur werd aan gedacht
--	Wij gingen naar elkaar toe als iemand het moeilijk had met een feature.
--	We hadden goed gedocumenteerd over de mechanics die waren gemaakt
--	Pull requests waren goed bekeken en goed bij elkaar gezet naar Develop
--	Duidelijke regels over lunch tijd
--	Daily Stand up was goed behandeld
--	Goed kunnen discussieren. We deden niet kinderachtig over features die wel en niet wouden hebben
--       Concepten bedenken ging best snel en vloeiend.
--       Presentaties waren goed ge-optimalizeerd
--       Plannen voor de volgende sprints gingen goed
--       Wij werkten met een actieve tempo
+- Git ging goed tot laatste week vanwege het niet pull development.
+- We gaven goed kritiek op elkaars werk.
+- Wij konden goed met elkaar overweg
+- Wij wisten wat wij eruit konden houden en wat niet.
+- Trello board was goed onderhouden
+- Code conventies waren redelijk goed aangehouden.
+- Folder structuur werd aan gedacht
+- Wij gingen naar elkaar toe als iemand het moeilijk had met een feature.
+- We hadden goed gedocumenteerd over de mechanics die waren gemaakt
+- Pull requests waren goed bekeken en goed bij elkaar gezet naar Develop
+- Duidelijke regels over lunch tijd
+- Daily Stand up was goed behandeld
+- Goed kunnen discussieren. We deden niet kinderachtig over features die wel en niet wouden hebben
+- Concepten bedenken ging best snel en vloeiend.
+- Presentaties waren goed ge-optimalizeerd
+- Plannen voor de volgende sprints gingen goed
+- Wij werkten met een actieve tempo
 ## Wat kan er beter?:
--	Er moet een dedicated scrum master zijn die deze taak ook echt doet
--	Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
--	Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
--	Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
--	Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
--	Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
--	We hadden eerder user tests moeten doen.
--	Daily stand up moest wel nog meer besproken worden.
+- Er moet een dedicated scrum master zijn die deze taak ook echt doet
+- Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
+- Daily Stand up/Stand downs moet meer bespreken voor wat je gaat doen voor de dag.
+- Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
+- Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
+- Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
+- We hadden eerder user tests moeten doen.
+- Daily stand up moest wel nog meer besproken worden.
 
 ## Hoe gaan we verbeteren?:
 
