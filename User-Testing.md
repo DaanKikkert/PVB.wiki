@@ -71,6 +71,8 @@ Tester: Daniel Nijkamp
 
 Age: 20
 
+Date: 03-06-2024
+
 [![User Test 4: Daniel Nijkamp](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
 **Hier zijn alle belangrijke dingen die de tester benoemt/opmerkt tijdens het spelen:**
