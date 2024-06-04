@@ -121,7 +121,7 @@ Date: 03-06-2024
 - 5:07: De tester opent het class selection UI en zegt dat hij de animaties vet vind.
 
 ### Samenvatting
-We zagen plezier hebben tijdens het spelen ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen
+Voor dat het spel begon mist info dat de speler classes kawn swappen. Tijdens het speelen zagen we Daniel plezier hebben ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen.
 
 ## User test 5
 
