@@ -3,6 +3,12 @@
 Tester: Menno Weerman
 
 [![User Test 1: Menno Weerman](https://img.youtube.com/vi/AWHRdwzerF8/0.jpg)](https://www.youtube.com/watch?v=AWHRdwzerF8)
+- Wist niet gelijk welke classe welke was 
+- Enemy skeleton kan door muren heen schieten
+- Art dat klaar is ziet er goed uit. Zou het fijn vinden als de art die niet klaar is eruit wordt gehaald
+- Weet niet welke health wiens is.
+- Zou graag een tutorial willen zien
+- Vond het wel leuk ondanks er nog veel dingen in development zitten
 
 ## User Test 2:
 
