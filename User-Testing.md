@@ -73,11 +73,50 @@ Age: 20
 
 [![User Test 4: Daniel Nijkamp](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
-- Vind emotes leuk
-- Map zeer groot waardoor enemies moeilijk tevinden zijn
-- Op eerste blik denkt hij dat de fake players de enemies zijn.
-- Zou het fijn zijn als hij met de camera kan spelen specifiek een zoom in/out feature
-- Vind de visueels simpel en goed
+0:20 De speler leest bij het opstarten van de game de controlls, hierbij miste wel uitleg over het openen van de class swap menu
+
+0:27: De speler kiest eerst voor de knight
+
+0:32: De speler gebruikt een emote en moet gelijk lachen
+
+0:38: De tester zegt "Het is een grote area, ik zie alleen geen enemies. Ik weet niet of ik ze heb gemist."
+
+0:48: De tester probeert een mockup player aan te vallen, denkend dat het een enemy is.
+
+0:50: De tester zegt "Ik denk dat dit de enemy is" Terwijl de tester een enemy aanvalt.
+
+0:56: De tester gebruikt een ping en zegt "Ooh dat is vet, ik kan pingen waar de enemies zijn"
+
+1:00: De tester probeert om een enemy aan te vallen als de Melee class maar zijn aanvallen doen geen damage
+
+1:02: De mockup players helpen niet om de enemy te verslaan, en dit valt de tester op.
+
+1:20: De gebruikt weer een emote en zegt "Ik vind die emotes echt grappig"
+
+1:25: We vertellen de tester dat hij van class kan veranderen. De tester vindt dit "vet"
+
+1:32: De tester selecteerd nu de archer class. Het valt hem ook meteen op dat de mockup players allemaal archers zijn.
+
+1:47: De tester valt het op dat er een EXP bar is. Wij informeren hem dat het momenteel nog geen functie heeft. De speler zegt dat het vet zou zijn als er een daadwerkelijke reden voor was.
+
+1:54: We vragen de tester wat hij vind van de camera angle. De tester zegt: "Ik vind het wel overzichtelijk ja. Je hoeft niet echt iets te veranderen denk ik. Misschien zou je kunnen toevoegen dat je kan inzoomen en uitzoomen voor als je een hele grote area hebt."
+
+2:18: De tester zegt weer dat er weinig enemies spawnen. Wel vind de tester het ook wel interessant om de area te moeten exploren
+
+2:30: We vragen de tester hoe hij de game visueel vind. De tester zegt: "Ik vind de art wel nice, wel soms buggy maar wel vet. Mooi low poly. Animaties van de spelers en enemies zijn ook vet. Ik zie wel dat de andere spelers geen models hebben.
+
+2:56: We vragen de tester of er een gevoel is van co-op. De tester zegt: "Wel een beetje, maar ze zitten ook net als mij te exploren. Ik help ze ook niet nu. Ik zit meer enemies te zoeken. Ik vind de emotes wel heel grappig."
+
+3:25: De tester vraagt of hij ook kan winnen. We leggen uit dat de game doelgericht geen win conditie heeft.
+
+4:20: Het valt de tester op dat de enemies geen damage doen. De tester zegt "De enemies die doen het volgens mij niet helemaal goed"
+
+4:30: Ook valt het de tester op dat de mockup players ergens vast zitten. De tester vind dit jammer.
+
+4:50: De tester benoemt dat hij het leuk zou vinden als de UI ook wat art zou hebben.
+
+5:07: De tester opent het class selection UI en zegt dat hij de animaties vet vind.
+
 ### Samenvatting
 We zagen plezier hebben tijdens het spelen ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen
 
