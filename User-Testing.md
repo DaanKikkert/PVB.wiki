@@ -67,6 +67,11 @@ Tester: Damon Jellema
 
 ## User test 4
 
+Tester: Daniel Nijkamp
+
+Age: 20
+
+[![User Test 3: Damon Jellema](https://img.youtube.com/vi/9WD-5gZIDVI/0.jpg)](https://www.youtube.com/watch?v=9WD-5gZIDVI)
 
 
 ## User test 5
