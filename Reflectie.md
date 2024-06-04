@@ -23,7 +23,8 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-34: As the player, I want the scene to be reset after the main base HP has been lowered to 0 HP, so the player can continue playing**
 -	Enemies, players en fake players kunnen uit de map vallen.
       - **US-35: As the player, I don't want to  fall off the map, which also includes the enemies falling off, or fake players falling off so it won't softlock the game**
--	Het is niet duidelijk wanneer de speler, base of enemies damage krijgen.
+-	Het is niet duidelijk wanneer de speler of de base damage krijgen.
+      - **US-37: As the player I want to know when I or the base takes damage via flashes or any other indicator so I wont die or lose without knowing**
 -	Er is een rogue enemy in de scene actief voordat de speler spawnt, deze begint dus gelijk de base aan te vallen
       - **This enemy has been eradicated**
 -	Er is momenteel geen manier om tijdens runtime van class te veranderen.
