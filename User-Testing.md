@@ -159,44 +159,72 @@ Tester: João Jubitana
 Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
-- 0:30 De tester kiest als eerste de archer
+0:30 De tester kiest als eerste de archer
+ - Observatie
 
-- 0:35: De tester is verward over het ping menu. Ook blijkt het ping menu niet te werken voor de archer.
+0:35: De tester is verward over het ping menu. Ook blijkt het ping menu niet te werken voor de archer.
+ - Hotfix nodig: Archer ping menu moet iets doen als de er een ping word gekozen
 
-- 0:43: De tester werward voor een lange tijd een mockup player voor een enemy, en is verward waarom hij ze niet kan neerhalen.
+0:43: De tester werward voor een lange tijd een mockup player voor een enemy, en is verward waarom hij ze niet kan neerhalen.
+ - Omdat de mockup players geen model hebben is het niet direct duidelijk wat het moet voorstellen. Een player model op de mockup players is nodig voor duidelijkheid.
+   - Wordt opgelost in: US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which. 
 
-- 0:50: De tester probeert een mockup player te killen die in een hoekje vastzit.
+0:50: De tester probeert een mockup player te killen die in een hoekje vastzit.
+ - Hotfix nodig: fake player pathfinding moet verbeterd.
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better targeting and pathfinding to make them feel more like actual players
 
-- 1:29: De tester gebruikt een emote en moet gelijk lachen.
+1:29: De tester gebruikt een emote en moet gelijk lachen.
+ - Positieve feedback, emote blijkt leuk te zijn.
 
-- 1:45: We vertellen de tester dat de mockup players geen enemies zijn. Omdat ze geen model hebben is dit dus verwarrend. De tester heeft op dit punt nog geen enkele enemy gezien
+1:45: We vertellen de tester dat de mockup players geen enemies zijn. Omdat ze geen model hebben is dit dus verwarrend. De tester heeft op dit punt nog geen enkele enemy gezien.
+ - We zullen moeten spelen met de grootte van de map en het aantal enemies zodat er minder onnodige lege ruimte op de map lijkt te zijn.
+   - Word opgelost in: US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them.
 
-- 2:39: Na lange tijd zoeken vind de speler de enemies, ze zaten vast onder het kasteel maar deden er geen damage op. De mockup players zijn nergens te vinden
+2:01: De camera clipt in de toren van het casteel, waardoor de speler niets ziet.
+ - Er moet een systeem komen die objecten die de speler verbergen wegvaagt
 
-- 3:05: We vragen de speler wat hij vind van de camera. De speler zegt: "De camera voelt eigenlijk wel goed, ik zie vrijwel alles"
+2:39: Na lange tijd zoeken vind de speler de enemies, ze zaten vast onder het kasteel maar deden er geen damage op. De mockup players zijn nergens te vinden
+ - Hotfix nodig: melee hitboxes werken sinds de vorige sprint niet meer.
+   - Wordt opgelost in: US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
+ - Hotfix nodig: fake player targeting moet verbeterd.
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better targeting and pathfinding to make them feel more like actual players
 
-- 3:10: De speler merkt dat hij niet richt naar de muis omdat de aiming het kasteel als object detecteerd.
+3:05: We vragen de speler wat hij vind van de camera. De speler zegt: "De camera voelt eigenlijk wel goed, ik zie vrijwel alles"
 
-- 3:50: De tester vraagt of er een win condition is. We informeren hem dat de game oneindig door zou moeten gaan tot de basis wordt vernietigd.
+3:10: De speler merkt dat hij niet richt naar de muis omdat de aiming het kasteel als object detecteerd.
+ - Hotfix nodig: de player aiming moet alleen de grond detecteren
+   - Wordt opgelost in: US-31: As a player I want to always face my mouse cursor so that I can aim properly.
 
-- 4:00: De speler vraagt of hij van class kan wisselen, we informeren hem dat het kan en hoe het moet.
+3:50: De tester vraagt of er een win condition is. We informeren hem dat de game oneindig door zou moeten gaan tot de basis wordt vernietigd.
 
-- 4:20: De speler weet niet zeker of de knight ook moet richten. We informeren hem dat dat wel moet.
+4:00: De speler vraagt of hij van class kan wisselen, we informeren hem dat het kan en hoe het moet.
 
-- 4:39: De speler probeert enemies aan te vallen als de knight, dit heeft weer geen effect. De speler denkt dat de knight gewoon erg weinig damage doet.
+4:20: De speler weet niet zeker of de knight ook moet richten. We informeren hem dat dat wel moet.
+ - Duidelijke effects als de melee characters attacken over waar hun attack schade doet
 
-- 5:00: De speler wisseld naar archer en zegt: "Ik vind archer toch iets leuker. archer doet iets meer damage"
+4:39: De speler probeert enemies aan te vallen als de knight, dit heeft weer geen effect. De speler denkt dat de knight gewoon erg weinig damage doet.
 
-- 5:30: De base krijgt voor het eerst damage, ondanks het feit dat de enemies al lang proberen het aan te vallen.
 
-- 5:55: Een fake player schiet zeer snel door de map, dit is geen intended behaviour.
+5:00: De speler wisseld naar archer en zegt: "Ik vind archer toch iets leuker. archer doet iets meer damage"
 
-- 6:15: Er is een fake player in de basis die voor geen duidelijke reden blijft respawnen.
+5:30: De base krijgt voor het eerst damage, ondanks het feit dat de enemies al lang proberen het aan te vallen.
 
-- 6:30: We vragen de tester of de game cooperatief voelt. De tester zegt: "Ik doe meer mijn eigen ding. Het voelt wel een beetje cooperatief omdat we samen één base defenden maar het voelt niet alsof we gecooördineerd moeten zijn. Het voelt alsof we zelf alles killen en kijken hoe ver we komen."
+5:55: Een fake player schiet zeer snel door de map, dit is geen intended behaviour.
+ - Hotfix nodig: Fix de fake players die met hoge snelheid door de map bewegen.
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
+
+6:15: Er is een fake player in de basis die voor geen duidelijke reden blijft respawnen.
+ - Hotfix nodig: Fix the respawn system on the fake players
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
+
+6:30: We vragen de tester of de game cooperatief voelt. De tester zegt: "Ik doe meer mijn eigen ding. Het voelt wel een beetje cooperatief omdat we samen één base defenden maar het voelt niet alsof we gecooördineerd moeten zijn. Het voelt alsof we zelf alles killen en kijken hoe ver we komen."
 De tester suggereerd dat een Bossfight misschien een goede manier zou zijn om players samen te brengen
 
-- 7:25: De speler noemt de game eentonig door een gebrek aan variatie in de enemies.
+7:25: De speler noemt de game eentonig door een gebrek aan variatie in de enemies.
+ - We zullen meer enemy variate toevoegen. We willen ranged enemies en wat sterkere melee enemies hebben.
+   - Wordt opgelost in: US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive.
+
+
 
 
 ### Samenvatting
