@@ -65,7 +65,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 - We moeten proberen om de concentratie te houden
 - Er moet een dedicated scrum master zijn die deze taak ook echt doet
 - Tijd proberen te maken om de code te optimalizeren
-- Minder onnodige vragen stellen (Frikandel Vragen)
+- Minder onnodige vragen stellen.
 - We hadden onze features vaker moeten testen.
 - Iedereen moet zelf meer bijhouden wat er nog gedaan kan worden en deze dingen ook zelf oppakken
 - Daily Stand up/Stand downs had meer breder moeten zijn en in stand downs hadden we moeten laten zien wat wij hadden gedaan.
