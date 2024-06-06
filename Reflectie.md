@@ -73,7 +73,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 - Alloewel ging goed met het volgen van conventies, het kon beter.
 - Discord Schoon houden
 - Wij hadden meer de whiteboard moeten gebruiken en meer overzichtelijker moeten maken
-- Wij hadden moeten bijhouden aan datums
+- We hadden duidelijkere deadlines moeten opzetten voor niet alleen todo's en userstories maar ook het project in general.
 - Git altijd laten pullen via Develop Branch als je een nieuwe branch gaat maken
 - Zelf op letten op kaarten via Trello, ga niet meteen proberen om iemands trello kaarten over te nemen waar iemand bezig op is.
 - Kom vaker op tijd, meeste mensen komen niet op tijd opdagen, waardoor het best vervelend is voor andere teamleden.
@@ -106,11 +106,11 @@ Als de groep opvalt dat iemand niet werkt vanaf een bepaalde tijd wordt dit tijd
 -  Hoe gaan we dit bereiken:
 Byron's laptop is de zwakste en dus gaan we zijn laptop gebruiken om te zien hoe het spel speelt op lower end laptops. Geen onnodige features schrijven en een direct werken aan wat we willen doen en waar we willen zijn.
 
-### Geen onnodige vragen meer stellen terwijl ze all ge documenteerd 
+### Geen onnodige vragen meer stellen terwijl ze all gedocumenteerd zijn
 -  Hoe gaan we dit bereiken:
 Lees de git wiki of de discord daar gaat waarschijnlijk alle antwoorden staan en zo niet dat schrijf je het maar op en stel je het wanneer de vraag kan gesteld worden. Als iets belangrijks niet op de Git Wiki staat, geef het pas aan. Dan kan het toegevoegd worden.
 
-### Scrum master aan weizen
+### Scrum master aan wijzen
 -  Hoe gaan we dit bereiken:
 We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich neemt. Hij gaat veel verantwoordelijk hebben. De rest gaat zorgen dat hij nog aan zijn eigen taken kan werken. De scrum master houdt vooral de trello bij om te zien of alles wordt bijgehouden en of de progressie soepel verloopt.
 
@@ -124,7 +124,10 @@ Omdat we elke week een build gaan maken zal er altijd een redelijk up-to-date bu
 
 ### We gaan de whiteboard gebruiken voor nuttige info en om datums bij tehouden
 -  Hoe gaan we dit bereiken:
-We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op het whiteboard. Belangrijke info op het whiteboard moet digitaal genoteerd of gefotografeerd worden voordat het wordt verwijderd. Als er een foto wordt gemaakt moet dis alsnog digitaal genoteerd worden
+We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op het whiteboard. Belangrijke info op het whiteboard moet digitaal genoteerd of gefotografeerd worden voordat het wordt verwijderd. Als er een foto wordt gemaakt moet dis alsnog digitaal genoteerd worden.
+
+### We gaan naast Trello ook een planning bijhouden voor grote deadlines en afspraken voor het gehele project
+-  We zullen in een extern programma een calender planning bijhouden waar alle belangrijke datums in staan, dit zijn dingen zoals de dagen die we inplannen voor usertests
 
 # Project reflectie samenvatting op 03/06/2024
 We hebben samen gezeten en goed en lang nagedacht over hoe we samen hebben gewerkt. We hebben veel gesproken en nu dat we terug kijken zouden we veel dingen anders doen maar ook een goed deel dat we goed hebben gedaan. We konden goed zien wat beter kon en we begrijpen elkaar nu beter waarom we met sommige dingen moeite hadden en hoe we het kunnnen verbeteren voor later.
