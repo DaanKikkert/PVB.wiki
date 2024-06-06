@@ -202,18 +202,26 @@ Age: 21
    - Wordt opgelost in: US-31: As a player I want to always face my mouse cursor so that I can aim properly.
 
 3:50: De tester vraagt of er een win condition is. We informeren hem dat de game oneindig door zou moeten gaan tot de basis wordt vernietigd.
+ - Er moet een manier komen om de speler uit te leggen dat de game geen win condition heeft, maar dat de game doorgaat tot de base is vernietigd. Het doel van het spel is momenteel niet duidelijk.
+   - Wordt opgelost in: US-47: As a player I want clarity about the goal of the game so that I immidiately know what to do.
 
 4:00: De speler vraagt of hij van class kan wisselen, we informeren hem dat het kan en hoe het moet.
+ - Het is niet direct duidelijk dat de player van class kan veranderen. Het is wel een positieve reactie op de feature.
+   - Wordt opgelost in: US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
 
 4:20: De speler weet niet zeker of de knight ook moet richten. We informeren hem dat dat wel moet.
  - Duidelijke effects als de melee characters attacken over waar hun attack schade doet
 
 4:39: De speler probeert enemies aan te vallen als de knight, dit heeft weer geen effect. De speler denkt dat de knight gewoon erg weinig damage doet.
-
+ - Hotfix nodig: melee hitboxes werken sinds de vorige sprint niet meer.
+    - Wordt opgelost in: US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
 
 5:00: De speler wisseld naar archer en zegt: "Ik vind archer toch iets leuker. archer doet iets meer damage"
+ - Het feit dat de knight geen damage doet zorgt er onverassend voor dat het niet heel leuk is.
 
 5:30: De base krijgt voor het eerst damage, ondanks het feit dat de enemies al lang proberen het aan te vallen.
+ - Hotfix nodig: Dit komt door dezelfde issue als de melee player. Het melee systeem werkt momenteel niet goed, en doet geen damage.
+   - Wordt opgelost in: US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
 
 5:55: Een fake player schiet zeer snel door de map, dit is geen intended behaviour.
  - Hotfix nodig: Fix de fake players die met hoge snelheid door de map bewegen.
@@ -224,13 +232,14 @@ Age: 21
    - Wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
 
 6:30: We vragen de tester of de game cooperatief voelt. De tester zegt: "Ik doe meer mijn eigen ding. Het voelt wel een beetje cooperatief omdat we samen één base defenden maar het voelt niet alsof we gecooördineerd moeten zijn. Het voelt alsof we zelf alles killen en kijken hoe ver we komen."
-De tester suggereerd dat een Bossfight misschien een goede manier zou zijn om players samen te brengen
+De tester suggereerd dat een Bossfight misschien een goede manier zou zijn om players samen te brengen.
+- De fake players en overall gameplay zorgen momenteel niet voor een gevoel van coop. Elke speler is in zn eigen hoek van de map iets aan het doen. De emotes worden wel goed ontvangen dus dat is positief.
+   - Mockup player behaviour wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative.
+   - The lack of coop will also in part be fixed in: US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive. we will make enemies that take a lot more hits to take down, encourage player to work together to take them down.
 
 7:25: De speler noemt de game eentonig door een gebrek aan variatie in de enemies.
  - We zullen meer enemy variate toevoegen. We willen ranged enemies en wat sterkere melee enemies hebben.
    - Wordt opgelost in: US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive.
-
-
 
 
 ### Samenvatting
