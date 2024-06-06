@@ -114,6 +114,7 @@ Date: 03-06-2024
 
 1:02: De mockup players helpen soms niet om de enemy te verslaan, en dit valt de tester op.
  - Hotfix nodig: fake player targeting moet verbeterd.
+ - Wordt gefixed in US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
 
 1:20: De gebruikt weer een emote en zegt "Ik vind die emotes echt grappig"
  - Positieve feedback, hoeft niets mee gedaan te worden
