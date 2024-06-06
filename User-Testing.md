@@ -166,6 +166,9 @@ Tester: João Jubitana
 Age: 21
 
 [![User Test 5: ](https://img.youtube.com/vi/OaDV-tNk0Xg/0.jpg)](https://www.youtube.com/watch?v=OaDV-tNk0Xg)
+
+**Hier zijn alle belangrijke dingen die de tester benoemt/opmerkt tijdens het spelen:**
+
 0:30 De tester kiest als eerste de archer
  - Observatie
 
