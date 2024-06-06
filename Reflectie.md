@@ -92,24 +92,19 @@ Tijdens de daily stand up en iemand zegt dat hij een nieuwe feature gaat aanmake
 
 ### Tijdens de daily stand up/down gaan we kijken naar de trello cards en die aanpassen indien nodig en voor het overneem probleem gaan de gene die het wil overnemen en de origine toegewezen persoon een gesprek hebben.
 -  Hoe gaan we dit bereiken:
-Deadlines zetten op de trello cards zodat mails naar je account worden gestuurd en ook de scrum master die hierbij ook oplet.
+Deadlines zetten op de trello cards zodat mails naar je account worden gestuurd en ook de scrum master die hierbij ook oplet. We zullen tijdens de daily standup de trello openhouden en opnoemen aan welke to-dos wij gaan werken, in plaats van alleen de feature opnoemen.
 
 ### Probeer om altijd op tijd te komen op school, zodat wij dan tenminste goed kunnen beginnen.
 - Hoe gaan we dit bereiken:
-Probeer om eerder naar school toe te komen, dus neem bijvoorbeeld een eerdere trein, of wordt eerder wakker, als je langer wilt slapen, dan zou het beste zijn om dan ook eerder naar bed toe te gaan.
+Probeer om eerder naar school toe te komen, dus neem bijvoorbeeld een eerdere trein, of wordt eerder wakker, als je langer wilt slapen, dan zou het beste zijn om dan ook eerder naar bed toe te gaan. Als er iemand niet op tijd is zal diegene bij de stand-up als afwezig worden genoteerd.
 
 ### Elkaar motiveren  om te werken zodat we kunnen concentratie houden
 -  Hoe gaan we dit bereiken:
 Als de groep opvalt dat iemand niet werkt vanaf een bepaalde tijd wordt dit tijdens de stand-down genoteerd. Dit zal waarschijnlijk leiden tot meer motivatie aangezien er anders een patroon zal verschijnen.
 
-### Na elke build gaan we 2  user tests houden 1 persoon die de vorige versie heeft gespeeld en 1 nieuwe persoon die het hele spel speelt
--  Hoe gaan we dit bereiken:
-Hier moeten we ons aanhouden na elke build. Probeer 1 persoon die veel tijd heeft de "Vaste klant" te zijn. 
-
 ### We moeten de code optimalizeren en verbeteren met gebruik van Unity profiler en ook daar de tijd voor maken
 -  Hoe gaan we dit bereiken:
 Byron's laptop is de zwakste en dus gaan we zijn laptop gebruiken om te zien hoe het spel speelt op lower end laptops. Geen onnodige features schrijven en een direct werken aan wat we willen doen en waar we willen zijn.
-
 
 ### Geen onnodige vragen meer stellen terwijl ze all ge documenteerd 
 -  Hoe gaan we dit bereiken:
@@ -121,7 +116,11 @@ We gaan een meeting houden en zorgen dat iemand de taak van scrum master op zich
 
 ### Aan het einde van week een nieuwe build maken
 -  Hoe gaan we dit bereiken:
-Elke week aan het einde van de week gaan we een nieuwe build maken. Maakt niet uit of er bugs of fouten in de build zitten, hij wordt gewoon gemaakt om zodat iedereen het kan testen. Deze build wordt ook door iedereen gespeeld zodat er voor iedereen duidelijk is waar het project staat. Dit word geforceed door de scrum master
+Elke week aan het einde van de week gaan we een nieuwe build maken. Maakt niet uit of er bugs of fouten in de build zitten, hij wordt gewoon gemaakt om zodat iedereen het kan testen. Deze build wordt ook door iedereen gespeeld zodat er voor iedereen duidelijk is waar het project staat. Dit word geforceed door de scrum master.
+
+### We gaan usertests op tijd in plannen en gewoon uitvoeren op de geplande datum
+- Hoe gaan we dit bereiken:
+Omdat we elke week een build gaan maken zal er altijd een redelijk up-to-date build zijn om te gebruiken. We zullen in de sprint planning dus altijd dagen inplannen voor usertests, en deze ook echt op deze dag uitvoeren, onafhankelijk van de status van de game.
 
 ### We gaan de whiteboard gebruiken voor nuttige info en om datums bij tehouden
 -  Hoe gaan we dit bereiken:
