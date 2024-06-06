@@ -86,9 +86,9 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -  Hoe gaan we dit bereiken:
 We wijzen nog een keer een scrum master aan, en deze zal ook echt zijn rol moeten vullen. Als de scrum master belangrijke taken laat liggen en iemand heeft het door, herinner ze er aan totdat de scrum master het niet meer vergeet.
 
-### Voor een nieuwe git branch aan te maken gaan we eerst een andere persoon vragen voor het maken van een nieuwe branch.
--  Hoe gaan we dit bereiken:
-Tijdens de daily stand up en iemand zegt dat hij een nieuwe feature gaat aanmaken gaat iemand erbij zitten tijdens het aanmaken van een nieuwe branch.
+### Laat pull requests altijd peer reviewen, en pull altijd eerst naar develop voordat je iets naar een andere branch pulled.
+- Hoe gaan we dit bereiken:
+Pull requests peer reviewen is geforceerd als je naar develop wilt mergen. Mergen van branch naar branch moet gewoon niet gedaan worden. Deze les ik waarschijnlijk wel geleerd nadat het voor erg veel problemen heeft gezorgd
 
 ### Tijdens de daily stand up/down gaan we kijken naar de trello cards en die aanpassen indien nodig en voor het overneem probleem gaan de gene die het wil overnemen en de origine toegewezen persoon een gesprek hebben.
 -  Hoe gaan we dit bereiken:
