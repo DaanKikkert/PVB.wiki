@@ -40,7 +40,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
 
 
-## Reflectie  door team uit Sprints 1-3:
+## Reflectie proces & samenwerking 1-3:
 
 ### Wat ging er goed?:
 - Git ging goed tot laatste week vanwege het niet pull development.
