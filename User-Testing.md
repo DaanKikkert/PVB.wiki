@@ -197,6 +197,7 @@ Age: 21
    - Wordt opgelost in: US-42: As a developer I want the mockup players to have better targeting and pathfinding to make them feel more like actual players
 
 3:05: We vragen de speler wat hij vind van de camera. De speler zegt: "De camera voelt eigenlijk wel goed, ik zie vrijwel alles"
+ - De recente veranderingen aan de camera worden positief opgevat.
 
 3:10: De speler merkt dat hij niet richt naar de muis omdat de aiming het kasteel als object detecteerd.
  - Hotfix nodig: de player aiming moet alleen de grond detecteren
