@@ -84,7 +84,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 
 ### Voor de daily stand up/downs gaan we laten zien wat we hebben gedaan of nog gaan doen zodat het hele team weet waar we zijn op dit moment.
 -  Hoe gaan we dit bereiken:
-We laten Dirk een nieuwe schema volgen waar hij zich zelf moet forceren om aan te houden natuurlijk de rest van het team gaat hem hierbij helpen als hij het vergeet. 
+We wijzen nog een keer een scrum master aan, en deze zal ook echt zijn rol moeten vullen. Als de scrum master belangrijke taken laat liggen en iemand heeft het door, herinner ze er aan totdat de scrum master het niet meer vergeet.
 
 ### Voor een nieuwe git branch aan te maken gaan we eerst een andere persoon vragen voor het maken van een nieuwe branch.
 -  Hoe gaan we dit bereiken:
