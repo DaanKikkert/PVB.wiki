@@ -85,6 +85,7 @@ Date: 03-06-2024
 
 0:20 De speler leest bij het opstarten van de game de controlls, hierbij miste wel uitleg over het openen van de class swap menu
  - De control tutorial is handig maar de button voor de class swap menu moet worden toegevoegd
+ - Wordt gefixed in US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
 
 0:27: De speler kiest eerst voor de knight
  - Observatie, hoeft niets mee gedaan te worden
@@ -94,18 +95,22 @@ Date: 03-06-2024
 
 0:38: De tester zegt "Het is een grote area, ik zie alleen geen enemies. Ik weet niet of ik ze heb gemist."
  - We zullen moeten spelen met de grootte van de map en het aantal enemies zodat er minder onnodige lege ruimte op de map lijkt te zijn
+ - Wordt gefixed in US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them.
 
 0:48: De tester probeert een mockup player aan te vallen, denkend dat het een enemy is.
  - Omdat de mockup players geen model hebben is het niet direct duidelijk wat het moet voorstellen. Een player model op de mockup players is nodig voor duidelijkheid.
+ - Wordt gefixed in US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
 
 0:50: De tester zegt "Ik denk dat dit de enemy is" Terwijl de tester een enemy aanvalt.
  - Het is door het vorige punt ook niet direct duidelijk wat de enemy is. een visuele indicatie hiervan zou dus erg handig zijn.
+ - Wordt gefixed in US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
 
 0:56: De tester gebruikt een ping en zegt "Ooh dat is vet, ik kan pingen waar de enemies zijn"
  - Positieve feedback, hoeft niets mee gedaan te worden
 
 1:00: De tester probeert om een enemy aan te vallen als de Melee class maar zijn aanvallen doen geen damage
  - Hotfix nodig: melee hitboxes werken sinds de vorige sprint niet meer.
+ - Wordt gefixed in US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
 
 1:02: De mockup players helpen soms niet om de enemy te verslaan, en dit valt de tester op.
  - Hotfix nodig: fake player targeting moet verbeterd.
@@ -121,6 +126,7 @@ Date: 03-06-2024
 
 1:47: De tester valt het op dat er een EXP bar is. Wij informeren hem dat het momenteel nog geen functie heeft. De speler zegt dat het vet zou zijn als er een daadwerkelijke reden voor was.
  - Het is al de bedoeling dat de EXP functioneel word. Dit wordt een nieuwe feature.
+ - Wordt gefixed in US-43: As a player I want to be rewarded for reaching a new level so that gameplay feels rewarding.
 
 1:54: We vragen de tester wat hij vind van de camera angle. De tester zegt: "Ik vind het wel overzichtelijk ja. Je hoeft niet echt iets te veranderen denk ik. Misschien zou je kunnen toevoegen dat je kan inzoomen en uitzoomen voor als je een hele grote area hebt."
  - De recente veranderingen aan de camera angle en positie hebben gezorgd voor meer overzicht. Het inzoomen en uitzoomen word overweegt als nieuwe functie.
