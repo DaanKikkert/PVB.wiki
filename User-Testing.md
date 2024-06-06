@@ -85,7 +85,7 @@ Date: 03-06-2024
 
 0:20 De speler leest bij het opstarten van de game de controlls, hierbij miste wel uitleg over het openen van de class swap menu
  - De control tutorial is handig maar de button voor de class swap menu moet worden toegevoegd
-   - Wordt gefixed in US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
+ - Word opgelost in: US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
 
 0:27: De speler kiest eerst voor de knight
  - Observatie, hoeft niets mee gedaan te worden
@@ -95,60 +95,70 @@ Date: 03-06-2024
 
 0:38: De tester zegt "Het is een grote area, ik zie alleen geen enemies. Ik weet niet of ik ze heb gemist."
  - We zullen moeten spelen met de grootte van de map en het aantal enemies zodat er minder onnodige lege ruimte op de map lijkt te zijn
-   - Wordt gefixed in US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them.
+ - Word opgelost in: US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them
 
 0:48: De tester probeert een mockup player aan te vallen, denkend dat het een enemy is.
  - Omdat de mockup players geen model hebben is het niet direct duidelijk wat het moet voorstellen. Een player model op de mockup players is nodig voor duidelijkheid.
-   - Wordt gefixed in US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
+   - Wordt opgelost in: US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
 
 0:50: De tester zegt "Ik denk dat dit de enemy is" Terwijl de tester een enemy aanvalt.
  - Het is door het vorige punt ook niet direct duidelijk wat de enemy is. een visuele indicatie hiervan zou dus erg handig zijn.
-   - Wordt gefixed in US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
+   - wordt opgelost in: US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
 
 0:56: De tester gebruikt een ping en zegt "Ooh dat is vet, ik kan pingen waar de enemies zijn"
  - Positieve feedback, hoeft niets mee gedaan te worden
 
 1:00: De tester probeert om een enemy aan te vallen als de Melee class maar zijn aanvallen doen geen damage
  - Hotfix nodig: melee hitboxes werken sinds de vorige sprint niet meer.
-   - Wordt gefixed in US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
+   - Wordt opgelost in: US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
 
 1:02: De mockup players helpen soms niet om de enemy te verslaan, en dit valt de tester op.
  - Hotfix nodig: fake player targeting moet verbeterd.
-   - Wordt gefixed in US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better targeting and pathfinding to make them feel more like actual players
 
 1:20: De gebruikt weer een emote en zegt "Ik vind die emotes echt grappig"
- - Positieve feedback, hoeft niets mee gedaan te worden
-
+ - Positieve feedback, hoeft niets mee gedaan te worden 
+ 
 1:25: We vertellen de tester dat hij van class kan veranderen. De tester vindt dit "vet"
  - Het is niet direct duidelijk dat de player van class kan veranderen. Het is wel een positieve reactie op de feature.
+   - Wordt opgelost in: US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
 
 1:32: De tester selecteerd nu de archer class. Het valt hem ook meteen op dat de mockup players allemaal archers zijn.
  - Observatie, hoeft niets mee gedaan te worden
 
 1:47: De tester valt het op dat er een EXP bar is. Wij informeren hem dat het momenteel nog geen functie heeft. De speler zegt dat het vet zou zijn als er een daadwerkelijke reden voor was.
  - Het is al de bedoeling dat de EXP functioneel word. Dit wordt een nieuwe feature.
-   - Wordt gefixed in US-43: As a player I want to be rewarded for reaching a new level so that gameplay feels rewarding.
+   - Wordt opgelost in: US-43: As a player I want to be rewarded for reaching a new level so that gameplay feels rewarding.
 
 1:54: We vragen de tester wat hij vind van de camera angle. De tester zegt: "Ik vind het wel overzichtelijk ja. Je hoeft niet echt iets te veranderen denk ik. Misschien zou je kunnen toevoegen dat je kan inzoomen en uitzoomen voor als je een hele grote area hebt."
  - De recente veranderingen aan de camera angle en positie hebben gezorgd voor meer overzicht. Het inzoomen en uitzoomen word overweegt als nieuwe functie.
+   - Wordt opgelost in: US-44: As a player I want to be able to zoom the camera in and out to get a better overview of the game state.
 
 2:18: De tester zegt weer dat er weinig enemies spawnen. Wel vind de tester het ook wel interessant om de area te moeten exploren.
  - Het weinig spawnen van enemies blijft een probleem, dit moet worden aangepast. De area exploren zou niet een groot deel van de game moeten worden omdat dat het coop element tegenwerkt, hier zullen we dus niets mee doen.
+   - Eerste probleem wordt opgelost in: US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them.
 
 2:30: We vragen de tester hoe hij de game visueel vind. De tester zegt: "Ik vind de art wel nice, wel soms buggy maar wel vet. Mooi low poly. Animaties van de spelers en enemies zijn ook vet. Ik zie wel dat de andere spelers geen models hebben.
  - Artstyle is goed. Animaties zijn soms buggy, maar wel effectief. De fake players gaan ook player models krijgen om duidelijk te maken dat het allies zijn en om visuele interesse toe te voegen.
+   - Buggy animaties worden opgelost in: US-45: As a developer I want to refine the animation system so that player animations feel a bit smoother
+   - De mockup player visuals worden opgelost in: US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
 
 2:56: We vragen de tester of er een gevoel is van co-op. De tester zegt: "Wel een beetje, maar ze zitten ook net als mij te exploren. Ik help ze ook niet nu. Ik zit meer enemies te zoeken. Ik vind de emotes wel heel grappig."
  - De fake players en overall gameplay zorgen momenteel niet voor een gevoel van coop. Elke speler is in zn eigen hoek van de map iets aan het doen. De emotes worden wel goed ontvangen dus dat is positief.
+   - Mockup player behaviour wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative.
+   - The lack of coop will also in part be fixed in: US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive. we will make enemies that take a lot more hits to take down, encourage player to work together to take them down.
 
 3:25: De tester vraagt of hij ook kan winnen. We leggen uit dat de game doelgericht geen win conditie heeft.
  - Er moet een manier komen om de speler uit te leggen dat de game geen win condition heeft, maar dat de game doorgaat tot de base is vernietigd. Het doel van het spel is momenteel niet duidelijk.
+   - Wordt opgelost in: US-47: As a player I want clarity about the goal of the game so that I immidiately know what to do.
 
 4:20: Het valt de tester op dat de enemies geen damage doen. De tester zegt "De enemies die doen het volgens mij niet helemaal goed"
  - Hotfix nodig: Dit komt door dezelfde issue als de melee player. Het melee systeem werkt momenteel niet goed, en doet geen damage.
+   - Wordt opgelost in: US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
 
 4:30: Ook valt het de tester op dat de mockup players ergens vast zitten. De tester vind dit jammer.
  - Hotfix nodig: Mockup player pathfinding heeft verbeteringen nodig.
+   - Wordt opgelost in: US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
 
 4:50: De tester benoemt dat hij het leuk zou vinden als de UI ook wat art zou hebben.
  - Art toevoegen aan de UI zou inderdaad voor een betere visuele ervaring zorgen, dit is ook zeker een toekomstplan. 
