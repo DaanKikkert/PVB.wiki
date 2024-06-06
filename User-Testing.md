@@ -85,7 +85,7 @@ Date: 03-06-2024
 
 0:20 De speler leest bij het opstarten van de game de controlls, hierbij miste wel uitleg over het openen van de class swap menu
  - De control tutorial is handig maar de button voor de class swap menu moet worden toegevoegd
- - Word opgelost in: US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
+   - Word opgelost in: US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
 
 0:27: De speler kiest eerst voor de knight
  - Observatie, hoeft niets mee gedaan te worden
@@ -95,7 +95,7 @@ Date: 03-06-2024
 
 0:38: De tester zegt "Het is een grote area, ik zie alleen geen enemies. Ik weet niet of ik ze heb gemist."
  - We zullen moeten spelen met de grootte van de map en het aantal enemies zodat er minder onnodige lege ruimte op de map lijkt te zijn
- - Word opgelost in: US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them
+   - Word opgelost in: US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them
 
 0:48: De tester probeert een mockup player aan te vallen, denkend dat het een enemy is.
  - Omdat de mockup players geen model hebben is het niet direct duidelijk wat het moet voorstellen. Een player model op de mockup players is nodig voor duidelijkheid.
