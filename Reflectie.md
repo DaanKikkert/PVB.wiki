@@ -129,7 +129,14 @@ Omdat we elke week een build gaan maken zal er altijd een redelijk up-to-date bu
 We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie opschrijven op het whiteboard. Belangrijke info op het whiteboard moet digitaal genoteerd of gefotografeerd worden voordat het wordt verwijderd. Als er een foto wordt gemaakt moet dis alsnog digitaal genoteerd worden.
 
 ### We gaan naast Trello ook een planning bijhouden voor grote deadlines en afspraken voor het gehele project
--  We zullen in een extern programma een calender planning bijhouden waar alle belangrijke datums in staan, dit zijn dingen zoals de dagen die we inplannen voor usertests
+-  Hoe gaan we dit bereiken:
+We zullen in een extern programma een calender planning bijhouden waar alle belangrijke datums in staan, dit zijn dingen zoals de dagen die we inplannen voor usertests
+
+### De sprints kleiner inplannen zodat er tijd is voor polish
+- Hoe gaan we dit bereiken:
+We zullen minder Userstories per sprint inplannen, en vooral minder nieuwe features. Onze game heeft nu veel issues die niet gefixt worden omdat mensen al met andere userstories bezig zijn. Als we kleiner inplannen en er later achterkomen dat we meer tijd hebben is dat een beter probleem om te hebben dan andersom.
+
+### 
 
 # Project reflectie samenvatting op 03/06/2024
 We hebben samen gezeten en goed en lang nagedacht over hoe we samen hebben gewerkt. We hebben veel gesproken en nu dat we terug kijken zouden we veel dingen anders doen maar ook een goed deel dat we goed hebben gedaan. We konden goed zien wat beter kon en we begrijpen elkaar nu beter waarom we met sommige dingen moeite hadden en hoe we het kunnnen verbeteren voor later.
