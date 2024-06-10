@@ -6,7 +6,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	De mouse targeting werkt soms niet goed omdat de targeting raycast objecten kan raken die niet de vloer zijn
       - **US-31: As a player I want to always face my mouse cursor so that I can aim properly**
 -	De scaling settings van de UI kloppen niet, dus de elementen staan soms niet op het scherm, of zijn te klein
-      - This has been fixed almost instantly since it only required marking a few checkboxes
+      - **This has been fixed almost instantly since it only required marking a few checkboxes**
 -	De archer player schiet niet recht (komt door een verkeerde aanpassing in gebruik van de shootpoint)
        - **US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots**
 -	Omdat de fake players niet altijd bij de speler blijven voelt het vaak niet als een co-op experience.
