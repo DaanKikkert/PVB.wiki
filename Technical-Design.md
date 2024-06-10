@@ -688,3 +688,103 @@ sequenceDiagram
     HealthbarPlayer ->> Slider: value = CurrentHealthValue
     deactivate HealthbarPlayer
 ```
+
+## DamageNotifier Player
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/496ab1ed-aaa7-4175-b17e-aa645fda4dba)
+
+Deze code is een Coroutine die aangeroepen wordt wanneer er een  event gebeurd, zie onderste lijn van het volgende plaatje:
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/8668922c-d5ab-4c8a-9a41-d852c2b1d25a)
+
+Wat er gebeurd is dat de functie ShowDamageNotifier aangeroepen wordt die de IEnumerator vasthoudt van damagenotifiertimer.
+
+
+In de damagenotifiertimer worden 2 components aangezet waaronder een text en een image:
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/e9620074-0b87-4985-b636-4e1144652468)
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/5225b192-fe36-4d8e-a689-50f56f69d12b)
+
+en een bool veranderd naar true zodat die moet wachten tot hij weer false is tot de routine opnieuw mag aangeroepen worden.
+
+Deze routine kan elke 0.1 seconde uitgevoerd worden nadat de vorige is afgelopen.
+
+Dit zorgt ervoor dat de speler een goed overzicht krijgt dat hij/zij wordt aangevallen of geraakt.
+Zie hieronder de sequence diagram:
+
+```mermaid
+sequenceDiagram
+    participant Player
+    participant PlayerDamageNotifier
+    participant DamageNotifierTimer
+    participant playerDamageText
+    participant bloodSplatterImg
+
+    Player->>PlayerDamageNotifier: ShowDamageNotifier()
+    PlayerDamageNotifier->>DamageNotifierTimer: StartCoroutine(DamageNotifierTimer())
+
+    alt notifierIsTurnedOnPlayer == false
+        DamageNotifierTimer->>PlayerDamageNotifier: Set notifierIsTurnedOnPlayer = true
+        DamageNotifierTimer->>playerDamageText: SetActive(true)
+        DamageNotifierTimer->>bloodSplatterImg: SetActive(true)
+        Note right of DamageNotifierTimer: Wait for delayBetweenNotifierPlayer
+        DamageNotifierTimer-->>DamageNotifierTimer: WaitForSeconds(delayBetweenNotifierPlayer)
+        DamageNotifierTimer->>playerDamageText: SetActive(false)
+        DamageNotifierTimer->>bloodSplatterImg: SetActive(false)
+        DamageNotifierTimer->>PlayerDamageNotifier: Set notifierIsTurnedOnPlayer = false
+    end
+```
+
+## DamageNotifier Castle
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/cd8203eb-c92e-46da-8b6f-4beeab03b286)
+
+Deze code is een Coroutine die aangeroepen wordt wanneer er een  event gebeurd, zie onderste lijn van het volgende plaatje:
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/3938cb1f-e337-4b97-9e81-9c24681eccc9)
+
+Wat er gebeurd is dat de functie ShowDamageNotifier aangeroepen wordt die de IEnumerator vasthoudt van damagenotifiertimer.
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/851b1ec6-00af-4b86-8a31-3a99ab76904e)
+
+In de damagenotifiertimer wordt 1 component aangezet, dat is een text:
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/0ab70e5b-4ecb-40e1-9b3a-8497162bf7d9)
+
+en een bool veranderd naar true zodat die moet wachten tot hij weer false is tot de routine opnieuw mag aangeroepen worden.
+
+Deze routine kan elke 1 seconde uitgevoerd worden nadat de vorige is afgelopen.
+
+Dit zorgt ervoor dat de spelers een goed overzicht krijgt dat hun kasteel aangevallen wordt of geraakt wordt.
+
+Zie helemaal onderaan dit tabje van damagenotifier functie de sequence diagram
+
+Zie hieronder de sequence diagram van deze functie:
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant CastleDamageNotifier
+    participant Coroutine as DamageNotifierTimer
+    participant castleDamageText as GameObject
+
+    User ->> CastleDamageNotifier: ShowDamageNotifier()
+    activate CastleDamageNotifier
+    CastleDamageNotifier ->> Coroutine: StartCoroutine(DamageNotifierTimer())
+    activate Coroutine
+
+    alt notifierIsTurnedOnCastle == false
+        Coroutine ->> CastleDamageNotifier: notifierIsTurnedOnCastle = true
+        Coroutine ->> castleDamageText: SetActive(true)
+        Note right of castleDamageText: Show damage notification
+        Coroutine ->> Coroutine: WaitForSeconds(delayBetweenNotifierCastle)
+        Coroutine ->> castleDamageText: SetActive(false)
+        Note right of castleDamageText: Hide damage notification
+        Coroutine ->> CastleDamageNotifier: notifierIsTurnedOnCastle = false
+    else notifierIsTurnedOnCastle == true
+        Note right of Coroutine: Do nothing
+    end
+
+    deactivate Coroutine
+    deactivate CastleDamageNotifier
+```
