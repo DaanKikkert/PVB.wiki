@@ -27,7 +27,9 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
       - **US-33: As the player, I want be able to change the player's class within the game, So I don't have to restart the game entirely**
 -	Enemies duwen de speler weg, terwijl dit niet persé de bedoeling was
 -	De player respawnt niet met full health
--	De projectiles van de speler en fake players gaan door muren en objecten
+      - **US-48: As a player when I die I want to respawn with full health so that I won't get 1 shot when I want to continue playing.**
+-	De projectiles van de speler en fake players gaan door muren en objecten.
+      - **US-49: As a developer I want the projectiles to be destroyed when they collide with anything so that the gameplay feels more fair.**
 -	Niet elk deel van het kasteel heeft collider, of de colliders kloppen niet.
        - **US-28: As a developer I want the castle walls to have proper colliders so that the players cannot walk trough them**
 -	Je kan de XP bar zelf sliden door erop te klikken, dit heeft geen effect op de XP value.
