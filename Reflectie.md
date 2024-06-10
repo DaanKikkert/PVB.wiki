@@ -3,6 +3,7 @@
 Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die ervan zijn gemaakt:
 
 -	Melee hitboxes colliden niet altijd, zelfs als ze intersecten.
+      - **US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.**
 -	De mouse targeting werkt soms niet goed omdat de targeting raycast objecten kan raken die niet de vloer zijn
       - **US-31: As a player I want to always face my mouse cursor so that I can aim properly**
 -	De scaling settings van de UI kloppen niet, dus de elementen staan soms niet op het scherm, of zijn te klein
