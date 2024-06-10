@@ -9,9 +9,11 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	De archer player schiet niet recht (komt door een verkeerde aanpassing in gebruik van de shootpoint)
        - **US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots**
 -	Omdat de fake players niet altijd bij de speler blijven voelt het vaak niet als een co-op experience.
+       - **US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative.**
 -	De camera positie en rotatie zorgen voor slecht overzicht. Er zitten soms objecten in de weg, en enemies onderaan het scherm zijn veel moeilijker te zien dan enemies verder boven.
       - **US-29: As a player I want to be clearly able to see everything happening around me so that I can react appropriately**
 -	De fake players raken soms nogal verward, ze lopen tegen objecten aan en schieten op niets.
+      - **US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative**
 -	De game reset niet als de base 0 hp heeft.
       - **US-34: As the player, I want the scene to be reset after the main base HP has been lowered to 0 HP, so the player can continue playing**
 -	Enemies, players en fake players kunnen uit de map vallen.
