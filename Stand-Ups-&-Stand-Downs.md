@@ -799,6 +799,8 @@
 | Max: | - |
 | Nando: | - |
 
+# Juni-2024:
+
 ## 03-06-2024 Stand Up:
 
 | Name: | What are you gonna do Today? |
