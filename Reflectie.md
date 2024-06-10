@@ -1,12 +1,5 @@
 ## Reflectie game state 29-05-2024
 
-De current build is op een aantal manieren een stap voor maar ook terug. Er zijn animaties, fake players, emotes/pings en een XP bar bijgekomen. Daarentegen is er in het process van deze dingen in een build toevoegen een aantal dingen gebroken. Dit komt door een fout die is gemaakt in de Github waardoor een groot aantal scripts zijn gerevert naar een oude versie. Deze fout werd te laat ontdekt en hierdoor is er dus veel nog steeds disfunctioneel. 
-
-Omdat veel functies in de game niet werken is de game dus ook niet erg leuk om te spelen. Daarnaast is er weinig gevoel van samenwerking en connectie, het wegvallen van de networking was een groot gemist punt. Ook zijn er een aantal features al vrijwel gebruiksklaar die dankzij tijdsnood niet geïmplementeerd zijn.
-
-De core van de game is eigenlijk dus niet functioneel, en de extra features die onze game leuker zouden maken zijn niet geïmplementeerd. Ook zijn er veel bugs en andere issues die er voor zorgen dat de game niet erg speelbaar is. Toch is er een redelijk goede basis die, met redelijk wat refinement, voor een leuke game zou kunnen zorgen die aan alle core pillars van de opdrachtgever zou voldoen.
-
-
 Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die ervan zijn gemaakt:
 
 -	Melee hitboxes colliden niet altijd, zelfs als ze intersecten.
@@ -39,6 +32,13 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	De speler kan soms bovenop objecten lopen.
       - **US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.**
 
+De current build is op een aantal manieren een stap vooruit maar ook terug vanaf de vorige sprint. Er zijn animaties, fake players, emotes/pings en een XP bar bijgekomen. Daarentegen is er in het process van deze dingen in een build toevoegen een aantal dingen gebroken. Dit komt door een fout die is gemaakt in de Github waardoor een groot aantal scripts zijn gerevert naar een oude versie. Deze fout werd te laat ontdekt en hierdoor is er dus veel nog steeds disfunctioneel.
+
+Omdat veel functies in de game niet werken is de game dus ook niet erg leuk om te spelen. Daarnaast is er weinig gevoel van samenwerking en connectie, het wegvallen van de networking was een groot gemist punt. Ook zijn er een aantal features al vrijwel gebruiksklaar die dankzij tijdsnood niet geïmplementeerd zijn.
+
+De core van de game is eigenlijk dus niet functioneel, en de extra features die onze game leuker zouden maken zijn niet geïmplementeerd. Ook zijn er veel bugs en andere issues die er voor zorgen dat de game niet erg speelbaar is. Toch is er een redelijk goede basis die, met redelijk wat refinement, voor een leuke game zou kunnen zorgen die aan alle core pillars van de opdrachtgever zou voldoen.
+
+We hebben aan de hand van testing een lijst gemaakt met nodige changes, en deze lijst zal samen met de usertest results leiden tot een nieuwe set aan userstories.
 
 ## Reflectie proces & samenwerking 1-3:
 
