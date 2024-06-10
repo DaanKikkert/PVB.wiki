@@ -889,10 +889,10 @@
 
 | Name: | What have you done Today? |
 | ----- | ------------------ |
-| Byron: |  |
-| Daan: |  |
-| Dirk: |  |
-| Guido: |  |
+| Byron: | Is er niet |
+| Daan: | Tests doorgekeken of wij alles hadden, gekeken door reflectie, ingeplanned voor wat als volgende sprint, to do’s er bij gezet bij trello, nieuwe user stories geschreven |
+| Dirk: | User test gedaan voor een ander team, git wiki doorgenomen, stand downs en stand ups op git wiki gezet. |
+| Guido: | Damage indicator gemaakt en gefixed, hotfixes nog aan gewerkt zoals: HP bar voor kasteel en speler, technical en functional design gemaakt voor features die hij had gemaakt en een mermaid graph gemaakt. |
 | Kyle: | - |
 | Max: | - |
 | Nando: | - |
