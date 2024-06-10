@@ -619,3 +619,72 @@ sequenceDiagram
         Minimap->>Camera: _minimapCam.orthographicSize -= _zoomSizeAdjustAmount
     end
 ```
+
+## Healthbar player
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/aa1edd7f-2bfe-43d3-9b49-ef15fb26756c)
+
+hier zie je alle inspector components die gebruikt worden om de slider te laten werken. 
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/6817f93f-8efc-44dd-ac01-f0a74aa764df)
+
+Dit zijn de slider en de text die gebruikt worden van de speler.
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/b9803cbd-ee54-432b-98d9-3d9481442da1)
+
+In de awake wordt de healthvalue van de slider gevuld met de healthvalue van het script Universal health, deze wordt overigens van het character waar die health value op staat vanaf gepakt.
+
+In de lijn code daaronder wordt die specifieke value weergegeven door middel van een text component en dat ziet er uit als dit:
+
+Als de health value van de speler 100 is is het: 100 / 100HP
+
+De functie ShowsHealth wordt aangeroepen door middel van unity events en als die getriggered wordt dan zal de game die uitvoeren om de health value te updaten in de text en in de slider value.
+Zie hieronder
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/392664bb-10d0-44a6-8ec0-f200c692b341)
+
+De code zorgt er in het kort voor dat de healthbar, zie hieronder 
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/227d6f58-fced-4e48-ae4e-31dfaf122a05)
+
+Qua nummers aangepast wordt aan je huidige hoeveelheid health.
+
+Zie hieronder een sequence diagram van de code:
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant HealthbarPlayer
+    participant UniversalHealth
+    participant Slider
+    participant Text
+
+    User ->> HealthbarPlayer: Awake()
+    activate HealthbarPlayer
+    HealthbarPlayer ->> UniversalHealth: GetMaxHealth()
+    activate UniversalHealth
+    UniversalHealth -->> HealthbarPlayer: MaxHealthValue
+    deactivate UniversalHealth
+    HealthbarPlayer ->> Slider: value = MaxHealthValue
+    HealthbarPlayer ->> Text: text = MaxHealthValue + "/" + MaxHealthValue
+    deactivate HealthbarPlayer
+
+    User ->> HealthbarPlayer: ShowsHealth()
+    activate HealthbarPlayer
+    HealthbarPlayer ->> UniversalHealth: GetCurrentHealth()
+    activate UniversalHealth
+    UniversalHealth -->> HealthbarPlayer: CurrentHealthValue
+    deactivate UniversalHealth
+    HealthbarPlayer ->> Slider: value = CurrentHealthValue
+    HealthbarPlayer ->> Text: text = CurrentHealthValue + "/" + MaxHealthValue + " HP"
+    deactivate HealthbarPlayer
+
+    User ->> HealthbarPlayer: ChangeHealthValue()
+    activate HealthbarPlayer
+    HealthbarPlayer ->> UniversalHealth: GetCurrentHealth()
+    activate UniversalHealth
+    UniversalHealth -->> HealthbarPlayer: CurrentHealthValue
+    deactivate UniversalHealth
+    HealthbarPlayer ->> Slider: value = CurrentHealthValue
+    deactivate HealthbarPlayer
+```
