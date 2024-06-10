@@ -27,6 +27,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 -	Er is momenteel geen manier om tijdens runtime van class te veranderen.
       - **US-33: As the player, I want be able to change the player's class within the game, So I don't have to restart the game entirely**
 -	Enemies duwen de speler weg, terwijl dit niet persé de bedoeling was
+      - **US-50: As a player I don't want to be pushed around by the enemies so that I have more control over my movement**
 -	De player respawnt niet met full health
       - **US-48: As a player when I die I want to respawn with full health so that I won't get 1 shot when I want to continue playing.**
 -	De projectiles van de speler en fake players gaan door muren en objecten.
