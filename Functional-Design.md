@@ -265,3 +265,95 @@ Telkens wanneer je genoeg ervaringspunten verdient om een nieuw niveau te bereik
 
 Kort gezegd, het is een belangrijk onderdeel van de RPG (Role-Playing Game) ervaring in de game, omdat het laat zien hoe je personage groeit en sterker wordt naarmate je het spel speelt.
 
+## minimap weergave
+
+De minimap biedt de speler de mogelijkheid om in en uit te zoomen op een kleine kaart van de spelwereld voor beter overzicht en detailweergave.
+
+Inzoomen op de Minimap
+De speler drukt op de `=` toets op het toetsenbord.
+De minimap toont een groter gebied van de spelwereld, waardoor de speler meer van de omgeving kan zien.
+Het zoomniveau kan niet groter worden dan een vooraf ingesteld maximum value.
+
+Uitzoomen op de Minimap
+De speler drukt op de `-` toets op het toetsenbord.
+De minimap toont een kleiner, gedetailleerder gebied van de spelwereld.
+Het zoomniveau kan niet kleiner worden dan een vooraf ingesteld minimum value.
+
+Camera: 
+De minimap wordt weergegeven via een aparte camera in het spel die anders is dan de speler camera
+Zoominstellingen
+`maxZoomSize`: Maximale grootte van de minimapweergave.
+`minZoomSize`: Minimale grootte van de minimapweergave.
+`zoomSizeAdjustAmount`: De hoeveelheid waarmee de zoom verandert bij elke toetsaanslag.
+
+De speler gebruikt de toetsen `=` en `-` om snel de schaal van de minimap aan te passen voor een beter speloverzicht.
+
+Dit ontwerp zorgt ervoor dat spelers gemakkelijk kunnen wisselen tussen een breed overzicht en gedetailleerde weergave van de spelomgeving, wat hun navigatie en strategische planning verbetert.
+
+
+## Healthbar functie
+
+HealthbarPlayer: 
+Centrale controller voor de gezondheidsbalk en tekstweergave.
+UniversalHealth: 
+Houdt de huidige en maximale gezondheid bij.
+Slider: 
+Visuele gezondheidsbalk.
+Text: 
+Tekstuele weergave van de gezondheid.
+
+Initialisatie (Awake)
+   - Haalt de maximale gezondheid op van `UniversalHealth`.
+   - Stelt de gezondheidsbalk in op deze current waarde.
+   - Toont de maximale gezondheid als tekst (bijv. "100/100 HP").
+
+ShowsHealth:
+Haalt de huidige gezondheid op.
+Werkt de balk en tekst bij met de actuele gezondheid (bijv. "75/100 HP").
+
+Veranderen Gezondheidswaarde (ChangeHealthValue)
+Werkt alleen de balk bij met de huidige gezondheidswaarde.
+
+Dit ontwerp zorgt voor een duidelijke en accurate weergave van de gezondheid van de speler in het spel.
+
+
+## DamageNotifier Player
+
+Stel je voor dat je een personage speelt in een videospel. Soms kan je personage schade oplopen van vijanden of andere gevaren in het spel. De `PlayerDamageNotifier` is als een soort waarschuwingsmechanisme dat jou laat weten wanneer je personage geraakt is en damage heeft opgelopen.
+Schade-tekst: 
+Dit is een deel van het scherm dat laat zien hoeveel schade je personage heeft opgelopen. Bijvoorbeeld, het kan zeggen "5" als je 5 damage hebt opgelopen.
+Bloedspetters: 
+Dit is een afbeelding die op het scherm verschijnt om aan te geven dat je personage geraakt is. Het ziet eruit als spetters bloed die tijdelijk verschijnen en dan verdwijnen.
+Vertraging: 
+Het duurt een korte tijd voordat de damage verschijnt en weer verdwijnt. Dit is zodat het niet te snel op en neer gaat en je kan concentreren op het spel.
+
+Hoe het werkt:
+Stel je voor dat je personage wordt geraakt door een vijand. Op dat moment vertelt het spel aan de `PlayerDamageNotifier` om de damage te laten zien.
+De damage verschijnt dan op het scherm, met de damage -tekst en de bloedspetters.
+Na een korte tijd verdwijnt de damage indicator weer, zodat het niet in de weg zit van het spel.
+
+Kort gezegd, de `PlayerDamageNotifier` is als een alarm dat afgaat wanneer je personage geraakt wordt, zodat je weet dat je voorzichtig moet zijn en je gezondheid moet controleren.
+
+
+## DamageNotifier Castle
+
+De Castle Damage Notifier is als een waarschuwing die spelers informeert wanneer hun kasteel damage krijgt in een spel. Het is er om spelers op de hoogte te houden van wat er met hun kasteel gebeurt tijdens het spelen.
+
+Stel je voor dat je een spel speelt waarin je een kasteel moet verdedigen.
+Wanneer jouw kasteel wordt geraakt door iets (zoals een vijandelijke aanval), stuurt het spel een signaal.
+Dit signaal activeert de Castle Damage Notifier.
+De notifier toont snel een bericht op het scherm, waarin staat dat jouw kasteel damage heeft opgelopen.
+Na een korte tijd verdwijnt het bericht weer, zodat het je scherm niet overbelast.
+
+Er is een klein programma (denk aan een klein vriendje) dat dit meldingsysteem beheert.
+Dit programma houdt bij of de melding op dat moment wordt weergegeven of niet.
+Wanneer het een signaal ontvangt dat je kasteel schade heeft opgelopen, controleert het of het al een melding weergeeft.
+Als er nog geen melding wordt weergegeven, toont het snel het bericht op het scherm.
+Daarna wacht het even voordat het het bericht weer verbergt.
+Het zorgt ervoor dat het bericht niet herhaaldelijk wordt weergegeven, alleen wanneer dat nodig is.
+
+Deze notifier helpt je op de hoogte te blijven van wat er in het spel gebeurt.
+Als jouw kasteel steeds wordt geraakt, maar je weet het niet, kun je het spel verliezen zonder te begrijpen waarom.
+Met de notifier zie je wanneer je kasteel in gevaar is en kun je actie ondernemen om het te verdedigen.
+
+
