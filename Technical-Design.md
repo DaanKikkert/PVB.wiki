@@ -581,3 +581,41 @@ sequenceDiagram
         ExperienceScript->>UI: showLevel.text = "Level: " + _currentLevel
     end
 ```
+
+## Minimap Systeem
+
+![image](https://github.com/DaanKikkert/PVB/assets/70884054/d1ba648c-97ba-4592-b65e-1d98ff38913e)
+
+Deze code beheert de functionaliteit van een minimap in het spel. De minimap wordt weergegeven als een aparte camera die de speler een overzicht geeft van het speelveld. De speler kan inzoomen en uitzoomen op de minimap met behulp van specifieke toetsen op het toetsenbord.
+
+Inzoomen en uitzoomen op de Minimap
+Dit teken is voor uitzoomen ‘ = ’ (dit is vaak de plus-toets op een toetsenbord)
+Zorgt voor een groter zichtveld van de minimap
+Dit teken is voor inzoomen ‘ - ‘ en zorgt voor een kleiner zichtveld van de minimap. Dit gebeurt alleen als de huidige zoomvalue nog niet het maximum of minimum heeft bereikt dat in de instellingen is opgegeven.
+
+_minimapCam: Dit is de camera die de minimap weergeeft en die camera kan je erin slepen via de inspector.
+_maxZoomSize: Dit is de maximale grootte (uitzoomniveau) die de minimap kan bereiken (value is aanpasbaar in de inspector)
+_minZoomSize: Dit is de minimale grootte (inzoomniveau) die de minimap kan bereiken (value is aanpasbaar in de inspector)
+_zoomSizeAdjustAmount: Dit bepaalt hoeveel de zoom verandert wanneer je op een van de toetsen drukt en deze is aanpasbaar in de inspector via een slider doordat er een range is gebruikt.
+
+Deze functie biedt de speler de mogelijkheid om de schaal van de minimap aan te passen voor een betere navigatie en overzicht.
+Dit kan nuttig zijn om snel een groter deel van de kaart te zien of om in te zoomen voor meer gedetailleerde informatie over de omgeving.
+
+Hieronder ziet u een sequence diagram van de minimap code.
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant Minimap
+    participant Camera
+
+    User->>Minimap: Press KeyCode.Equals
+    alt orthographicSize <= _maxZoomSize
+        Minimap->>Camera: _minimapCam.orthographicSize += _zoomSizeAdjustAmount
+    end
+
+    User->>Minimap: Press KeyCode.Minus
+    alt orthographicSize >= _minZoomSize
+        Minimap->>Camera: _minimapCam.orthographicSize -= _zoomSizeAdjustAmount
+    end
+```
