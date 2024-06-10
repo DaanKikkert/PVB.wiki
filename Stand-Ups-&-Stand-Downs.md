@@ -750,3 +750,147 @@
 | Kyle: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
 | Max: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
 | Nando: | Eindpresentatie Gedaan, Laatste Retrospective gemaakt, verder aan git wiki gewerkt |
+
+## 29-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Bezig  met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Daan: | Bezig met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Dirk: | Bezig  met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Guido: | Werken |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 29-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Bezig geweest met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Daan: | Bezig geweest met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Dirk: | Bezig geweest met reflectie op de game, 3 userstories gemaakt voor reflectie, en 1 userstory uitgewerkt om dan in game te verwerken. |
+| Guido: | Werken |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 31-05-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Dokter |
+| Daan: | Zelf Reflectie voor team beter uittypen, mensen zoeken voor user tests |
+| Dirk: | Verder werken aan zelf reflectie voor team |
+| Guido: | Thuis |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 31-05-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Dokter |
+| Daan: | Zelf Reflectie voor team beter uitgetypt, mensen uitgezocht voor user tests |
+| Dirk: | Verder gewerkt aan zelf reflectie voor team |
+| Guido: | Thuis |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 03-06-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Documentatie voor reflective en samenwerking proces maken, en user testing maken |
+| Daan: | Documentatie voor reflective en samenwerking proces maken, en user testing maken |
+| Dirk: | Documentatie voor reflective en samenwerking proces maken, en user testing maken |
+| Guido: | Was er niet  |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 03-06-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Reflectie gedocumenteerd en op git wiki uitgewerkt, gereflecteerd voor samenwerking. |
+| Daan: | Reflectie gedocumenteerd, user test afgenomen en nog een forum gemaakt, notulen bij reflectie er bij zetten, morgen gaan wij er verder mee aan door. |
+| Dirk: | Reflectie gedocumenteerd, user test afgenomen, user test opgenomen. |
+| Guido: | Reflectie gedocumenteerd, nieuwe feature: Minimap afgemaakt, User stories er van gemaakt |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 04-06-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | helpen met documenteren met de resultaten die wij hebben gekregen via de user testing. |
+| Daan: | Documenteren met de resultaten die wij hebben gekregen via de user tests |
+| Dirk: | helpen met documenteren met de resultaten die wij hebben gekregen via de user testing. |
+| Guido: | Is er niet |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 04-06-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | geholpen met documenteren met de resultaten die wij hebben gekregen via de user testing. |
+| Daan: | Documenteren met de resultaten die wij hebben gekregen via de user tests |
+| Dirk: | geholpen met documenteren met de resultaten die wij hebben gekregen via de user testing. |
+| Guido: | Minimap feature afgemaakt, en gedocumenteerd. |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 06-06-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Is er niet |
+| Daan: | Komt later |
+| Dirk: | Reflectie en user testing doornemen |
+| Guido: | Komt later |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 06-06-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: | Is er niet |
+| Daan: | Laatste user test samengevat, grootendeels conclusies gemaakt en user stories er van gemaakt, verhalen in reflectie duidelijk gemaakt |
+| Dirk: | Wat meegekeken met Guido, daarna User tests en nog de reflectie doorgenomen. |
+| Guido: | Notificatie gemaakt voor als castle of speler wordt gehit, daarna moest verder gaan naar Therapie. |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 10-06-2024 Stand Up:
+
+| Name: | What are you gonna do Today? |
+| ----- | ------------------ |
+| Byron: | Is er niet |
+| Daan: | Komt Later |
+| Dirk: | Git wiki doorgelopen |
+| Guido: | Komt later |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
+
+## 10-06-2024 Stand Down:
+
+| Name: | What have you done Today? |
+| ----- | ------------------ |
+| Byron: |  |
+| Daan: |  |
+| Dirk: |  |
+| Guido: |  |
+| Kyle: | - |
+| Max: | - |
+| Nando: | - |
