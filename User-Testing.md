@@ -166,6 +166,11 @@ Date: 03-06-2024
 5:07: De tester opent het class selection UI en zegt dat hij de animaties vet vind.
  - Positieve feedback, hoeft niets mee gedaan te worden
 
+[**We lieten de tester ook een vragenlijst invullen na het spelen**](https://docs.google.com/spreadsheets/d/1cOiVVpDDjcwtsZTYSw0vXtedgq-GbxNNNUcWKrCCD6U/edit?resourcekey=&gid=1083552975#gid=1083552975&range=B3)
+ - Het belangrijkste wat we hier uit halen is dat de speler de game niet nog een keer zou spelen.
+   - De reden is dat er momenteel we weinig content is om terugkeren interessant te maken. De tester geeft aan dat dit opgelost zou kunnen worden doormiddel van meet variety in classes/enemies en het toevoegen van een echte stimulatie zoals bijv een reward voor LvL up gaan. 
+
+
 ### Samenvatting
 Voor dat het spel begon mist info dat de speler classes kawn swappen. Tijdens het spelen zagen we Daniel plezier hebben ondanks de bugs die in het spel zijn. Ging vooral goed spreken over de emotes wat leuk was om te horen. Had niet all te veel klachten over het spel wat al niet duidelijk is naar ons zoals de fake players die op muren schieten dus het concept is leuk. Alleen het doel is niet erg duidelijk en had moeiten met begrijpen wat wat is. Zoals de fake players hij dacht eerst dat het de enemies waren maar hij wist well dat hij de base moest beschermen.
 
