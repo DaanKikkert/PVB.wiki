@@ -261,6 +261,9 @@ De tester suggereerd dat een Bossfight misschien een goede manier zou zijn om pl
  - We zullen meer enemy variate toevoegen. We willen ranged enemies en wat sterkere melee enemies hebben.
    - Wordt opgelost in: US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive.
 
+[**We lieten de tester ook een vragenlijst invullen na het spelen**](https://docs.google.com/spreadsheets/d/1cOiVVpDDjcwtsZTYSw0vXtedgq-GbxNNNUcWKrCCD6U/edit?resourcekey=&gid=1083552975#gid=1083552975&range=B4)
+ - De belangrijkste info die we uit deze vragenlijst kunnen halen is dat de speler het spel opnieuw zou spelen zolang er meer content in de game komt. Dus bijvoorbeeld: enemies, characters en weapons.
+ - Ook als de speler gevraagd word of hij een soortgelijke game heeft gespeeld noemt hij Tribes of Midgard, is misschien waard om naar te kijken.
 
 ### Samenvatting
 Tijdens het spelen zagen we João lachen wat een goed teken was en ons blij maakt aangezien de speler plezier moet hebben tijdens het spelen. Dat gezegt   hij zag wel veel problemen zoals dat het niet duidelijk is dat de fake spelers bij jouw horen en dat de camera door objecten kan clippen. Hij wist ook niet het doel van het spel pas na het uitleggen en het rond kijken begreep hij dat hij de base moet verdedigen van vijanden. Hij vond de archer veel leuker dan de knight aangezien de archer wel schaden kon verrichten naar de enemies. Hij zag wel dat het spel coöperatief is maar niet gecoördineerd  is en wat wel een beetje naar is. Hij gelooft dat er ook geen nut is om samen tewerken om dat tegen te werken zei hij dat misschien een boss fight zou helpen. Ook hij zou graag andere enemies zien aangezien de slimes altijd hetzelfde zijn.
