@@ -91,7 +91,7 @@ Dit zijn de problemen de we tegenkwamen tijdens gameplay, en de userstories die 
 
 ### Voor de daily stand up/downs gaan we laten zien wat we hebben gedaan of nog gaan doen zodat het hele team weet waar we zijn op dit moment.
 -  Hoe gaan we dit bereiken:
-We wijzen nog een keer een scrum master aan, en deze zal ook echt zijn rol moeten vullen. Als de scrum master belangrijke taken laat liggen en iemand heeft het door, herinner ze er aan totdat de scrum master het niet meer vergeet.
+We wijzen nog een keer een scrum master aan, en deze zal ook echt zijn rol moeten vullen. Als de scrum master belangrijke taken laat liggen en iemand heeft het door, herinner ze er aan totdat de scrum master het niet meer vergeet. Deze scrum master zal tijdens de stand-ups/downs doorvragen tot er echt een duidelijk beeld is van wat iemand gaat doen.
 
 ### Laat pull requests altijd peer reviewen, en pull altijd eerst naar develop voordat je iets naar een andere branch pulled.
 - Hoe gaan we dit bereiken:
@@ -135,7 +135,7 @@ We gaan tijdens gesprekken/meetings deadlines, datums en handige informantie ops
 
 ### We gaan naast Trello ook een planning bijhouden voor grote deadlines en afspraken voor het gehele project
 -  Hoe gaan we dit bereiken:
-We zullen in een extern programma een calender planning bijhouden waar alle belangrijke datums in staan, dit zijn dingen zoals de dagen die we inplannen voor usertests
+We zullen in een extern programma een calender planning bijhouden waar alle belangrijke datums in staan, dit zijn dingen zoals de dagen die we inplannen voor usertests en de sprint reviews.
 
 ### De sprints kleiner inplannen zodat er tijd is voor polish
 - Hoe gaan we dit bereiken:
