@@ -141,6 +141,10 @@ We zullen in een extern programma een calender planning bijhouden waar alle bela
 - Hoe gaan we dit bereiken:
 We zullen minder Userstories per sprint inplannen, en vooral minder nieuwe features. Onze game heeft nu veel issues die niet gefixt worden omdat mensen al met andere userstories bezig zijn. Als we kleiner inplannen en er later achterkomen dat we meer tijd hebben is dat een beter probleem om te hebben dan andersom.
 
+### Zelf bijhouden wat er te doen is
+- Hoe gaan we dit bereiken:
+Als je klaar bent met werk en niet direct weet wat je kan doen, check de trello voor taken. Als de trello geen taken meer heeft, denk na over wat er misschien nog gedaan kan worden dat we niet hebben ingeplant, bijvoorbeeld polish of optimalizatie. Als er geen taken openstaan en je kan niets bedenken, geef het aan, dan kunnen we het bespreken als dat nodig is.
+
 ### 
 
 # Project reflectie samenvatting op 03/06/2024
