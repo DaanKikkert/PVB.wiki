@@ -154,3 +154,54 @@ We zullen meteen van start gaan met K1W5 en K2W3, dus we gaan gezamelijk overleg
 
 Op Maandag 3 Juni zullen wij 2 usertests afnemen
 
+# Sprint planning sprint 5
+
+Deze sprint zal gebruikt worden om alle game-breaking issues te fixen die vorige sprint zijn onstaan. Ook zal er gewerkt worden aan het refinen van features en het fixen van issues die genoemd werden in de playtests. Ook zijn er dingen die we zelf graag beter willen hebben.
+
+Er zullen alleen kleine features worden toegevoegd die problemen oplossen die veel terugkwamen in het usertesten. De sprint bevat dus grotendeels bug- en andere fixes. We plannen deze sprint wat kleiner in dan onze vorige sprints zodat we echt de tijd kunnen nemen om al deze issues nu echt uit de game te halen, zodat we niet later weer tegen deze issues aanstoten.
+
+## Userstories
+
+### The following userstories have been added to the product backlog (See Reflection and Usertest page for reasoning):
+
+- US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots.
+- US-28: As a developer I want the castle walls to have proper colliders so that the players cannot walk trough them.
+- US-29: As a player I want to be clearly able to see everything happening around me so that I can react.
+- US-30: As developer I want the experience bar UI to be uninteractable as it should only move up if the player gains experience and nothing else.
+- US-31: As a player I want to always face my mouse cursor so that I can aim properly.
+- US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.
+- US-33: As the player, I want be able to change the player's class within the game, So I don't have to restart the game entirely.
+- US-34: As the player, I want the scene to be reset after the main base HP has been lowered to 0 HP, so the player can continue playing
+- US-35: As the player, I don't want to fall off the map, which also includes the enemies falling off, or fake players falling off so it won't softlock the game
+- US-36: As the player, I want a better way to see where I am and where the enemies around me are so I wont get lost in the game so easily.
+- US-37: As the player I want to know when I or the base takes damage via flashes or any other indicator so I wont die or lose without knowing
+- US-38: As a player I want the controls of the game to be made clear to me so that I don't have to search for them
+- US-39: As a player I want there to be more enemies around so that I don't spend most of the time looking for them.
+- US-40: As a player I want to easily be able to differentiate between allies and enemies so that I dont have to guess which is which.
+- US-41: As a developer I want the melee attacks to deal damage everytime so that the gameplay stays consistent.
+- US-42: As a developer I want the mockup players to have better behaviour to make them feel more like actual players and to make them feel more cooperative
+- US-43: As a player I want to be rewarded for reaching a new level so that gameplay feels rewarding.
+- US-44: As a player I want to be able to zoom the camera in and out to get a better overview of the game state.
+- US-45: As a developer I want to refine the animation system so that player animations feel a bit smoother
+- US-46: As a player I want to have variety between enemy types so that the gameplay becomes less repetitive.
+- US-47: As a player I want clarity about the goal of the game so that I immidiately know what to do.
+
+###The following userstories were moved to the sprint backlog:
+
+- US-28: As a developer I want the castle walls to have proper colliders so that the players cannot walk trough them.
+  - Small fix should be easily achievable in a short time
+- US-31: As a player I want to always face my mouse cursor so that I can aim properly
+  - This heavily impedes gameplay and needs to be fixed.
+- US-32: As a developer I want the player to not be able to walk over objects as the player should always remain on the same Y level.
+  - This breaks the game as the player and enemies cannot hit eachoter while they are on different Y levels
+- US-34: As the player, I want the scene to be reset after the main base HP has been lowered to 0 HP, so the player can continue playing.
+  - This is a core requirement of the gameplay loop and needs to be fixed for the game to function at all. The functionality for this is also already available, it just got broken somehow.
+- US-35: As the player, I don't want to fall off the map, which also includes the enemies falling off, or fake players falling off so it won't softlock the game
+  - This is a quick fix as it only requires the map border colliders to be ajusted to have no more gaps
+
+###The following userstories have been completed:
+
+- US-27: As a player I want my projectiles to shoot straight towards the position of my cursor so that I can be accurate with my shots.
+- US-29: As a player I want to be clearly able to see everything happening around me so that I can react.
+- US-30: As developer I want the experience bar UI to be uninteractable as it should only move up if the player gains experience and nothing else.
+- US-33: As the player, I want be able to change the player's class within the game, So I don't have to restart the game entirely.
