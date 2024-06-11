@@ -123,3 +123,34 @@ While this feature was originally part of our core design, it is also not necess
 **-	US-17: As a player I want the enemies to drop currency so that I can buy items**\
 As the shop will no longer be worked on in sprint 3, this is also no longer necessary.
 
+# Planning sprint 4:
+
+Deze sprint gaat gebruikt worden om de onderdelen van ons examen die we onvoldoende hebben te verbeteren. 
+
+Dit zijn (als team) de volgende onderdelen:
+
+- Kerntaak 1: Werkproces 4: Test Software
+Beoordeling: Team: O
+Wie: Daan, Byron, Dirk & Guido.
+Een nieuwe usertest met minimaal 2x verschillende personen in de doelgroep.
+Dit wordt gefilmd
+De vragen worden vooraf opgeschreven.
+Er wordt een samenvatting uit opschrijven en daaruit komen minimaal 3 nieuwe User Stories voor deze sprint. 3 user stories als groep.
+
+- Kerntaak 1: Werkproces 5: Doet verbetervoorstellen voor de software
+Beoordeling: Team: O
+Wie: Daan, Byron, Dirk & Guido.
+Er komt een reflectie door het hele team op de huidige versie van de game die jullie nu hebben. Deze bevat: verbeterpunten, goede punten. Dit is dezelfde reflectie als in 2.3.
+Hier komen nieuwe user stories uit, iedereen gaat minimaal 3 user stories schrijven en daarvan 1 maken van hoe de game beter kan.
+Niet kijken naar wat jullie al van plan waren, echt concreet kijken wat er nu staat.
+
+- Kerntaak 2: Werkproces 3: Reflecteert op het werk
+Beoordeling: Team: O
+Wie: Daan, Byron, Dirk & Guido.
+Er komt een reflectie door het hele team op de huidige versie van de game die jullie nu hebben. Deze bevat: verbeterpunten, goede punten. Dit is dezelfde reflectie als in 1.5.
+Er komt een reflectie door het hele team op het proces & samenwerking. Deze bevat: verbeterpunten & goede punten.
+
+We zullen meteen van start gaan met K1W5 en K2W3, dus we gaan gezamelijk overleggen over onze samenwerking en de staat van de game. ook gaan we de game gezamenlijk spelen en noteren wat ons opvalt. Vanuit dit overleg en testing komen afspraken en userstories.
+
+Op Maandag 3 Juni zullen wij 2 usertests afnemen
+
